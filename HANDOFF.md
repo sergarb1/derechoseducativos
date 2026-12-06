@@ -21,6 +21,13 @@ La ruta base de Vite es `/derechoseducativos/` (repositorio `derechoseducativos`
 | Preguntas frecuentes | `/#/es/preguntas/` |
 | Aviso de valenciano | `/#/va/` |
 
+## Repositorio y web publicada
+
+- Repositorio público: https://github.com/sergarb1/derechoseducativos (rama `main`).
+- Web: https://sergarb1.github.io/derechoseducativos/ (GitHub Pages con origen *GitHub Actions*).
+- Commit inicial: `8fa294a` (115 archivos). Workflow `47657469466`: validación, tipos, build y despliegue en verde; la portada responde HTTP 200 con el `<title>` correcto y los assets apuntan a `/derechoseducativos/`.
+- Si Pages no está activo en un clon nuevo: `gh api -X POST repos/sergarb1/derechoseducativos/pages -f build_type=workflow` y después `gh workflow run deploy.yml`.
+
 ## Estado por fases
 
 - **Fase 1** ✅ Identidad, estructura, navegación y portada.
@@ -31,7 +38,7 @@ La ruta base de Vite es `/derechoseducativos/` (repositorio `derechoseducativos`
 - **Fase 6** Boletín mensual aún sin contenido real.
 - **Fase 7** Publicaciones visuales retiradas: su contenido se integró en preguntas frecuentes.
 - **Fase 8** ✅ Buscador local con índice generado por script.
-- **Fase 9** Pendiente: accesibilidad WCAG 2.2 AA, SEO, pruebas y despliegue verificado.
+- **Fase 9** 🔄 En curso: accesibilidad WCAG 2.2 AA, SEO y pruebas. El despliegue en GitHub Pages ya está verificado.
 
 ## Contenido publicado (castellano)
 
@@ -87,7 +94,7 @@ npm run check-links    # comprueba que las URL responden (no modifica archivos)
 npm run build          # vue-tsc + vite build
 ```
 
-Estado en la última pasada: 0 errores y 0 advertencias en la validación, índice de 107 entradas sin artículos ni `/va/`, build correcto. `check-links` no se repitió porque no se añadieron URLs nuevas.
+Estado en la última pasada: 0 errores y 0 advertencias en la validación, índice de 107 entradas sin artículos ni `/va/`, build correcto. `check-links` no se repitió porque no se añadieron URLs nuevas. Todo está publicado en `main` (`8fa294a`) y desplegado por el workflow `47657469466`.
 
 ## Pendientes conocidos
 
@@ -95,7 +102,7 @@ Estado en la última pasada: 0 errores y 0 advertencias en la validación, índi
 2. **Valenciano**: revisar fuentes y vigencia antes de reactivar la versión; sus artículos tampoco se publican.
 3. **Boletín mensual**: sigue sin contenido real y no se indexa.
 4. **Fase 9**: auditoría de accesibilidad, metadatos SEO por página y pruebas automatizadas (hoy no hay tests).
-5. **Despliegue**: este directorio no es un repositorio git en la máquina de desarrollo, así que no hay historial ni remoto desde aquí; el despliegue de Pages no se ha podido comprobar.
+5. **Despliegue**: repositorio y Pages activos. Pendiente revisar las páginas internas en producción y valorar un dominio propio; tras un push, Pages puede tardar un par de minutos en propagar la versión nueva.
 
 ## Arquitectura rápida
 
@@ -103,7 +110,8 @@ Estado en la última pasada: 0 errores y 0 advertencias en la validación, índi
 - `src/composables/useContent.ts` — carga legislación, categorías, FAQ y artículos con `import.meta.glob` (sin fetch salvo el índice de búsqueda).
 - `src/components/cards/LegislacionCard.vue` — tarjeta con píldoras de estado y tipo; las píldoras llevan `flex-shrink-0` para que el texto largo no se solape.
 - `src/pages/EnConstruccionPage.vue` — aviso de valenciano en construcción.
-- `src/utils/faqIcons.ts` — iconos y colores por temática de FAQ (Lucide).
-- `src/pages/ArticuloPage.vue` — render de Markdown con bloques `:::legal`, `:::interpretation`, `:::recommendation` y `:::pending` extraídos antes de parsear, para que negritas, cursivas y enlaces se rendericen bien dentro de las cajas.
+- `src/utils/faqIcons.ts` — iconos y colores por temática de FAQ (Line Awesome).
+- `src/utils/icons.ts` — capa de 43 iconos de Line Awesome con los nombres anteriores de Lucide.
+- El render de Markdown de artículos (`:::legal`, `:::interpretation`, `:::recommendation`, `:::pending`) ya no forma parte de la web: `src/pages/ArticuloPage.vue` se eliminó con la sección de artículos.
 - `src/types/index.ts` — tipos del dominio; si se toca, actualizar todos los consumidores.
 - `content/shared/legislation/` — fichas JSON compartidas por idioma.

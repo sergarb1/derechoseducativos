@@ -21,7 +21,7 @@ Web pública estática que recopila, explica y difunde derechos, obligaciones, p
 - Vite 8 con base `/derechoseducativos/` para GitHub Pages (el repositorio se llama `derechoseducativos`)
 - Tailwind CSS 3 con paleta personalizada (`petrol`, `teal`, `ivory`, `amber`, `alert`)
 - Vue Router 4 con hash history (no requiere servidor)
-- Lucide Vue Next para iconografía
+- Line Awesome 2.1 (Icons8) para iconografía, con `LaIcon`; los nombres se centralizan en `src/utils/icons.ts`
 - Vitest para pruebas unitarias
 - Sin backend, sin base de datos, sin servicios externos de pago
 
@@ -30,20 +30,24 @@ Web pública estática que recopila, explica y difunde derechos, obligaciones, p
 ```
 src/
   components/layout/     AppHeader.vue, AppFooter.vue
-  components/cards/      ArticuloCard.vue, LegislacionCard.vue
-  pages/                 HomePage.vue, ColectivoPage.vue, etc.
-  router/index.ts        Rutas /es/* y /va/*
+  components/cards/      FaqCard.vue, LegislacionCard.vue
+  pages/                 HomePage.vue, ColectivoPage.vue, FaqPage.vue,
+                         LegislacionPage.vue, LegislacionDetailPage.vue,
+                         SearchPage.vue, AboutPage.vue, Newsletter*Page.vue
+  router/index.ts        Rutas /es/*, /va/* y redirecciones antiguas
+  composables/           useContent.ts, useSeo.ts
   i18n/                  es.ts, va.ts, index.ts (composable useLang)
   types/index.ts         Todos los tipos TypeScript del dominio
+  utils/icons.ts         43 iconos de Line Awesome con nombres estables
   styles/main.css        Tailwind + clases @layer personalizadas
 
 content/
   shared/legislation/    Fichas JSON de documentos legislativos (compartidas entre idiomas)
   shared/categories/     categories.json
-  es/articles/           Artículos Markdown en castellano
+  es/articles/           Artículos Markdown archivados (no se publican)
   es/faq/                FAQ JSON en castellano
-  va/articles/           Artículos Markdown en valenciano
-  va/faq/                FAQ JSON en valenciano
+  va/articles/           Artículos Markdown archivados (no se publican)
+  va/faq/                FAQ JSON en valenciano (sin publicar)
 
 scripts/
   validate-content.js    Validación de esquemas y referencias cruzadas
@@ -65,10 +69,12 @@ editorial/
 
 ## Rutas de la aplicación
 
-| Idioma    | Ruta base | Ejemplo artículo                        |
-|-----------|-----------|-----------------------------------------|
-| Castellano| `/es/`    | `/es/articulos/derechos-alumnado-eso/`  |
-| Valencià  | `/va/`    | `/va/articles/drets-alumnat-eso/`       |
+| Idioma    | Ruta base | Ejemplo                                        |
+|-----------|-----------|------------------------------------------------|
+| Castellano| `/es/`    | `/es/preguntas/`, `/es/legislacion/LOE-2006/`   |
+| Valencià  | `/va/`    | Aviso de «en construcció»                       |
+
+Las rutas antiguas de artículos (`/es/articulos/*`) y publicaciones visuales (`/es/publicaciones/*`) redirigen a `/es/preguntas/`. Los artículos ya no se publican: el contenido Markdown queda archivado.
 
 ## Idioma: composable `useLang()`
 
@@ -98,11 +104,11 @@ La preferencia se guarda en `localStorage` con clave `ode-lang`.
 - **Fase 2** ✅ Arquitectura bilingüe y carga de contenidos desde archivos (valencià en construcció: contenido conservado, rutas desactivadas)
 - **Fase 3** ✅ Espacios de alumnado, familias y profesorado con contenido real en castellano (valencià pendiente de revisión)
 - **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (25 documentos)
-- **Fase 5** Artículos y preguntas frecuentes con carga desde Markdown/JSON
-- **Fase 6** Boletín mensual con plantilla visual
-- **Fase 7** Publicaciones visuales y exportación PNG/PDF
-- **Fase 8** Buscador local con índice generado por script
-- **Fase 9** Accesibilidad WCAG 2.2 AA, SEO, pruebas y despliegue
+- **Fase 5** ✅ Preguntas frecuentes desde JSON (82 en castellano, todas con referencia normativa). Artículos retirados de la web y archivados.
+- **Fase 6** Boletín mensual con plantilla visual (sin contenido real)
+- **Fase 7** ❌ Publicaciones visuales retiradas; su contenido se integró en preguntas frecuentes
+- **Fase 8** ✅ Buscador local con índice generado por script (107 entradas: FAQ y legislación)
+- **Fase 9** 🔄 En curso: accesibilidad WCAG 2.2 AA y SEO. Despliegue en GitHub Pages verificado.
 
 ## Reglas para agentes
 
@@ -115,12 +121,18 @@ La preferencia se guarda en `localStorage` con clave `ode-lang`.
 7. No modificar `src/types/index.ts` sin actualizar todos los archivos que usan los tipos modificados.
 8. Las traducciones van en `src/i18n/es.ts` y `src/i18n/va.ts`. Ambos archivos deben mantenerse sincronizados.
 9. No simular envíos de formulario ni almacenar datos de visitantes.
+10. Ejecutar `npm run search-index` después de cambiar FAQ o fichas legislativas.
+11. No republicar los artículos archivados sin decisión editorial explícita.
 
 ## Documento de traspaso
 
 `HANDOFF.md` recoge el estado real del proyecto (qué está publicado, qué queda pendiente y cómo verificarlo). Actualízalo al cerrar cada bloque de trabajo.
 
-## Despliegue
+## Repositorio y despliegue
+
+- Repositorio público: https://github.com/sergarb1/derechoseducativos (rama de producción `main`)
+- Web publicada: https://sergarb1.github.io/derechoseducativos/
+- GitHub Pages usa origen **GitHub Actions** (`build_type: workflow`).
 
 GitHub Actions en `.github/workflows/deploy.yml`:
 1. Valida contenidos
@@ -129,4 +141,11 @@ GitHub Actions en `.github/workflows/deploy.yml`:
 4. Construye con Vite
 5. Despliega en GitHub Pages
 
-La rama de producción es `main`.
+Cada push a `main` publica automáticamente. Si Pages no está activo en un repositorio nuevo:
+
+```bash
+gh api -X POST repos/sergarb1/derechoseducativos/pages -f build_type=workflow
+gh workflow run deploy.yml
+```
+
+La base de Vite (`/derechoseducativos/`) debe coincidir con el nombre del repositorio; si se renombra, hay que cambiarla en `vite.config.ts`.

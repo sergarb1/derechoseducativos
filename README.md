@@ -4,6 +4,9 @@
 
 Observatorio independiente que recopila, explica y difunde los derechos, obligaciones, procedimientos y normativa del sistema educativo valenciano para alumnado, familias y profesorado.
 
+**Web:** https://sergarb1.github.io/derechoseducativos/
+**Repositorio:** https://github.com/sergarb1/derechoseducativos
+
 ---
 
 ## Puesta en marcha
@@ -46,11 +49,11 @@ content/
 │   ├── categories/    Categorías temáticas
 │   └── sources/       Fuentes institucionales
 ├── es/
-│   ├── articles/      Artículos Markdown en castellano
+│   ├── articles/      Artículos Markdown archivados (no se publican)
 │   ├── faq/           Preguntas frecuentes JSON
 │   ├── newsletters/   Boletines mensuales
 │   ├── protocols/     Protocolos de actuación
-│   └── social/        Publicaciones visuales
+│   └── social/        Publicaciones visuales (sección retirada)
 └── va/
     └── ...            Equivalentes en valenciano
 ```
@@ -66,7 +69,18 @@ content/
 
 Vue 3 · TypeScript · Vite · Tailwind CSS · Vue Router · Line Awesome (Icons8)
 
-Desplegado en **GitHub Pages** (estático, sin servidor, sin base de datos).
+Estático, sin servidor, sin base de datos.
+
+## Despliegue
+
+Cada push a `main` lanza `.github/workflows/deploy.yml`: valida contenidos, regenera el índice de búsqueda, comprueba tipos, construye con Vite y publica en **GitHub Pages** (origen *GitHub Actions*).
+
+| Recurso | URL |
+|---------|-----|
+| Web | https://sergarb1.github.io/derechoseducativos/ |
+| Repositorio | https://github.com/sergarb1/derechoseducativos |
+
+La ruta base de Vite (`base: '/derechoseducativos/'`) debe coincidir con el nombre del repositorio.
 
 ## Fases
 
