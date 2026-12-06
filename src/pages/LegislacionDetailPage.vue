@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted } from 'vue'
-import { ArrowLeft, ExternalLink, Calendar, Building2, AlertTriangle, CheckCircle, Clock } from '@/utils/icons'
+import { ArrowLeft, ExternalLink, Calendar, Building2, AlertTriangle, CheckCircle, Clock, Users, List, FileSignature } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useLegislacion } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
@@ -105,6 +105,7 @@ function nombreTematica(id: string) {
             <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
               <div v-if="doc.numero" class="bg-gray-50 rounded-xl p-3">
                 <dt class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1">
+                  <FileSignature class="inline w-3 h-3 mr-0.5" aria-hidden="true" />
                   {{ props.lang === 'es' ? 'Número' : 'Número' }}
                 </dt>
                 <dd class="font-mono text-sm font-bold text-petrol-700">{{ doc.numero }}</dd>
@@ -141,6 +142,7 @@ function nombreTematica(id: string) {
             <!-- Colectivos afectados -->
             <div class="mb-6">
               <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">
+                <Users class="inline w-3 h-3 mr-0.5" aria-hidden="true" />
                 {{ props.lang === 'es' ? 'Colectivos afectados' : 'Col·lectius afectats' }}
               </p>
               <div class="flex flex-wrap gap-1.5">
@@ -157,6 +159,7 @@ function nombreTematica(id: string) {
             <!-- Temáticas -->
             <div class="mb-6">
               <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">
+                <List class="inline w-3 h-3 mr-0.5" aria-hidden="true" />
                 {{ t.legislation.filters.tematica }}
               </p>
               <div class="flex flex-wrap gap-1.5">
@@ -173,6 +176,7 @@ function nombreTematica(id: string) {
             <!-- Nota editorial -->
             <div v-if="doc.observacionesEditoriales" class="bg-amber-50 border border-amber-200 rounded-xl p-4 mb-6">
               <p class="text-[10px] font-black text-amber-700 uppercase tracking-widest mb-1">
+                <AlertTriangle class="inline w-3 h-3 mr-0.5" aria-hidden="true" />
                 {{ t.legislation.card.editorialNote }}
               </p>
               <p class="text-sm text-amber-800 leading-relaxed">{{ doc.observacionesEditoriales }}</p>

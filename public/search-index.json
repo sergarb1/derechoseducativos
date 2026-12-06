@@ -565,6 +565,41 @@
     "lang": "es"
   },
   {
+    "id": "faq-alum-123",
+    "tipo": "faq",
+    "titulo": "¿Pueden apuntar mi nombre y curso cada vez que voy al baño?",
+    "contenido": "Pueden llevar un control si es necesario y proporcionado, pero el nombre y el curso en cada salida son datos personales: deben justificarse, limitarse y custodiarse. Anotar cada salida al baño con nombre, apellidos, curso y hora es un tratamiento de datos personales. No hay una norma educativa que exija ese nivel de detalle: el centro puede implantarlo si acredita una finalidad concreta (control del absentismo, seguridad o prevención de daños) y si la medida es necesaria y proporcionada. Cuanto ",
+    "url": "/es/preguntas/#faq-alum-123",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-124",
+    "tipo": "faq",
+    "titulo": "¿Es legal cerrar los baños y abrirlos solo con llave?",
+    "contenido": "No hay una prohibición general, pero el cierre debe estar previsto en las normas del centro, ser proporcionado y garantizar el acceso cuando sea necesario. La normativa no regula con detalle el horario de los aseos. Los centros tienen autonomía para organizar sus instalaciones y pueden establecer en sus normas de organización y funcionamiento horarios de apertura, control de llaves o limitaciones de acceso por seguridad o para evitar actos vandálicos. Esa autonomía no es absoluta: la medida debe",
+    "url": "/es/preguntas/#faq-alum-124",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
     "id": "faq-alum-004",
     "tipo": "faq",
     "titulo": "He suspendido y no estoy de acuerdo con la nota, ¿puedo reclamarla?",

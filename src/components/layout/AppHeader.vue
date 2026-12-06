@@ -38,14 +38,14 @@ function isActive(to: string) {
       <div class="flex items-center justify-between h-16 gap-4">
 
         <!-- Logotipo -->
-        <RouterLink :to="homeRoute" class="flex items-center gap-2.5 group flex-shrink-0" aria-label="Inicio — Observatorio de Derechos Educativos">
+        <RouterLink :to="homeRoute" class="flex items-center gap-2.5 group flex-shrink-0" aria-label="Inicio — Derechos educativos - Comunidad Valenciana">
           <div class="relative rounded-xl overflow-hidden shadow-md shadow-petrol-100/60 group-hover:shadow-petrol-200 transition-all duration-500 bg-petrol-600 p-1.5">
             <div class="absolute inset-0 bg-gradient-to-br from-teal-400/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
             <BookOpen class="w-5 h-5 text-white relative z-20" aria-hidden="true" />
           </div>
           <div class="hidden sm:block leading-tight">
-            <div class="text-xs font-black text-petrol-900 tracking-tight uppercase font-outfit">Observatorio</div>
-            <div class="text-[10px] text-petrol-500 font-semibold tracking-wide">Derechos Educativos CV</div>
+            <div class="text-xs font-black text-petrol-900 tracking-tight uppercase font-outfit">Derechos educativos</div>
+            <div class="text-[10px] text-petrol-500 font-semibold tracking-wide">Comunidad Valenciana</div>
           </div>
         </RouterLink>
 

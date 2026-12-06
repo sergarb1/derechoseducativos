@@ -217,5 +217,80 @@
     "categorias": [
       "proteccion-datos"
     ]
+  },
+  {
+    "id": "faq-alum-123",
+    "pregunta": "¿Pueden apuntar mi nombre y curso cada vez que voy al baño?",
+    "respuestaBreve": "Pueden llevar un control si es necesario y proporcionado, pero el nombre y el curso en cada salida son datos personales: deben justificarse, limitarse y custodiarse.",
+    "explicacionAmpliada": "Anotar cada salida al baño con nombre, apellidos, curso y hora es un tratamiento de datos personales. No hay una norma educativa que exija ese nivel de detalle: el centro puede implantarlo si acredita una finalidad concreta (control del absentismo, seguridad o prevención de daños) y si la medida es necesaria y proporcionada. Cuanto más identificativo es el registro, más exigente es el juicio: en muchas situaciones basta con anotar el grupo y la hora, o con autorizar la salida sin dejar rastro individual. Si se lleva, debe guardarse en un soporte único y cerrado, accesible solo al personal autorizado (dirección, conserjería o tutoría), fuera de la vista del alumnado y sin exponerse en tablones ni listados abiertos. El tratamiento debe figurar en el registro de actividades del centro, con una finalidad declarada y un plazo de conservación corto (como máximo el curso, y menos si deja de ser necesario), informarse a las familias y destruirse de forma segura al terminar. No debería usarse para sancionar de forma automática ni para elaborar perfiles del alumnado. La Agencia Española de Protección de Datos exige minimización, limitación de finalidad y confidencialidad en cualquier tratamiento escolar, y el centro debe atender las solicitudes de acceso, rectificación o supresión.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "articulos": [
+          "Art. 5"
+        ],
+        "nota": "Deber de confidencialidad de quien accede a los datos. Los principios de minimización, limitación de finalidad y conservación están en el art. 5.1 del RGPD, que esta ley desarrolla."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "La función educativa y orientadora delimita qué datos puede tratar el centro y para qué."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-124",
+    "pregunta": "¿Es legal cerrar los baños y abrirlos solo con llave?",
+    "respuestaBreve": "No hay una prohibición general, pero el cierre debe estar previsto en las normas del centro, ser proporcionado y garantizar el acceso cuando sea necesario.",
+    "explicacionAmpliada": "La normativa no regula con detalle el horario de los aseos. Los centros tienen autonomía para organizar sus instalaciones y pueden establecer en sus normas de organización y funcionamiento horarios de apertura, control de llaves o limitaciones de acceso por seguridad o para evitar actos vandálicos. Esa autonomía no es absoluta: la medida debe ser proporcionada a la finalidad, estar escrita y ser conocida por el alumnado y las familias, y no puede convertirse en un impedimento arbitrario. Debe preverse el acceso durante los recreos y ante necesidades urgentes o previsibles (menstruación, problemas de salud, medicación, discapacidad o situaciones personales). Cerrar todos los aseos durante toda la jornada, negar la llave como castigo o impedir el acceso a quien lo necesita puede vulnerar la dignidad, la igualdad y la protección de la salud, y en el caso del alumnado con discapacidad o necesidades específicas puede ser discriminatorio. Si el cierre impide el acceso, conviene pedir por escrito al equipo directivo la justificación y el procedimiento y, si persiste, plantearlo en el Consejo Escolar, en la inspección educativa o ante el Síndic de Greuges.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 120",
+          "Art. 124"
+        ],
+        "nota": "Autonomía de organización y normas de convivencia del centro, que deben respetar los derechos del alumnado."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "articulos": [
+          "Art. 29"
+        ],
+        "nota": "Derechos del alumnado en el ámbito de la convivencia escolar."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Respuesta inclusiva y eliminación de barreras: el acceso a las instalaciones no puede excluir al alumnado con necesidades específicas."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Prohibición de discriminación y de tratos que puedan humillar o degradar a la persona."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
   }
 ]

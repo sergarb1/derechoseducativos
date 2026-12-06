@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { Search, X, FileText, HelpCircle, Scale, Newspaper, Image } from '@/utils/icons'
+import { Search, X, FileText, HelpCircle, Scale, Newspaper, Image, Filter } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useSearch } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
@@ -127,6 +127,7 @@ function highlight(text: string): string {
       <!-- Filtros -->
       <div v-if="query.trim().length >= 2 || filtroTipo || filtroColectivo" class="bg-white rounded-2xl border border-gray-100 shadow-sm p-4 mb-6">
         <div class="flex flex-wrap gap-2 items-center">
+          <Filter class="w-3.5 h-3.5 text-petrol-500 flex-shrink-0" aria-hidden="true" />
           <!-- Tipo -->
           <button
             v-for="tipo in tipos"

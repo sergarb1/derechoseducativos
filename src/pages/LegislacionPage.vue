@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
-import { Scale, Filter, X } from '@/utils/icons'
+import { Scale, Filter, X, FileText } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useLegislacion } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
@@ -160,7 +160,8 @@ const estadosDisponibles = computed(() =>
 
       <!-- Contador de resultados -->
       <div class="flex items-center justify-between mb-5">
-        <p class="text-xs text-gray-500 font-medium">
+        <p class="text-xs text-gray-500 font-medium flex items-center gap-1.5">
+          <FileText class="w-3.5 h-3.5 text-petrol-400" aria-hidden="true" />
           {{ documentosFiltrados.length }}
           {{ documentosFiltrados.length === 1
             ? (props.lang === 'es' ? 'documento' : 'document')

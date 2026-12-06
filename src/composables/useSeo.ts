@@ -12,7 +12,7 @@ interface SeoOptions {
 }
 
 export function useSeo(opts: SeoOptions) {
-  const siteName = 'Observatorio de Derechos Educativos CV'
+  const siteName = 'Derechos educativos - Comunidad Valenciana'
   const fullTitle = opts.title !== siteName ? `${opts.title} · ${siteName}` : siteName
 
   document.title = fullTitle

@@ -1,4 +1,4 @@
-# Observatorio de Derechos Educativos CV
+# Derechos educativos - Comunidad Valenciana
 
 **Conocer los derechos. Comprender la normativa. Saber cómo actuar.**
 

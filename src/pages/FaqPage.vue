@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
-import { HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink } from '@/utils/icons'
+import { HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink, BookOpen, List } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useFaq, useCategorias, useLegislacion } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
@@ -118,7 +118,8 @@ const hasFilters = computed(() =>
 
         <!-- Temáticas -->
         <div class="pt-4 mt-4 border-t border-gray-100">
-          <p class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-2">
+          <p class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-2 flex items-center gap-1.5">
+            <List class="w-3.5 h-3.5 text-teal-500" aria-hidden="true" />
             {{ props.lang === 'es' ? 'Explora por tema' : 'Explora per tema' }}
           </p>
           <div class="flex flex-wrap gap-1.5">
@@ -229,9 +230,15 @@ const hasFilters = computed(() =>
               </div>
 
               <!-- Explicación ampliada -->
-              <p class="text-sm text-gray-600 leading-relaxed mb-4 pl-6">
-                {{ item.explicacionAmpliada }}
-              </p>
+              <div class="mb-4 pl-6">
+                <p class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-1.5 flex items-center gap-1.5">
+                  <BookOpen class="w-3 h-3 text-petrol-400" aria-hidden="true" />
+                  {{ props.lang === 'es' ? 'Explicación' : 'Explicació' }}
+                </p>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  {{ item.explicacionAmpliada }}
+                </p>
+              </div>
 
               <!-- Base normativa -->
               <div v-if="item.referencias?.length" class="mb-4 pl-6">

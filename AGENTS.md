@@ -1,4 +1,4 @@
-# AGENTS.md — Observatorio de Derechos Educativos CV
+# AGENTS.md — Derechos educativos - Comunidad Valenciana
 
 Este archivo describe la arquitectura, las convenciones y las reglas para cualquier agente o desarrollador que trabaje en este proyecto.
 
@@ -104,10 +104,10 @@ La preferencia se guarda en `localStorage` con clave `ode-lang`.
 - **Fase 2** ✅ Arquitectura bilingüe y carga de contenidos desde archivos (valencià en construcció: contenido conservado, rutas desactivadas)
 - **Fase 3** ✅ Espacios de alumnado, familias y profesorado con contenido real en castellano (valencià pendiente de revisión)
 - **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (25 documentos)
-- **Fase 5** ✅ Preguntas frecuentes desde JSON (82 en castellano, todas con referencia normativa). Artículos retirados de la web y archivados.
+- **Fase 5** ✅ Preguntas frecuentes desde JSON (84 en castellano, todas con referencia normativa). Artículos retirados de la web y archivados.
 - **Fase 6** Boletín mensual con plantilla visual (sin contenido real)
 - **Fase 7** ❌ Publicaciones visuales retiradas; su contenido se integró en preguntas frecuentes
-- **Fase 8** ✅ Buscador local con índice generado por script (107 entradas: FAQ y legislación)
+- **Fase 8** ✅ Buscador local con índice generado por script (109 entradas: FAQ y legislación)
 - **Fase 9** 🔄 En curso: accesibilidad WCAG 2.2 AA y SEO. Despliegue en GitHub Pages verificado.
 
 ## Reglas para agentes

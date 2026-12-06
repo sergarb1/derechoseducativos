@@ -5,8 +5,8 @@ export const es = {
 
   // Identidad
   site: {
-    name: 'Observatorio de Derechos Educativos',
-    shortName: 'Observatorio',
+    name: 'Derechos educativos',
+    shortName: 'Derechos educativos',
     region: 'Comunitat Valenciana',
     tagline: 'Conocer los derechos. Comprender la normativa. Saber cómo actuar.',
     description:
@@ -220,7 +220,7 @@ export const es = {
     independence: 'Observatorio independiente. No afiliado a ninguna administración pública.',
     noLegal:
       'La información publicada es divulgativa. No constituye asesoramiento jurídico. Verifica siempre las fuentes oficiales.',
-    rights: '© Observatorio de Derechos Educativos CV',
+    rights: '© Derechos educativos - Comunidad Valenciana',
   },
 
   // Accesibilidad y estados genéricos

@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import {
   ArrowRight, Users, GraduationCap, BookOpen, Search,
-  Scale, HelpCircle, Shield, ChevronRight, FileText
+  Scale, HelpCircle, Shield, ChevronRight, FileText, CheckCircle
 } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import LegislacionCard from '@/components/cards/LegislacionCard.vue'
@@ -100,7 +100,7 @@ const audienceCards = computed(() => [
 
 const stats = computed(() => [
   { icon: FileText,  value: '25', label: 'Documentos catalogados' },
-  { icon: HelpCircle,value: '82', label: 'Preguntas frecuentes' },
+  { icon: HelpCircle,value: '84', label: 'Preguntas frecuentes' },
   { icon: Shield,    value: '100%', label: 'Fuentes verificadas' },
 ])
 
@@ -147,7 +147,7 @@ const principles = computed(() => props.lang === 'es'
               :key="p"
               class="inline-flex items-center gap-1.5 bg-white text-petrol-700 px-3 py-1 rounded-full text-xs font-bold border border-petrol-100 shadow-sm"
             >
-              <span class="w-1.5 h-1.5 rounded-full bg-teal-400 flex-shrink-0" aria-hidden="true" />
+              <CheckCircle class="w-3 h-3 text-teal-500 flex-shrink-0" aria-hidden="true" />
               {{ p }}
             </span>
           </div>
@@ -314,6 +314,7 @@ const principles = computed(() => props.lang === 'es'
             {{ t.nav.faq }}
           </RouterLink>
           <RouterLink :to="routes.about" class="btn-secondary">
+            <BookOpen class="w-4 h-4" aria-hidden="true" />
             {{ t.nav.about }}
             <ChevronRight class="w-4 h-4" aria-hidden="true" />
           </RouterLink>

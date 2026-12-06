@@ -10,11 +10,13 @@ import {
   lasArrowLeft, lasArrowRight, lasBalanceScale, lasBars, lasBookOpen,
   lasBriefcase, lasBuilding, lasBullhorn, lasCalendarAlt, lasChalkboardTeacher,
   lasCheckCircle, lasChevronDown, lasChevronLeft, lasChevronRight,
-  lasClipboardCheck, lasClock, lasExclamationTriangle, lasExternalLinkAlt,
-  lasFileAlt, lasFilter, lasGraduationCap, lasHandshake, lasHardHat,
-  lasHeartbeat, lasHome, lasImage, lasLightbulb, lasLock, lasMagic,
-  lasNewspaper, lasPrint, lasQuestionCircle, lasSchool, lasSearch, lasShareAlt,
-  lasShieldAlt, lasSyncAlt, lasTimes, lasTimesCircle, lasUsers, lasVoteYea,
+  lasClipboardCheck, lasClock, lasComments, lasDoorOpen, lasEnvelope,
+  lasExclamationTriangle, lasExternalLinkAlt, lasFileAlt, lasFileSignature,
+  lasFilter, lasGraduationCap, lasHandHoldingHeart, lasHandshake, lasHardHat,
+  lasHeartbeat, lasHome, lasImage, lasInfoCircle, lasKey, lasLandmark,
+  lasLightbulb, lasListUl, lasLock, lasMagic, lasNewspaper, lasPrint,
+  lasQuestionCircle, lasSchool, lasSearch, lasShareAlt, lasShieldAlt,
+  lasSyncAlt, lasTimes, lasTimesCircle, lasToilet, lasUsers, lasVoteYea,
 } from 'line-awesome'
 
 function icono(iconData: IconData) {
@@ -74,3 +76,13 @@ export const Users = icono(lasUsers)
 export const Vote = icono(lasVoteYea)
 export const X = icono(lasTimes)
 export const XCircle = icono(lasTimesCircle)
+export const Comments = icono(lasComments)
+export const DoorOpen = icono(lasDoorOpen)
+export const Mail = icono(lasEnvelope)
+export const FileSignature = icono(lasFileSignature)
+export const HandHeart = icono(lasHandHoldingHeart)
+export const Info = icono(lasInfoCircle)
+export const Key = icono(lasKey)
+export const Landmark = icono(lasLandmark)
+export const List = icono(lasListUl)
+export const Toilet = icono(lasToilet)

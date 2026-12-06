@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
-import { Shield, BookOpen, Scale, Users, CheckCircle } from '@/utils/icons'
+import { Shield, BookOpen, Scale, Users, CheckCircle, Landmark, Lock, Mail, Info } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useSeo } from '@/composables/useSeo'
 import type { Lang } from '@/types'
@@ -61,13 +61,14 @@ const fuentes = [
       <section aria-labelledby="mision-heading">
         <div class="bg-petrol-800 rounded-2xl p-6 sm:p-8">
           <div class="h-0.5 w-10 bg-teal-400 rounded-full mb-5" aria-hidden="true" />
-          <h2 id="mision-heading" class="font-outfit font-black text-xl text-white mb-3">
+          <h2 id="mision-heading" class="font-outfit font-black text-xl text-white mb-3 flex items-center gap-2">
+            <Landmark class="w-5 h-5 text-teal-300" aria-hidden="true" />
             {{ props.lang === 'es' ? 'Misión' : 'Missió' }}
           </h2>
           <p class="text-petrol-200 leading-relaxed text-sm">
             {{ props.lang === 'es'
-              ? 'El Observatorio de Derechos Educativos CV transforma normativa, resoluciones, protocolos y preguntas cotidianas en información útil y verificable para alumnado, familias y profesorado de la Comunitat Valenciana. La legislación educativa debe ser comprensible para las personas a las que afecta.'
-              : "L'Observatori de Drets Educatius CV transforma normativa, resolucions, protocols i preguntes quotidianes en informació útil i verificable per a l'alumnat, les famílies i el professorat de la Comunitat Valenciana. La legislació educativa ha de ser comprensible per a les persones a qui afecta." }}
+              ? 'Derechos educativos - Comunidad Valenciana transforma normativa, resoluciones, protocolos y preguntas cotidianas en información útil y verificable para alumnado, familias y profesorado de la Comunitat Valenciana. La legislación educativa debe ser comprensible para las personas a las que afecta.'
+              : "Drets educatius - Comunitat Valenciana transforma normativa, resolucions, protocols i preguntes quotidianes en informació útil i verificable per a l'alumnat, les famílies i el professorat de la Comunitat Valenciana. La legislació educativa ha de ser comprensible per a les persones a qui afecta." }}
           </p>
         </div>
       </section>
@@ -126,11 +127,15 @@ const fuentes = [
 
       <!-- Aviso legal -->
       <section id="aviso-legal" aria-labelledby="legal-heading">
-        <h2 id="legal-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4">
+        <h2 id="legal-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4 flex items-center gap-3">
+          <Scale class="w-4 h-4 text-petrol-500" aria-hidden="true" />
           {{ t.footer.legal }}
         </h2>
         <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-5 text-sm text-gray-700 leading-relaxed space-y-3">
-          <p>{{ t.footer.noLegal }}</p>
+          <p class="flex items-start gap-2">
+            <Info class="w-4 h-4 text-petrol-400 flex-shrink-0 mt-0.5" aria-hidden="true" />
+            <span>{{ t.footer.noLegal }}</span>
+          </p>
           <p>
             {{ props.lang === 'es'
               ? 'El observatorio es un proyecto editorial independiente. No está afiliado ni representa a ninguna administración pública, partido político, sindicato ni asociación. Las interpretaciones publicadas son orientativas y no constituyen dictamen jurídico.'
@@ -141,7 +146,8 @@ const fuentes = [
 
       <!-- Privacidad -->
       <section id="privacidad" aria-labelledby="privacy-heading">
-        <h2 id="privacy-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4">
+        <h2 id="privacy-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4 flex items-center gap-3">
+          <Lock class="w-4 h-4 text-petrol-500" aria-hidden="true" />
           {{ t.footer.privacy }}
         </h2>
         <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-5 text-sm text-gray-700 leading-relaxed">
@@ -155,7 +161,8 @@ const fuentes = [
 
       <!-- Contacto -->
       <section id="contacto" aria-labelledby="contact-heading">
-        <h2 id="contact-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4">
+        <h2 id="contact-heading" class="font-outfit font-black text-lg uppercase tracking-widest text-slate-700 mb-4 flex items-center gap-3">
+          <Mail class="w-4 h-4 text-petrol-500" aria-hidden="true" />
           {{ t.footer.contact }}
         </h2>
         <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-5 text-sm text-gray-700 leading-relaxed">

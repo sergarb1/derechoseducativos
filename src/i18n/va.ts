@@ -7,8 +7,8 @@ export const va: Translations = {
 
   // Identitat
   site: {
-    name: 'Observatori de Drets Educatius',
-    shortName: 'Observatori',
+    name: 'Drets educatius',
+    shortName: 'Drets educatius',
     region: 'Comunitat Valenciana',
     tagline: 'Conèixer els drets. Comprendre la normativa. Saber com actuar.',
     description:
@@ -222,7 +222,7 @@ export const va: Translations = {
     independence: 'Observatori independent. No afiliat a cap administració pública.',
     noLegal:
       'La informació publicada és divulgativa. No constitueix assessorament jurídic. Verifica sempre les fonts oficials.',
-    rights: '© Observatori de Drets Educatius CV',
+    rights: '© Drets educatius - Comunitat Valenciana',
   },
 
   // Accessibilitat i estats genèrics

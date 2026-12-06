@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted } from 'vue'
-import { ArrowRight, GraduationCap, Users, BookOpen, Scale } from '@/utils/icons'
+import { ArrowRight, GraduationCap, Users, BookOpen, Scale, List, HelpCircle } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useFaq, useCategorias } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
@@ -102,10 +102,12 @@ onMounted(() => useSeo({
         <!-- Stats rápidos -->
         <div class="mt-8 flex flex-wrap gap-4">
           <div class="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2 flex items-center gap-2">
+            <HelpCircle class="w-4 h-4 text-white/60" aria-hidden="true" />
             <span class="font-outfit font-black text-lg text-white">{{ preguntas.length }}</span>
             <span class="text-xs text-white/70">{{ props.lang === 'es' ? 'preguntas' : 'preguntes' }}</span>
           </div>
           <div class="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2 flex items-center gap-2">
+            <List class="w-4 h-4 text-white/60" aria-hidden="true" />
             <span class="font-outfit font-black text-lg text-white">{{ categorias.length }}</span>
             <span class="text-xs text-white/70">{{ props.lang === 'es' ? 'temas' : 'temes' }}</span>
           </div>
@@ -119,7 +121,10 @@ onMounted(() => useSeo({
       <section v-if="categorias.length" aria-labelledby="cats-heading">
         <div class="flex items-center gap-4 mb-6">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent via-slate-200 to-slate-200" aria-hidden="true" />
-          <h2 id="cats-heading" class="font-outfit font-black text-sm uppercase tracking-widest text-slate-500 shrink-0">
+          <h2 id="cats-heading" class="font-outfit font-black text-sm uppercase tracking-widest text-slate-500 shrink-0 flex items-center gap-2">
+            <span class="bg-white border border-slate-200 p-1 rounded-lg" aria-hidden="true">
+              <List class="w-3.5 h-3.5 text-petrol-500" />
+            </span>
             {{ props.lang === 'es' ? 'Temas cubiertos' : 'Temes coberts' }}
           </h2>
           <span class="h-px flex-1 bg-gradient-to-l from-transparent via-slate-200 to-slate-200" aria-hidden="true" />
@@ -141,7 +146,10 @@ onMounted(() => useSeo({
       <section v-if="preguntas.length" aria-labelledby="faq-heading">
         <div class="flex items-center gap-4 mb-8">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent via-slate-200 to-slate-200" aria-hidden="true" />
-          <h2 id="faq-heading" class="font-outfit font-black text-sm uppercase tracking-widest text-slate-500 shrink-0">
+          <h2 id="faq-heading" class="font-outfit font-black text-sm uppercase tracking-widest text-slate-500 shrink-0 flex items-center gap-2">
+            <span class="bg-white border border-slate-200 p-1 rounded-lg" aria-hidden="true">
+              <HelpCircle class="w-3.5 h-3.5 text-petrol-500" />
+            </span>
             {{ t.nav.faq }}
           </h2>
           <span class="h-px flex-1 bg-gradient-to-l from-transparent via-slate-200 to-slate-200" aria-hidden="true" />
