@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted, watch, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import {
   HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink,
@@ -27,7 +27,24 @@ onMounted(() => {
     lang: props.lang,
   })
   aplicarQuery()
+  bajarAPreguntaCompartida()
 })
+
+// Un enlace compartido (?faq=…) llega con la pregunta ya desplegada, pero la
+// página carga arriba: bajamos hasta ella dejando libre la cabecera fija.
+async function bajarAPreguntaCompartida() {
+  const faq = route.query.faq
+  if (typeof faq !== 'string') return
+  await nextTick()
+  const boton = document.getElementById(`faq-btn-${faq}`)
+  if (!boton) return
+  const cabecera = document.querySelector('header')
+  const margen = (cabecera?.getBoundingClientRect().height ?? 0) + 16
+  window.setTimeout(() => {
+    const top = boton.getBoundingClientRect().top + window.scrollY - margen
+    window.scrollTo({ top, behavior: 'smooth' })
+  }, 150)
+}
 
 const filtroColectivo  = ref<Colectivo | null>(null)
 const filtroCategoria  = ref<string | null>(null)
