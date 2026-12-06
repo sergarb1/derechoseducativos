@@ -1,0 +1,138 @@
+[
+  {
+    "id": "faq-alum-131",
+    "pregunta": "¿Qué niveles de FP hay y cuál me toca según mis estudios?",
+    "respuestaBreve": "El sistema integra grados básico, medio y superior, además de cursos de especialización y formación profesional para el empleo.",
+    "explicacionAmpliada": "La Ley Orgánica 3/2022 reorganiza la Formación Profesional en un sistema integrado. Incluye el Grado Básico, el Grado Medio y el Grado Superior, así como cursos de especialización y acciones formativas para personas trabajadoras. Cada nivel tiene requisitos de acceso y una titulación propia. La oferta concreta de cada centro y las plazas disponibles se publican cada curso por la Administración educativa.",
+    "referencias": [
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Ordenación e integración de la Formación Profesional."
+      },
+      {
+        "documentoId": "RD-659-2023",
+        "nota": "Desarrollo de la ordenación del Sistema de Formación Profesional."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-alum-132",
+    "pregunta": "¿Puedo hacer un Grado Superior de FP sin Bachillerato?",
+    "respuestaBreve": "Sí, si se cumple alguno de los requisitos alternativos previstos, como determinados títulos de FP o la prueba de acceso.",
+    "explicacionAmpliada": "El acceso al Grado Superior no exige necesariamente el título de Bachiller. También puede accederse con determinados títulos de Técnico de Grado Medio, mediante la prueba de acceso correspondiente o acreditando experiencia laboral en los supuestos previstos. Cada vía tiene requisitos y plazos propios. La información concreta debe consultarse en la convocatoria anual de admisión de la Comunitat Valenciana.",
+    "referencias": [
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Requisitos de acceso a los ciclos formativos."
+      },
+      {
+        "documentoId": "RD-659-2023",
+        "nota": "Desarrollo del acceso y la ordenación del sistema."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional"
+    ]
+  },
+  {
+    "id": "faq-alum-133",
+    "pregunta": "¿Qué es la formación en empresa de la FP y es obligatoria?",
+    "respuestaBreve": "Es la parte formativa que se desarrolla en un entorno laboral. Su duración y organización dependen del ciclo y del modelo de FP.",
+    "explicacionAmpliada": "La formación en empresa forma parte del currículo de la Formación Profesional y busca que el alumnado aplique lo aprendido en un contexto real de trabajo. Puede adoptar modalidades distintas, incluida la FP dual. La duración y los requisitos se fijan en la normativa del ciclo y en el convenio con la empresa colaboradora. Durante esta fase, el alumnado mantiene su condición de alumno y debe contar con tutela y seguimiento del centro.",
+    "referencias": [
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Formación en empresa y FP dual."
+      },
+      {
+        "documentoId": "RD-659-2023",
+        "nota": "Ordenación de la formación en el entorno laboral."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "formacion-profesional"
+    ]
+  },
+  {
+    "id": "faq-alum-134",
+    "pregunta": "Ya he cursado módulos de FP, ¿me los pueden convalidar?",
+    "respuestaBreve": "Puede solicitarse la convalidación o exención de módulos conforme a la normativa, pero no es automática.",
+    "explicacionAmpliada": "La convalidación exige que los estudios previos o la experiencia profesional acreditada se correspondan con los resultados de aprendizaje del módulo. La solicitud se presenta en el centro donde se va a cursar el ciclo, aportando la documentación acreditativa. La decisión corresponde al centro o a la Administración según el caso y debe ser motivada. Es recomendable solicitarla antes de la matrícula para conocer su incidencia en el itinerario.",
+    "referencias": [
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Reconocimiento de aprendizajes y convalidaciones."
+      },
+      {
+        "documentoId": "RD-659-2023",
+        "nota": "Procedimientos de reconocimiento y acreditación."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "evaluacion"
+    ]
+  },
+  {
+    "id": "faq-alum-135",
+    "pregunta": "¿Cómo reclamo una nota en Formación Profesional?",
+    "respuestaBreve": "Solicita por escrito la revisión ante el profesorado o la dirección del centro y, si se mantiene, recurre por los cauces administrativos.",
+    "explicacionAmpliada": "La reclamación debe presentarse por escrito, identificando el módulo, la calificación y los motivos, y solicitando el acceso a las pruebas y a los criterios aplicados. El centro debe responder de forma motivada en el plazo que fije su normativa. Si la respuesta no es satisfactoria, puede acudirse a la Inspección de Educación y, en su caso, interponer recurso administrativo. Los plazos son breves: conviene consultar la convocatoria o la resolución de calificaciones del curso.",
+    "referencias": [
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Garantías del interesado y régimen de recursos."
+      },
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Evaluación y acreditación de la Formación Profesional."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "reclamaciones",
+      "evaluacion"
+    ]
+  }
+]

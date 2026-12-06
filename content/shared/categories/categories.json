@@ -1,0 +1,110 @@
+[
+  {
+    "id": "derechos-y-deberes",
+    "slug": "derechos-y-deberes",
+    "nombreEs": "Derechos y deberes",
+    "nombreVa": "Drets i deures",
+    "descripcionEs": "Derechos y obligaciones reconocidos por la normativa educativa.",
+    "descripcionVa": "Drets i obligacions reconeguts per la normativa educativa.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "evaluacion",
+    "slug": "evaluacion",
+    "nombreEs": "Evaluación y calificaciones",
+    "nombreVa": "Avaluació i qualificacions",
+    "descripcionEs": "Procedimientos de evaluación, calificaciones y reclamaciones académicas.",
+    "descripcionVa": "Procediments d'avaluació, qualificacions i reclamacions acadèmiques.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "reclamaciones",
+    "slug": "reclamaciones",
+    "nombreEs": "Reclamaciones",
+    "nombreVa": "Reclamacions",
+    "descripcionEs": "Procedimientos para reclamar decisiones académicas o administrativas.",
+    "descripcionVa": "Procediments per a reclamar decisions acadèmiques o administratives.",
+    "colectivos": ["alumnado", "familias"]
+  },
+  {
+    "id": "convivencia",
+    "slug": "convivencia",
+    "nombreEs": "Convivencia escolar",
+    "nombreVa": "Convivència escolar",
+    "descripcionEs": "Normas de convivencia, disciplina y protocolos de actuación.",
+    "descripcionVa": "Normes de convivència, disciplina i protocols d'actuació.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "acoso-escolar",
+    "slug": "acoso-escolar",
+    "nombreEs": "Acoso escolar",
+    "nombreVa": "Assetjament escolar",
+    "descripcionEs": "Protocolos, obligaciones y derechos ante situaciones de acoso escolar.",
+    "descripcionVa": "Protocols, obligacions i drets davant situacions d'assetjament escolar.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "proteccion-datos",
+    "slug": "proteccion-datos",
+    "nombreEs": "Protección de datos",
+    "nombreVa": "Protecció de dades",
+    "descripcionEs": "Tratamiento de datos personales en el sistema educativo.",
+    "descripcionVa": "Tractament de dades personals en el sistema educatiu.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "atencion-diversidad",
+    "slug": "atencion-diversidad",
+    "nombreEs": "Atención a la diversidad",
+    "nombreVa": "Atenció a la diversitat",
+    "descripcionEs": "Inclusión educativa y atención al alumnado con necesidades específicas.",
+    "descripcionVa": "Inclusió educativa i atenció a l'alumnat amb necessitats específiques.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  },
+  {
+    "id": "accidentes-escolares",
+    "slug": "accidentes-escolares",
+    "nombreEs": "Accidentes escolares",
+    "nombreVa": "Accidents escolars",
+    "descripcionEs": "Responsabilidad, procedimientos y derechos ante accidentes en el centro.",
+    "descripcionVa": "Responsabilitat, procediments i drets davant accidents al centre.",
+    "colectivos": ["familias", "profesorado"]
+  },
+  {
+    "id": "escolarizacion",
+    "slug": "escolarizacion",
+    "nombreEs": "Escolarización y admisión",
+    "nombreVa": "Escolarització i admissió",
+    "descripcionEs": "Proceso de admisión, escolarización y cambio de centro.",
+    "descripcionVa": "Procés d'admissió, escolarització i canvi de centre.",
+    "colectivos": ["familias"]
+  },
+  {
+    "id": "formacion-profesional",
+    "slug": "formacion-profesional",
+    "nombreEs": "Formación Profesional",
+    "nombreVa": "Formació Professional",
+    "descripcionEs": "Derechos, evaluación y procedimientos específicos de FP.",
+    "descripcionVa": "Drets, avaluació i procediments específics de FP.",
+    "colectivos": ["alumnado", "profesorado"]
+  },
+  {
+    "id": "proteccion-juridica",
+    "slug": "proteccion-juridica",
+    "nombreEs": "Protección jurídica del profesorado",
+    "nombreVa": "Protecció jurídica del professorat",
+    "descripcionEs": "Amparo legal y procedimientos ante agresiones o situaciones conflictivas.",
+    "descripcionVa": "Empara legal i procediments davant agressions o situacions conflictives.",
+    "colectivos": ["profesorado"]
+  },
+  {
+    "id": "participacion",
+    "slug": "participacion",
+    "nombreEs": "Participación en los centros",
+    "nombreVa": "Participació als centres",
+    "descripcionEs": "Órganos de participación, consejos escolares y APA.",
+    "descripcionVa": "Òrgans de participació, consells escolars i AMPA.",
+    "colectivos": ["alumnado", "familias", "profesorado"]
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "faq-alum-004",
+    "pregunta": "He suspendido y no estoy de acuerdo con la nota, ¿puedo reclamarla?",
+    "respuestaBreve": "Sí. Puedes pedir la revisión de la calificación siguiendo el procedimiento del centro y la normativa autonómica; no es un favor ni una queja informal.",
+    "explicacionAmpliada": "La calificación debe responder a criterios de evaluación públicos y objetivos. Lo habitual es pedir primero por escrito al profesor o al departamento que explique la nota y revise las pruebas; si se mantiene, se presenta reclamación ante la dirección del centro y, después, ante la Inspección de Educación. Los plazos y el órgano competente cambian según la etapa (ESO, Bachillerato o FP), así que consulta la normativa vigente y el calendario del centro en lugar de fiarte de plazos de memoria. Guarda copia de todo lo que entregues y pide una respuesta por escrito. La revisión debe estar motivada: no vale un «no» sin explicación, pero tampoco se trata de subir la nota sin justificar qué criterio se aplicó mal.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "La evaluación debe ser continua, formativa y basada en criterios objetivos; el alumnado tiene derecho a conocerlos."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Ordenación y enseñanzas mínimas de la ESO; concreta el marco de evaluación y promoción."
+      },
+      {
+        "documentoId": "DECRETO-107-2022-CV",
+        "nota": "Ordenación y currículo de la ESO en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ]
+  },
+  {
+    "id": "faq-alum-005",
+    "pregunta": "He contado que un compañero me acosa y el centro no hace nada, ¿qué puedo hacer?",
+    "respuestaBreve": "El centro tiene que activar el protocolo de acoso y dejar constancia de las actuaciones. Si no lo hace, pídelo por escrito y acude a Inspección y a la Conselleria.",
+    "explicacionAmpliada": "El acoso no es un conflicto privado que se resuelva con una mediación entre iguales. Cuando se comunica una situación de violencia o acoso, el centro debe recoger la información, adoptar medidas de protección inmediatas para quien lo sufre y activar el protocolo previsto en la normativa de convivencia; también debe informar a las familias y coordinarse con la Inspección de Educación. Tú o tu familia podéis pedir por escrito que se active el protocolo, qué medidas se han adoptado y cuándo se van a revisar. Si el centro minimiza lo ocurrido o no responde, reclama ante la dirección, la Inspección y la Conselleria; si hay indicios de delito, puede acudirse a la Fiscalía de Menores o a las fuerzas de seguridad. Guarda mensajes, capturas y el nombre de posibles testigos, y no borres nada. Los pasos concretos del protocolo deben comprobarse en la normativa vigente.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar en el DOGV la numeración de artículos y los pasos del protocolo."
+      },
+      {
+        "documentoId": "LOPIVI-2021",
+        "nota": "Obligación de los centros y del personal de actuar y proteger ante situaciones de violencia contra la infancia."
+      },
+      {
+        "documentoId": "ORDEN-62-2014-CV",
+        "nota": "Regula los planes de convivencia y los protocolos de actuación ante violencia escolar. Ficha marcada como pendiente de comprobación: verificar su vigencia antes de citarla como normativa aplicable."
+      }
+    ],
+    "articulosRelacionados": [
+      "acoso-escolar-obligaciones-centro"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-alum-006",
+    "pregunta": "¿Puede el centro usar la foto de mi hijo en la memoria de curso o en el vídeo de graduación?",
+    "respuestaBreve": "Para difundirla fuera del ámbito escolar necesita una base jurídica y, cuando corresponda, consentimiento informado; una autorización general del curso no cubre cualquier uso.",
+    "explicacionAmpliada": "Una cosa es la foto para el expediente o el aula virtual y otra distribuir imágenes en una memoria, un vídeo de graduación o redes sociales. La imagen es un dato personal: el centro debe informar para qué la usa, dónde se va a difundir y durante cuánto tiempo, y recabar el consentimiento cuando esa sea la base jurídica aplicable. Una autorización firmada al inicio del curso no vale para cualquier uso futuro ni para ceder las imágenes a terceros; si dijiste que no, el centro debe respetarlo y ofrecer una alternativa, como no incluir al alumno o usar una imagen no identificable. Pide por escrito el uso previsto y, si se difunde sin base jurídica, solicita la retirada y reclama ante la dirección y ante la Agencia Española de Protección de Datos.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "articulos": [
+          "Art. 6",
+          "Art. 7"
+        ],
+        "nota": "La imagen es un dato personal; el consentimiento y el tratamiento de datos de menores se regulan en estos preceptos."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "El respeto a los derechos fundamentales forma parte de los principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-alum-007",
+    "pregunta": "¿Tengo derecho a saber con qué criterios me van a calificar?",
+    "respuestaBreve": "Sí. Los criterios de evaluación y calificación deben ser públicos, concretos y conocerse antes de la evaluación, no después.",
+    "explicacionAmpliada": "La nota no puede depender de un criterio improvisado al corregir. El centro debe informar al inicio del curso de los criterios de evaluación y calificación de cada materia, y el profesorado debe aplicarlos de forma coherente durante todo el proceso. Si descubres criterios nuevos al recibir la nota, o no se te explicó cómo se calculaba, pide por escrito los criterios y la desagregación de tu calificación. Si la evaluación no se ajusta a lo publicado, puedes reclamar siguiendo el procedimiento del centro y, después, ante la Inspección de Educación. Guarda la programación o el documento donde se informaron los criterios: es la referencia para contrastar la nota.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "La evaluación debe ser continua, formativa y basada en criterios objetivos; el alumnado tiene derecho a conocerlos."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Ordenación y enseñanzas mínimas de la ESO; concreta el marco de evaluación."
+      },
+      {
+        "documentoId": "DECRETO-107-2022-CV",
+        "nota": "Ordenación y currículo de la ESO en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ]
+  }
+]

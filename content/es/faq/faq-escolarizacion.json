@@ -1,0 +1,165 @@
+[
+  {
+    "id": "faq-fam-141",
+    "pregunta": "¿Cómo pido plaza en un colegio público o concertado?",
+    "respuestaBreve": "A través del procedimiento de admisión que convoca cada curso la Conselleria, presentando la solicitud en los plazos y por los medios indicados.",
+    "explicacionAmpliada": "La admisión del alumnado en centros sostenidos con fondos públicos se rige por un procedimiento anual. La solicitud se presenta en el centro solicitado o por la vía electrónica habilitada, dentro del plazo publicado. Es posible solicitar varios centros por orden de preferencia. Las fechas, la documentación y el baremo se publican en la convocatoria del curso, por lo que deben consultarse cada año y no darse por supuestos de un curso anterior.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 84"
+        ],
+        "nota": "Principios de admisión de alumnado en centros públicos y concertados."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Presentación de solicitudes y obligación de resolver."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-142",
+    "pregunta": "Hay más solicitudes que plazas, ¿con qué criterios las reparten?",
+    "respuestaBreve": "Se aplican criterios objetivos como la existencia de hermanos en el centro, la proximidad del domicilio o la renta, con el desarrollo que fije la convocatoria.",
+    "explicacionAmpliada": "La normativa básica prohíbe la discriminación y exige criterios objetivos y transparentes. Entre los criterios habituales están la presencia de hermanos matriculados, la proximidad del domicilio o del lugar de trabajo, y determinadas situaciones familiares o de renta. Cada convocatoria concreta la puntuación y la documentación acreditativa. Las listas de admitidos y las puntuaciones deben publicarse, y contra el resultado cabe reclamación en los plazos previstos.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 84"
+        ],
+        "nota": "Criterios de admisión y garantías de igualdad."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Prohibición de discriminación en el acceso a la educación."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-143",
+    "pregunta": "Nos mudamos y queremos cambiar a nuestro hijo de centro a mitad de curso, ¿se puede?",
+    "respuestaBreve": "Sí, si existe plaza en el centro de destino y se cumplen los requisitos. No es un derecho automático a cualquier centro.",
+    "explicacionAmpliada": "El cambio de centro a lo largo del curso se tramita como una solicitud de admisión fuera del plazo ordinario. Se atiende según la disponibilidad de plazas y las causas alegadas (traslado de domicilio, cambio de trabajo, motivos de salud, entre otras). El centro de origen debe facilitar el traslado de la documentación académica. Si la solicitud se deniega, conviene pedir la resolución por escrito para poder reclamarla.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 84"
+        ],
+        "nota": "Marco general de la admisión y de los cambios de centro."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Resolución motivada y recursos."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-144",
+    "pregunta": "¿Qué papeles me van a pedir para matricular a mi hijo?",
+    "respuestaBreve": "Habitualmente, identificación del alumno y de sus representantes, libro de familia o documentación equivalente y expediente o certificado académico.",
+    "explicacionAmpliada": "La documentación exacta se indica en la convocatoria de matrícula de cada curso. Con carácter general se solicita la identificación de los representantes legales, la del alumno, el libro de familia o la documentación que acredite la relación, y el expediente o certificado de estudios previos cuando procede. El centro no debería exigir documentos no previstos ni datos innecesarios. Si se pide información de salud, debe justificarse su necesidad para la atención del alumno.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Minimización de datos en la recogida de documentación."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Marco de escolarización y matrícula."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-fam-145",
+    "pregunta": "¿Es obligatorio pagar la cuota del centro o del AMPA?",
+    "respuestaBreve": "La enseñanza básica es gratuita. En los centros sostenidos con fondos públicos no pueden exigirse cuotas obligatorias por la actividad docente.",
+    "explicacionAmpliada": "La gratuidad de la enseñanza básica impide condicionar la matriculación o la asistencia a clase al pago de una cuota. Los centros pueden recibir aportaciones voluntarias para actividades complementarias o servicios, pero deben ser efectivamente voluntarias y no pueden sustituir la financiación pública de las enseñanzas. Las cuotas de comedor, transporte o material deben ajustarse a su normativa específica. Si se condiciona la escolarización al pago, puede reclamarse ante la dirección, la Inspección y la Administración educativa.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Principio de gratuidad de la enseñanza básica."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Reclamaciones ante la Administración."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-146",
+    "pregunta": "¿Es obligatorio el periodo de adaptación en Infantil?",
+    "respuestaBreve": "No es una obligación legal uniforme, pero los centros suelen organizarlo por su autonomía pedagógica para facilitar la incorporación.",
+    "explicacionAmpliada": "La normativa de Educación Infantil no impone un modelo único de periodo de adaptación. Los centros pueden organizar una incorporación gradual durante los primeros días, con criterios pedagógicos y de organización. Esa organización debe respetar la igualdad del alumnado y no puede convertirse en una discriminación encubierta ni en un requisito de pago. Las familias deben ser informadas de cómo se desarrollará y de su papel en el proceso.",
+    "referencias": [
+      {
+        "documentoId": "RD-95-2022",
+        "nota": "Ordenación de la Educación Infantil."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Autonomía pedagógica y organización de los centros."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ]
+  }
+]

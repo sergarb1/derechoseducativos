@@ -1,0 +1,221 @@
+[
+  {
+    "id": "faq-fam-121",
+    "pregunta": "¿Puede el colegio publicar fotos de mi hijo en la web o en redes?",
+    "respuestaBreve": "No de forma libre. La imagen es un dato personal y su publicación requiere consentimiento o una base legal específica.",
+    "explicacionAmpliada": "La publicación de fotografías identificables del alumnado en la web del centro o en redes sociales es un tratamiento de datos personales. Con carácter general requiere el consentimiento informado de los representantes legales del menor, que debe ser específico para esa finalidad y puede retirarse. El consentimiento no puede imponerse como condición para matricularse ni para participar en una actividad. Las imágenes de actividades escolares pueden tener un régimen particular, pero deben minimizarse y no identificar innecesariamente al alumnado.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Consentimiento y derechos sobre la propia imagen."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Derecho a la intimidad y a la propia imagen del alumnado."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-122",
+    "pregunta": "¿Puede el profesor escribirme por WhatsApp en vez de por los canales del centro?",
+    "respuestaBreve": "No es una vía recomendable para datos personales. El centro debe usar canales corporativos que garanticen seguridad y trazabilidad.",
+    "explicacionAmpliada": "WhatsApp no es un canal corporativo del centro y no ofrece las garantías que exige el tratamiento de datos personales de menores. Las comunicaciones ordinarias deberían realizarse por los medios oficiales del centro (correo corporativo, plataforma educativa o teléfono del centro). Si se usa un grupo de mensajería, debe evitarse incluir datos académicos, de salud o de disciplina, y no deben crearse grupos con todos los progenitores para tratar casos individuales. Las instrucciones concretas deben consultarse con el delegado de protección de datos del centro.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Principios de seguridad y confidencialidad en el tratamiento."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Información a las familias y uso de medios electrónicos."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-alum-121",
+    "pregunta": "¿Puede un profesor leer mis notas en voz alta delante de la clase?",
+    "respuestaBreve": "Las calificaciones son datos personales. Su difusión innecesaria ante terceros puede vulnerar la confidencialidad y la intimidad.",
+    "explicacionAmpliada": "El profesorado necesita manejar las calificaciones para evaluar y para informar al alumno y a su familia, pero no debe exponerlas de forma innecesaria ante el resto del grupo. Publicar listados con nombres y notas, o comentar resultados individuales en público, puede constituir un tratamiento desproporcionado. Es distinto el caso de una revisión individual o de una comunicación a los representantes legales. Si la difusión es reiterada y afecta a la dignidad del alumno, puede reclamarse ante el centro y, en su caso, ante la autoridad de protección de datos.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Confidencialidad y minimización en el tratamiento de datos."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Derecho a la intimidad y a la evaluación objetiva."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-fam-123",
+    "pregunta": "¿Qué datos de salud puede pedirme el centro sobre mi hijo?",
+    "respuestaBreve": "Solo los necesarios para atender al alumnado y garantizar su seguridad, con especial protección por tratarse de datos sensibles.",
+    "explicacionAmpliada": "Los datos de salud son categoría especial y requieren una base jurídica reforzada y medidas de seguridad adecuadas. El centro puede recoger información sobre alergias, medicación, necesidades de apoyo o situaciones de urgencia si es imprescindible para la atención del alumno. Esa información debe limitarse a las personas que la necesitan y no debe difundirse al resto del grupo. Las familias pueden solicitar información sobre qué datos se tratan y con qué finalidad, y pedir su rectificación cuando sean inexactos.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Tratamiento de categorías especiales de datos."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Respuesta educativa inclusiva y coordinación de apoyos."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "atencion-diversidad"
+    ]
+  },
+  {
+    "id": "faq-alum-122",
+    "pregunta": "Al acabar los estudios, ¿puedo pedir que borren mis datos del centro?",
+    "respuestaBreve": "Puedes solicitar la supresión, pero no siempre procede: existen obligaciones legales de conservación documental.",
+    "explicacionAmpliada": "El derecho de supresión no es absoluto. El centro debe conservar determinada documentación académica y administrativa durante los plazos previstos por la normativa, y esos datos no pueden borrarse antes. Sí puede solicitarse la limitación del tratamiento, la rectificación de datos inexactos o la supresión de datos que ya no sean necesarios para la finalidad con la que se recogieron. La solicitud debe dirigirse al centro o a su delegado de protección de datos, que debe responder de forma motivada.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Derecho de supresión y límites legales."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Tramitación de solicitudes y obligación de resolver."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-prof-121",
+    "pregunta": "¿Pueden poner cámaras de vigilancia en las aulas?",
+    "respuestaBreve": "Con carácter general no es una medida proporcionada en el aula. Puede admitirse en accesos o zonas de riesgo, con requisitos estrictos.",
+    "explicacionAmpliada": "La videovigilancia implica un tratamiento de datos personales y debe superar un juicio de proporcionalidad. En las aulas, donde se desarrolla la actividad educativa y se recogen imágenes de menores, la instalación permanente no suele ser admisible. En accesos, pasillos o zonas con riesgo de incidentes puede valorarse, con información previa, base jurídica, limitación de finalidad y medidas de seguridad. Las familias deben poder conocer la existencia de cámaras y su finalidad. La decisión no corresponde al profesorado aisladamente.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Principios y garantías del tratamiento de imágenes."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Derecho a la intimidad del alumnado."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "profesorado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  },
+  {
+    "id": "faq-fam-124",
+    "pregunta": "He dicho que no quiero que mi hijo salga en las fotos del centro, ¿tienen que respetarlo?",
+    "respuestaBreve": "Sí. La imagen es un dato personal y el consentimiento se puede negar o retirar en cualquier momento.",
+    "explicacionAmpliada": "La imagen del alumnado es un dato personal y su tratamiento por el centro necesita una base jurídica y, en muchos casos, el consentimiento de los representantes legales. Ese consentimiento puede negarse desde el principio o retirarse después, sin que ello afecte al resto de la relación educativa. Retirarlo no impide que el centro use la imagen cuando exista otra base legal, como una obligación legal o el interés público, pero el centro debe informar con claridad de para qué usa las imágenes y durante cuánto tiempo. Si se publican fotos en la web o en redes sociales sin base jurídica, se puede reclamar ante el centro y, si no se corrige, ante la Agencia Española de Protección de Datos.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Protección de datos personales y garantía de los derechos digitales."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-125",
+    "pregunta": "¿Puede el centro obligarme a dar mi teléfono o mi correo?",
+    "respuestaBreve": "Puede pedir los datos de contacto necesarios para comunicarse con la familia, pero no otros que no sean necesarios.",
+    "explicacionAmpliada": "El centro necesita datos de contacto de las familias para comunicarse, y para esa finalidad puede solicitarlos. Lo que no puede es exigir datos que no sean necesarios ni utilizarlos para fines distintos, como publicidad o comunicaciones ajenas al centro. El principio de minimización obliga a pedir solo lo imprescindible e informar de para qué se usan y durante cuánto tiempo. Si te piden datos que no ves justificados, puedes preguntar por la finalidad y la base jurídica, y negarte a facilitar los que no sean necesarios.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Protección de datos personales y garantía de los derechos digitales."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ]
+  }
+]

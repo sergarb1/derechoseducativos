@@ -1,0 +1,61 @@
+[
+  {
+    "id": "faq-va-alum-001",
+    "pregunta": "Pot el professorat requisar-me el mòbil durant la classe?",
+    "respuestaBreve": "El centre pot prohibir l'ús del mòbil i, si les normes ho preveuen, el professorat pot requerir que es guarde. La requisa temporal està regulada per les normes de convivència del centre.",
+    "explicacionAmpliada": "Els centres educatius poden regular l'ús de dispositius mòbils en el seu Reglament de Règim Interior (RRI). Si l'ús del mòbil està prohibit durant les classes i l'alumne l'usa, el professorat pot demanar que el guarde. Alguns centres preveuen la possibilitat de retindre'l temporalment fins al final de la classe o del dia, sempre que així ho establiscen les normes aprovades. No obstant això, el mòbil és propietat de l'alumne i no pot confiscar-se de manera indefinida ni destruir-se. Si el centre reté el mòbil més temps del previst en les seues normes, els representants legals poden reclamar-ne la devolució.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 7", "Art. 35"],
+        "nota": "Normes de convivència i potestat disciplinària del centre."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-18",
+    "lang": "va",
+    "colectivos": ["alumnado", "familias"],
+    "categorias": ["derechos-y-deberes", "convivencia"]
+  },
+  {
+    "id": "faq-va-alum-002",
+    "pregunta": "Té l'alumnat dret a conéixer els criteris d'avaluació?",
+    "respuestaBreve": "Sí. El professorat ha d'informar l'alumnat dels criteris d'avaluació a l'inici del curs o de la unitat. És un dret reconegut expressament.",
+    "explicacionAmpliada": "El dret a conéixer els criteris d'avaluació és un dels drets bàsics de l'alumnat reconeguts en el Decret 39/2008 i en la normativa bàsica estatal. Els criteris han de comunicar-se a l'inici del curs o de l'avaluació, abans que el procés de qualificació haja començat. Si el professorat no els ha comunicat, l'alumne o la seua família poden sol·licitar-los per escrit. Este dret és especialment rellevant si es va a presentar una reclamació de qualificacions, ja que la reclamació es fonamenta en si l'avaluació ha respectat estos criteris.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 7"],
+        "nota": "Dret a l'avaluació objectiva i al coneixement dels criteris."
+      },
+      {
+        "documentoId": "RD-732-1995",
+        "articulos": ["Art. 7"],
+        "nota": "Dret a l'objectivitat en l'avaluació."
+      }
+    ],
+    "articulosRelacionados": ["reclamacio-qualificacions-eso-batxillerat"],
+    "fechaRevision": "2025-01-18",
+    "lang": "va",
+    "colectivos": ["alumnado", "familias"],
+    "categorias": ["evaluacion", "derechos-y-deberes"]
+  },
+  {
+    "id": "faq-va-alum-003",
+    "pregunta": "Pot el centre expulsar-me de l'aula sense explicació?",
+    "respuestaBreve": "L'expulsió de l'aula és una correcció disciplinària que ha d'estar prevista en les normes de convivència del centre i requerix que es comunique a la família.",
+    "explicacionAmpliada": "L'expulsió temporal de l'aula és una mesura correctora que ha d'estar prevista en el Reglament de Règim Interior del centre. No pot aplicar-se de manera arbitrària ni sense que l'alumne conega el motiu. L'alumne té dret a conéixer la causa de la correcció, a ser escoltat abans que s'adopte la mesura i que els seus representants legals siguen informats. Les correccions greus o molt greus (expulsió del centre durant diversos dies) requerixen un procediment amb garanties addicionals, incloent-hi audiència a l'alumne i als seus representants legals.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 35", "Art. 36", "Art. 37"],
+        "nota": "Mesures correctores i procediment disciplinari."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-18",
+    "lang": "va",
+    "colectivos": ["alumnado", "familias"],
+    "categorias": ["convivencia", "derechos-y-deberes"]
+  }
+]

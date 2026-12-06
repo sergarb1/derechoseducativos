@@ -1,0 +1,179 @@
+[
+  {
+    "id": "faq-fam-131",
+    "pregunta": "¿Qué significa que mi hijo tenga necesidades específicas de apoyo?",
+    "respuestaBreve": "Es el alumnado que requiere una respuesta educativa diferente por discapacidad, trastornos del desarrollo, altas capacidades, dificultades de aprendizaje o situación socioeducativa desfavorable.",
+    "explicacionAmpliada": "La categoría de necesidades específicas de apoyo educativo (NEAE) agrupa situaciones muy distintas. No es una etiqueta única ni un diagnóstico médico: describe la necesidad de medidas educativas adicionales para que el alumno pueda aprender en condiciones de igualdad. La respuesta debe basarse en una evaluación psicopedagógica y en las necesidades detectadas, no en el mero diagnóstico. El hecho de pertenecer a esta categoría no limita por sí mismo el acceso a ninguna enseñanza.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 71"
+        ],
+        "nota": "Definición del alumnado con necesidades específicas de apoyo educativo."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Principios de equidad e inclusión en el sistema educativo valenciano."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-132",
+    "pregunta": "¿Quién decide el apoyo que recibe mi hijo?",
+    "respuestaBreve": "La decisión corresponde al equipo docente con el asesoramiento de orientación, y debe quedar documentada y ser revisable.",
+    "explicacionAmpliada": "Las medidas de respuesta educativa se adoptan de forma colegiada por el equipo docente, con el asesoramiento de los servicios de orientación educativa. La familia debe ser informada y escuchada, y puede aportar informes externos. Las medidas deben revisarse periódicamente y ajustarse si no producen resultados. Si la familia considera que no se han aplicado las medidas previstas o que son insuficientes, puede solicitarlo por escrito a la dirección y, si no se corrige, acudir a la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 71",
+          "Art. 72"
+        ],
+        "nota": "Principios de atención educativa y recursos para el alumnado NEAE."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Organización de la respuesta educativa inclusiva en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "participacion"
+    ]
+  },
+  {
+    "id": "faq-fam-133",
+    "pregunta": "¿Puede un centro negarme la plaza por la discapacidad de mi hijo?",
+    "respuestaBreve": "No. La discapacidad no puede ser motivo para denegar una plaza ni para excluir al alumnado de una enseñanza.",
+    "explicacionAmpliada": "Los centros sostenidos con fondos públicos deben escolarizar al alumnado con discapacidad en condiciones de igualdad y adoptar los apoyos necesarios. Una denegación de matrícula basada en la discapacidad constituye discriminación y puede impugnarse. La escolarización en un centro de educación especial solo procede cuando, tras la evaluación correspondiente, se considera la respuesta más adecuada para el alumno, y debe revisarse periódicamente. La familia debe recibir una resolución motivada y puede recurrirla.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 74"
+        ],
+        "nota": "Escolarización del alumnado con necesidades educativas especiales."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Prohibición de discriminación por discapacidad en el ámbito educativo."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Modelo inclusivo y escolarización en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-134",
+    "pregunta": "¿Qué es el dictamen de escolarización y para qué sirve?",
+    "respuestaBreve": "Es el documento técnico que orienta la modalidad de escolarización y las medidas de apoyo del alumnado con necesidades educativas especiales.",
+    "explicacionAmpliada": "El dictamen de escolarización se elabora por los servicios de orientación y recoge la evaluación del alumno, sus necesidades y la propuesta de escolarización. No es una decisión definitiva e inmodificable: debe revisarse cuando cambian las circunstancias y puede dar lugar a una revisión de la modalidad. La familia tiene derecho a conocer el dictamen y a participar en el proceso. En la Comunitat Valenciana, el desarrollo de estas actuaciones corresponde al Decreto 104/2018 y a la Orden 20/2019.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Evaluación psicopedagógica y respuesta educativa inclusiva."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 72"
+        ],
+        "nota": "Recursos y medidas de apoyo al alumnado NEAE."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ]
+  },
+  {
+    "id": "faq-fam-135",
+    "pregunta": "¿Qué diferencia hay entre una adaptación curricular significativa y una que no lo es?",
+    "respuestaBreve": "La adaptación no significativa ajusta metodología o materiales sin alterar los objetivos esenciales; la significativa modifica objetivos y criterios de evaluación.",
+    "explicacionAmpliada": "Las adaptaciones de acceso y las no significativas buscan que el alumno pueda seguir el currículo ordinario con apoyos, cambios de metodología, materiales adaptados o más tiempo. Las adaptaciones significativas implican modificar los objetivos y criterios de evaluación del currículo y requieren una evaluación psicopedagógica y un seguimiento específico. Ambas deben constar por escrito y revisarse. La familia debe ser informada del tipo de adaptación y de sus consecuencias académicas.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 71",
+          "Art. 73"
+        ],
+        "nota": "Medidas de atención a la diversidad y adaptaciones del currículo."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Niveles de respuesta educativa para la inclusión."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ]
+  },
+  {
+    "id": "faq-fam-136",
+    "pregunta": "No se están aplicando los apoyos que le corresponden a mi hijo, ¿qué hago?",
+    "respuestaBreve": "Solicita por escrito su cumplimiento a la dirección y, si no se corrige, presenta una reclamación ante la Inspección de Educación.",
+    "explicacionAmpliada": "El primer paso es reunir la documentación (dictamen, informe psicopedagógico, medidas acordadas) y solicitar por escrito a la dirección que se apliquen las medidas. Guarda copia con fecha y acuse de recibo. Si no hay respuesta o es insuficiente, puede presentarse una reclamación ante la Inspección de Educación territorial, que debe supervisar la respuesta educativa. En último término, puede acudirse al Síndic de Greuges. La vía judicial queda reservada para vulneraciones graves y requiere asesoramiento especializado.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Seguimiento de la respuesta educativa inclusiva."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Solicitudes, obligación de resolver y recursos."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "reclamaciones"
+    ]
+  }
+]

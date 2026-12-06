@@ -1,0 +1,106 @@
+[
+  {
+    "id": "faq-familias-001",
+    "pregunta": "¿Tengo que recibir las notas de mi hijo aunque no las pida?",
+    "respuestaBreve": "Sí. Los representantes legales tienen derecho a recibir información sobre el rendimiento académico de sus hijos menores de edad.",
+    "explicacionAmpliada": "Los representantes legales del alumnado menor de edad tienen derecho a ser informados sobre la evolución educativa y el rendimiento académico de sus hijos. El centro debe facilitar esta información de forma regular, habitualmente a través de las reuniones de tutoría y los boletines de notas. También tienen derecho a acceder a los exámenes y trabajos corregidos. Este derecho solo tiene limitaciones cuando el alumno haya alcanzado la mayoría de edad, en cuyo caso es el propio alumno quien decide qué información comparte con su familia.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2025-01-20",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-familias-002",
+    "pregunta": "¿Pueden cambiar el horario de mi hijo sin avisarnos?",
+    "respuestaBreve": "El horario general del centro se fija al inicio del curso y no puede modificarse de forma arbitraria. Los cambios puntuales deben comunicarse con antelación suficiente.",
+    "explicacionAmpliada": "El horario escolar forma parte de la programación general del centro y está sujeto a la aprobación del Consejo Escolar. Los cambios significativos en el horario deben comunicarse a las familias con la antelación suficiente para que puedan organizar la conciliación familiar. Los cambios puntuales por causas sobrevenidas (ausencia de un profesor, actividad extraordinaria) deben comunicarse lo antes posible. Las familias tienen derecho a ser informadas de cualquier cambio que afecte a la jornada escolar de sus hijos.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-234-1997-CV",
+        "nota": "Organización y funcionamiento de los IES. Estado: pendiente de verificación."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-20",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "participacion"
+    ]
+  },
+  {
+    "id": "faq-familias-003",
+    "pregunta": "Creo que mi hijo sufre acoso, ¿por dónde empiezo?",
+    "respuestaBreve": "Comunícalo al centro por escrito y solicita que activen el protocolo de acoso. Si el centro no actúa, dirígete a la Inspección de Educación.",
+    "explicacionAmpliada": "Si tienes indicios de que tu hijo está sufriendo acoso escolar, el primer paso es comunicarlo por escrito al tutor o tutora y a la dirección del centro. Guarda copia del escrito o del correo. El centro está obligado a aplicar el protocolo de actuación ante acoso escolar, que incluye una investigación documentada y la adopción de medidas protectoras. Si el centro no activa el protocolo o no te informa de las actuaciones, puedes dirigirte a la Inspección de Educación territorial. En situaciones con posible relevancia penal (amenazas graves, agresiones físicas, extorsión), puedes presentar denuncia ante las fuerzas de seguridad.",
+    "referencias": [
+      {
+        "documentoId": "ORDEN-62-2014-CV",
+        "nota": "Protocolo de actuación ante acoso escolar en la CV."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      }
+    ],
+    "articulosRelacionados": [
+      "acoso-escolar-obligaciones-centro"
+    ],
+    "fechaRevision": "2025-01-20",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-familias-004",
+    "pregunta": "¿Está obligado el centro a tener un plan de atención a la diversidad?",
+    "respuestaBreve": "Sí. Los centros deben disponer de un plan de atención a la diversidad que contemple medidas para el alumnado con necesidades específicas de apoyo educativo.",
+    "explicacionAmpliada": "La normativa educativa obliga a los centros a garantizar una educación inclusiva para todo el alumnado, incluyendo al alumnado con necesidades específicas de apoyo educativo (NEAE). Esto incluye al alumnado con discapacidad, con trastornos del desarrollo, con altas capacidades intelectuales y al alumnado en situación de desventaja socioeducativa. Las familias tienen derecho a ser informadas de las medidas adoptadas para su hijo y a participar en su planificación. Si consideran que las medidas son insuficientes, pueden solicitarlo por escrito a la dirección y, si no se resuelve, a la Inspección.",
+    "referencias": [
+      {
+        "documentoId": "LOMLOE-2020",
+        "nota": "Refuerza el modelo de educación inclusiva."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 71",
+          "Art. 72",
+          "Art. 73"
+        ]
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-20",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ]
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "faq-fam-163",
+    "pregunta": "¿El transporte escolar es gratuito?",
+    "respuestaBreve": "La gratuidad de la enseñanza básica no convierte por sí sola el transporte en gratuito: es un servicio complementario y su gratuidad depende de la ruta y de la normativa autonómica.",
+    "explicacionAmpliada": "Que la enseñanza básica sea gratuita no significa que todos los servicios que rodean la jornada escolar lo sean. El transporte escolar se organiza como servicio complementario para facilitar el acceso al centro, sobre todo en zonas con dispersión de población, y la administración fija en qué casos se presta y quién lo financia. Por eso no es lo mismo que exista una ruta gratuita para el alumnado de una zona que poder exigir transporte sin coste en cualquier caso. Pide por escrito en el centro o en la Conselleria las condiciones de la ruta —paradas, horario, alumnado con derecho a plaza y coste— y conserva ese documento. Si te cobran un servicio que la normativa autonómica prevé como gratuito, reclama con esa base.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es obligatoria y gratuita. La gratuidad se refiere a la enseñanza; las condiciones del transporte escolar se concretan en la normativa autonómica."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-164",
+    "pregunta": "Mi hija va en silla de ruedas y el autobús escolar no es accesible, ¿qué podemos hacer?",
+    "respuestaBreve": "La ruta debe ser accesible o tener una alternativa equivalente. Que no haya vehículo adaptado no es una respuesta suficiente: pide por escrito el ajuste y reclama.",
+    "explicacionAmpliada": "La escolarización en igualdad de condiciones incluye poder llegar al centro en las mismas condiciones que el resto del alumnado. Si la ruta asignada no es accesible, solicita por escrito un vehículo adaptado o una alternativa equivalente —otra ruta, transporte concertado o el coste del desplazamiento— y acompaña la petición con el informe médico o del servicio de orientación. La obligación no desaparece porque el autobús lo preste una empresa externa: la administración que contrata el servicio debe exigir esa accesibilidad. Si la respuesta es que no hay vehículo, pide la negativa por escrito y reclama ante la Conselleria; también puede acudirse al Síndic de Greuges. Cada caso exige valorar la necesidad concreta y la distancia al centro.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 74"
+        ],
+        "nota": "Escolarización en igualdad de condiciones del alumnado con necesidades educativas especiales."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Derecho a la igualdad de trato y a los ajustes razonables en el acceso a bienes y servicios."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Principios de equidad e inclusión del sistema educativo valenciano."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-165",
+    "pregunta": "¿Pueden dejar a mi hijo sin autobús escolar como castigo?",
+    "respuestaBreve": "El uso del transporte puede tener consecuencias disciplinarias, pero la decisión debe estar motivada, ser proporcional y comunicarse por escrito; si le retiran el transporte, deben prever cómo sigue asistiendo.",
+    "explicacionAmpliada": "El transporte escolar forma parte del tiempo en que el alumnado está bajo la responsabilidad del centro, aunque el servicio lo preste una empresa. Las conductas graves pueden tener consecuencias según las normas de convivencia, pero no cabe una expulsión informal —decidida en la puerta y sin papeles— sin motivación, audiencia y plazo. Además, en la enseñanza obligatoria la sanción no puede acabar en una exclusión de la escolaridad: si se retira temporalmente el transporte, el centro o la administración deben ofrecer una alternativa para que el alumno pueda asistir. Pide siempre la decisión por escrito, con los hechos, la norma aplicada y el plazo, y reclama ante la dirección y después ante la Inspección. La regulación concreta del transporte y de las faltas es autonómica y debe comprobarse en la normativa vigente.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es obligatoria: las medidas disciplinarias no pueden impedir el ejercicio efectivo de la escolaridad."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar en el DOGV el alcance respecto al transporte escolar y la numeración de artículos."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-166",
+    "pregunta": "¿Estoy obligado a apuntar a mi hijo a las actividades extraescolares del centro?",
+    "respuestaBreve": "No. Las extraescolares son voluntarias y están fuera del horario lectivo; no pueden condicionar la evaluación ni obligarte a pagarlas.",
+    "explicacionAmpliada": "Conviene no confundir las actividades complementarias —organizadas por el centro, dentro del horario lectivo y ligadas al currículo, como una visita o una salida— con las extraescolares, que son voluntarias, se realizan fuera del horario y suelen tener coste. La normativa básica no impone apuntarse a estas últimas, y la gratuidad de la enseñanza básica no se extiende a cualquier actividad de tarde. Si el centro presenta una extraescolar como obligatoria o la vincula a la nota, pide por escrito en qué norma se basa y qué alternativa hay para quien no participe. Si se trata de una actividad complementaria de pago, el centro debe prever cómo participa el alumnado que no pueda afrontarla.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4",
+          "Art. 124"
+        ],
+        "nota": "La gratuidad alcanza a la enseñanza básica, no a cualquier actividad voluntaria fuera del horario lectivo; los centros concretan en sus normas de organización el carácter de las actividades."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-167",
+    "pregunta": "El AMPA me dice que sin pagar la cuota mi hijo no puede ir a la extraescolar, ¿es legal?",
+    "respuestaBreve": "La cuota del AMPA es voluntaria. La actividad puede tener un precio, pero no se puede usar la afiliación como requisito para participar ni excluir por no pagar.",
+    "explicacionAmpliada": "El AMPA es una asociación de familias: afiliarse y pagar la cuota es voluntario y no puede convertirse en una condición para usar un servicio del centro. Distinto es que una actividad extraescolar tenga un precio para cubrir monitor, material o transporte; en ese caso pide el desglose y pregunta por ayudas o plazas becadas. Si la actividad la organiza el centro dentro de su programación, el pago no debería excluir a un alumno de algo que afecte a la evaluación. Si te dicen que sin cuota no hay plaza, pide la negativa por escrito y reclama ante la dirección o ante el propio AMPA; si la exclusión se mantiene, puede plantearse ante el Síndic de Greuges.",
+    "referencias": [
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Prohíbe la discriminación por razón de situación económica en el acceso a bienes y servicios."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La equidad y la igualdad de oportunidades son principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-117",
+    "pregunta": "Me han dicho que si no voy a la extraescolar de pago me bajan la nota, ¿puede hacerlo?",
+    "respuestaBreve": "Una extraescolar voluntaria no puede bajar tu nota por no asistir. Si la actividad es complementaria y se evalúa, el centro debe darte una alternativa.",
+    "explicacionAmpliada": "La calificación debe basarse en los criterios de evaluación de la materia, no en la asistencia a una actividad de tarde que se ofrece como voluntaria. Si el centro presenta la actividad como parte de la programación —una salida, una visita, un proyecto— puede evaluar lo que se trabaja allí, pero debe prever cómo lo hace quien no puede participar y no puede utilizar el precio como filtro. Si te han dicho que bajará la nota, pide por escrito qué criterio de evaluación se ve afectado y qué procedimiento hay para recuperarlo. Si la respuesta no es razonable, consulta el procedimiento de reclamación de calificaciones del centro.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "La evaluación debe ser continua, formativa y basada en criterios objetivos."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Ordenación y enseñanzas mínimas de la ESO; concreta el marco de evaluación."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-168",
+    "pregunta": "¿Puede el centro obligarme a comprar el material de una marca concreta?",
+    "respuestaBreve": "El centro puede fijar una lista de materiales, pero no debería imponer una marca comercial ni condicionar la nota a comprarla.",
+    "explicacionAmpliada": "Los centros concretan en sus normas de organización y en su proyecto educativo qué materiales se usan y cómo se piden. Esa autonomía permite pedir, por ejemplo, un cuaderno de una medida o un tipo de material, pero la elección de una marca comercial concreta debería tener una justificación pedagógica y no puede convertirse en una barrera económica ni en un requisito encubierto. Tampoco cabe exigir un material propio del centro y cobrarlo como si fuera imprescindible sin informar de alternativas. Pide la relación por escrito, pregunta si se admite un material equivalente y, si la respuesta es que no, solicita la motivación y reclama ante la dirección; después, ante la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 124",
+          "Art. 4"
+        ],
+        "nota": "Autonomía de los centros para aprobar sus normas de organización; la gratuidad de la enseñanza básica y la equidad impiden que el coste del material excluya al alumnado."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-169",
+    "pregunta": "No podemos pagar los libros y el material de este curso, ¿qué ayudas podemos pedir?",
+    "respuestaBreve": "Pide en el centro información sobre el banco de libros, la gratuidad o las ayudas de material y presenta la solicitud dentro de plazo; si te excluyen, exige la respuesta por escrito.",
+    "explicacionAmpliada": "Cada curso, la Conselleria y el Ministerio convocan ayudas y programas de libros y material, y muchos centros gestionan un banco de libros o un sistema de reutilización. Los requisitos, los plazos y la cuantía cambian en cada convocatoria, así que no des por bueno lo que diga un folleto antiguo: consulta la convocatoria vigente y guarda copia de la solicitud y de la documentación entregada. Si la ayuda se deniega o el centro no aplica el programa, pide la resolución o la respuesta por escrito y reclama por la vía administrativa. Mientras se resuelve, el centro debe facilitar que el alumno siga las clases con el material necesario.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La equidad y la igualdad de oportunidades son principios del sistema educativo; el sistema de becas y ayudas al estudio se desarrolla en el texto consolidado del BOE."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-118",
+    "pregunta": "El centro me pide una tablet obligatoria para clase, ¿tengo que comprarla?",
+    "respuestaBreve": "El centro puede usar medios digitales, pero no debería exigir un dispositivo concreto si eso te excluye: debe prever préstamo, uso en el aula o una alternativa equivalente.",
+    "explicacionAmpliada": "La digitalización del aula no puede depender de que cada familia compre un modelo concreto. Si el centro pide una tablet u ordenador, debe informar antes de la matrícula o al inicio del curso, explicar para qué se usa y prever alternativas para quien no pueda adquirirlo: préstamo, uso de equipos del centro o materiales equivalentes. Además, si se usan plataformas que tratan datos del alumnado, el centro debe informar del tratamiento y de la base jurídica, y no puede pedir consentimientos innecesarios. Solicita por escrito la lista de dispositivos, los requisitos técnicos y las alternativas; si te dicen que sin dispositivo no puedes seguir la asignatura, pide la motivación y reclama.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es gratuita y debe garantizar la igualdad de oportunidades; el coste de un dispositivo no puede excluir al alumnado."
+      },
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Los datos del alumnado en plataformas educativas son datos personales y exigen información y base jurídica."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "proteccion-datos"
+    ]
+  }
+]

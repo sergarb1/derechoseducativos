@@ -1,0 +1,330 @@
+[
+  {
+    "id": "faq-fam-155",
+    "pregunta": "Mi hijo es celíaco y el comedor no le pone un menú sin gluten, ¿puedo exigirlo?",
+    "respuestaBreve": "El centro debe buscar una adaptación razonable del menú. Si no la hay, pide por escrito el motivo y reclama ante la dirección y, después, ante la Inspección.",
+    "explicacionAmpliada": "Las alergias y la celiaquía son condiciones de salud que no pueden convertirse en una barrera para usar el comedor en igualdad de condiciones. La vía ordinaria es solicitar por escrito una adaptación del menú, acompañada del informe médico, y comprobar qué recoge el pliego o las condiciones del servicio de comedor. Si el centro responde que no es posible, conviene pedir esa negativa por escrito y reclamar primero ante la dirección y después ante la Inspección de Educación. La concreción del servicio de comedor depende de la normativa autonómica, así que las condiciones exactas deben comprobarse en la normativa vigente y en las instrucciones de la Conselleria.",
+    "referencias": [
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Prohíbe la discriminación por motivos de salud y exige ajustes razonables en el acceso a bienes y servicios."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La equidad y la igualdad de derechos forman parte de los principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-156",
+    "pregunta": "¿Puede el colegio darle a mi hijo una medicina sin avisarme?",
+    "respuestaBreve": "No debería administrar medicación sin autorización familiar y sin un protocolo claro, salvo una urgencia vital.",
+    "explicacionAmpliada": "El personal del centro no es personal sanitario y no puede asumir tratamientos de forma improvisada. Lo habitual es que exista una autorización escrita de la familia, con la prescripción médica y las instrucciones de administración, y que el centro haya previsto quién y cómo la aplica. Los datos de salud son datos especialmente protegidos, así que solo deben compartirse con quien necesite conocerlos para atender al alumno. En una urgencia vital se actúa primero y se informa después. Si el centro se niega a administrar una medicación pautada, pide la negativa por escrito y consulta el protocolo de la Conselleria y el servicio de salud correspondiente.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Los datos de salud son categorías especiales de datos y exigen protección reforzada."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La protección del alumnado es un principio del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "accidentes-escolares"
+    ]
+  },
+  {
+    "id": "faq-fam-157",
+    "pregunta": "No podemos pagar la excursión de fin de curso, ¿puede quedarse mi hijo sin ir?",
+    "respuestaBreve": "Una actividad complementaria no debería convertirse en una barrera económica. Pide por escrito una alternativa o una ayuda antes de aceptar que se quede fuera.",
+    "explicacionAmpliada": "Conviene distinguir entre actividades complementarias, que forman parte de la programación del centro y se realizan en horario lectivo, y actividades extraescolares, que son voluntarias y pueden tener coste. En las complementarias, el pago no debería condicionar la participación ni la evaluación del alumnado, y menos aún excluir a quien no puede afrontarlo. Si el centro plantea la actividad como obligatoria y de pago, solicita por escrito las condiciones, pregunta si existe alguna ayuda o alternativa y, si la respuesta no es razonable, reclama ante la dirección y después ante la Inspección. Las condiciones concretas dependen de la normativa autonómica y de la organización de cada centro.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La equidad y la igualdad de oportunidades son principios del sistema educativo."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Marco general frente a la discriminación por razón de situación económica."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-158",
+    "pregunta": "He pedido tutoría tres veces y no me dan cita, ¿tengo derecho a hablar con el tutor?",
+    "respuestaBreve": "Sí. Las familias tienen derecho a recibir información sobre la evolución académica de sus hijos y a ser atendidas por el tutor o tutora.",
+    "explicacionAmpliada": "La tutoría no es un favor: forma parte del derecho de las familias a participar y a estar informadas sobre el proceso educativo. El centro debe fijar un horario de atención y responder a las solicitudes en un plazo razonable. Si no hay cita, conviene dejar constancia de la petición por escrito —correo electrónico o registro— y pedir una respuesta con fecha. Si la situación se mantiene, puede dirigirse a la jefatura de estudios, a la dirección y, en último término, a la Inspección de Educación. En la entrevista puede pedir que se levante acta o resumen de lo acordado.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Reconoce el derecho de las familias a participar en el proceso educativo y a recibir información sobre la evolución escolar."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia y participación en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-fam-159",
+    "pregunta": "¿Puedo sacar a mi hijo del colegio para llevarlo al médico?",
+    "respuestaBreve": "Sí, avisando al centro y justificando la ausencia. No es una falta disciplinaria si se acredita la cita o el motivo sanitario.",
+    "explicacionAmpliada": "La familia puede recoger al alumno durante la jornada para una cita médica, pero debe comunicarlo al centro y firmar la salida si así se le pide. La ausencia debe quedar justificada con el justificante de la consulta o del tratamiento. Lo importante es que la salida esté autorizada por la persona responsable del alumno y que el centro deje constancia. Si la ausencia es puntual y está acreditada, no debería tratarse como un incumplimiento del deber de asistencia. Para ausencias repetidas o de varios días, conviene acordar con la tutoría un plan para no perder el ritmo del curso.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es obligatoria y gratuita; la asistencia debe justificarse."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-alum-108",
+    "pregunta": "¿Hay un máximo legal de deberes al día?",
+    "respuestaBreve": "No existe un límite general fijado en la ley básica. El centro puede regularlo en sus normas de organización y conviene reclamar si es desproporcionado.",
+    "explicacionAmpliada": "La normativa educativa básica no establece un número de minutos ni de tareas para cada curso. Lo que sí puede hacer el centro es fijar criterios de deberes en su proyecto educativo o en sus normas de organización, y coordinarlos por niveles para que no se acumulen. Si la carga es excesiva o impide descansar, lo razonable es plantearlo primero al tutor o tutora y, si afecta a varias asignaturas, a la jefatura de estudios. Algunas comunidades han aprobado instrucciones o recomendaciones sobre deberes; deben comprobarse en la normativa autonómica vigente antes de citarlas como obligación.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 124"
+        ],
+        "nota": "Los centros disponen de autonomía para aprobar sus normas de organización y funcionamiento."
+      },
+      {
+        "documentoId": "DECRETO-107-2022-CV",
+        "nota": "Ordenación y currículo de la ESO en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-109",
+    "pregunta": "He faltado dos semanas por gripe, ¿pierdo el derecho a la evaluación continua?",
+    "respuestaBreve": "La enfermedad justificada no debería hacerte perder el curso por sí sola, pero el centro debe aplicar medidas para recuperar el ritmo y evaluar lo aprendido.",
+    "explicacionAmpliada": "La evaluación continua no significa que una ausencia justificada te elimine automáticamente. Cuando la ausencia es por enfermedad, la familia debe aportar el justificante y el centro debe adoptar las medidas ordinarias para que puedas seguir el curso: materiales, trabajos, pruebas de recuperación o adaptación de la evaluación. Lo que no cabe es suspender por no haber podido asistir sin darte una oportunidad razonable de demostrar los aprendizajes. Si el centro plantea que has perdido la evaluación continua, pide por escrito el fundamento y las medidas previstas, y consulta el procedimiento de reclamación de calificaciones.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "La evaluación debe ser continua, formativa y basada en criterios objetivos."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Ordenación y enseñanzas mínimas de la ESO; concreta el marco de evaluación."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ]
+  },
+  {
+    "id": "faq-fam-160",
+    "pregunta": "Nos vamos de viaje en marzo y queremos llevarnos a los niños, ¿podemos?",
+    "respuestaBreve": "No es un derecho automático. En edad obligatoria las clases son obligatorias y el centro puede abrir un protocolo de absentismo si las faltas no se justifican.",
+    "explicacionAmpliada": "Las vacaciones familiares no son una causa de exención de la escolaridad obligatoria. Si se comunica el viaje, el centro valorará la situación, pero puede considerar las ausencias injustificadas y activar el protocolo de absentismo que tenga establecido. La familia asume además el riesgo académico de perder semanas de clase. Si el viaje es inevitable, conviene hablarlo con antelación con la tutoría, pedir por escrito qué se considera justificable y acordar cómo se recuperarán los contenidos. La regulación concreta de las faltas y del protocolo de absentismo es autonómica y debe comprobarse en la normativa vigente.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es obligatoria y gratuita."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-fam-161",
+    "pregunta": "Mi hija va en silla de ruedas y el aula de música está en un sótano sin ascensor, ¿qué podemos hacer?",
+    "respuestaBreve": "El centro debe garantizar la accesibilidad y hacer los ajustes razonables. Si no es posible, debe ofrecer una alternativa equivalente y dejar constancia.",
+    "explicacionAmpliada": "La escolarización en igualdad de condiciones incluye poder acceder a las instalaciones y a las actividades del currículo. Si un aula o un servicio no es accesible, la dirección debe adoptar ajustes razonables: cambiar el aula, reorganizar la actividad o buscar una alternativa equivalente. No basta con decir que el edificio es antiguo. Conviene presentar la petición por escrito, con las necesidades concretas y, si existe, el informe técnico o del servicio de orientación. Si el centro no responde o la solución no es suficiente, puede reclamarse ante la Conselleria y ante el Síndic de Greuges. La valoración de cada caso requiere un análisis individualizado.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 74"
+        ],
+        "nota": "Escolarización e igualdad de condiciones del alumnado con necesidades educativas especiales."
+      },
+      {
+        "documentoId": "DECRETO-104-2018-CV",
+        "nota": "Principios de equidad e inclusión en el sistema educativo valenciano."
+      },
+      {
+        "documentoId": "LEY-15-2022",
+        "nota": "Derecho a la igualdad de trato y a los ajustes razonables."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ]
+  },
+  {
+    "id": "faq-fam-162",
+    "pregunta": "¿Pueden cambiar a mi hijo de clase a mitad de curso sin consultarme?",
+    "respuestaBreve": "La organización de los grupos corresponde al centro, pero un cambio que afecte a tu hijo debe estar motivado y comunicarse a la familia.",
+    "explicacionAmpliada": "La dirección y los equipos docentes organizan los grupos conforme a criterios pedagógicos y de convivencia, y no necesitan autorización previa de cada familia para cualquier ajuste organizativo. Ahora bien, un cambio de grupo no puede ser arbitrario ni usarse como sanción encubierta: debe tener una razón educativa y comunicarse a los representantes legales, explicando el motivo y las medidas de apoyo. Si el cambio perjudica el proceso de aprendizaje o se produce sin explicación, pide por escrito la motivación y reclama ante la dirección; si no hay respuesta, ante la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 124"
+        ],
+        "nota": "Autonomía de los centros para organizar sus grupos y sus normas de funcionamiento."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-110",
+    "pregunta": "Tengo 16 años y quiero dejar de estudiar, ¿puedo hacerlo?",
+    "respuestaBreve": "Sí, al terminar la edad de escolarización obligatoria puedes dejar los estudios, aunque antes conviene conocer las opciones para seguir formándote.",
+    "explicacionAmpliada": "La enseñanza básica es obligatoria y gratuita, y se cursa ordinariamente hasta los 16 años. A partir de ahí no existe la obligación de permanecer en el sistema educativo, pero sí alternativas: Bachillerato, Formación Profesional de grado medio, enseñanzas artísticas o deportivas, educación de personas adultas y programas de empleo y formación. Dejar los estudios a esa edad no impide retomarlos más adelante, pero las condiciones de acceso y las posibilidades de empleo cambian. Antes de tomar la decisión, conviene hablar con el tutor o la orientadora del centro y consultar las opciones concretas de FP en la Comunitat Valenciana.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 4"
+        ],
+        "nota": "La enseñanza básica es obligatoria y gratuita."
+      },
+      {
+        "documentoId": "LO-3-2022-FP",
+        "nota": "Ordenación de la Formación Profesional y vías de acceso a sus distintos niveles."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "formacion-profesional"
+    ]
+  }
+]

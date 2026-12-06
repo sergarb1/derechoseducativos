@@ -1,0 +1,1811 @@
+[
+  {
+    "id": "faq-alum-101",
+    "tipo": "faq",
+    "titulo": "He suspendido varias asignaturas en la ESO, ¿paso de curso igual?",
+    "contenido": "Con carácter general se promociona con un máximo de dos materias no superadas. Excepcionalmente puede autorizarse con tres si el equipo docente considera que no impide seguir con aprovechamiento. La promoción en la ESO no exige superar todas las materias. La norma básica permite promocionar cuando el número de materias o ámbitos no superados sea como máximo dos. De forma excepcional, el equipo docente puede autorizar la promoción con tres materias pendientes si entiende que esa situación no impi",
+    "url": "/es/preguntas/#faq-alum-101",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-102",
+    "tipo": "faq",
+    "titulo": "¿Cuántas veces me pueden hacer repetir curso en la ESO?",
+    "contenido": "Como máximo se puede repetir dos veces a lo largo de toda la etapa, y normalmente una sola vez el mismo curso. La permanencia en la ESO no es ilimitada. La normativa básica establece que el alumnado puede repetir un máximo de dos veces en toda la etapa. Además, un mismo curso no puede repetirse más de una vez. Estas reglas se aplican con independencia de las adaptaciones que tenga el alumno. Si el centro propone una repetición, debe justificarla y adoptar las medidas de refuerzo que correspondan",
+    "url": "/es/preguntas/#faq-alum-102",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-103",
+    "tipo": "faq",
+    "titulo": "¿Qué necesito para sacarme el título de Bachillerato?",
+    "contenido": "Es necesario superar todas las materias de los dos cursos que integran la etapa. No basta con aprobar una parte. El título de Bachiller requiere la evaluación positiva en todas las materias de los dos cursos. No existe una regla general que permita titular con materias pendientes. Algunas materias pueden convalidarse o eximirse en supuestos concretos previstos por la normativa, pero la regla general es la superación completa. Para el acceso a la universidad debe tenerse en cuenta además la fase ",
+    "url": "/es/preguntas/#faq-alum-103",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-104",
+    "tipo": "faq",
+    "titulo": "¿Puedo ver mis exámenes corregidos y pedir que me los expliquen?",
+    "contenido": "Sí, en el marco del derecho a la evaluación objetiva y del procedimiento de revisión. El centro puede fijar condiciones razonables de acceso. El alumnado y sus representantes legales pueden solicitar el acceso a las pruebas corregidas para comprobar la aplicación de los criterios de evaluación. El centro puede establecer condiciones organizativas razonables (presencia de profesorado, consulta en el centro, copia sin difusión). No se reconoce un derecho a llevarse el original ni a difundirlo. Si ",
+    "url": "/es/preguntas/#faq-alum-104",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-105",
+    "tipo": "faq",
+    "titulo": "¿Puede el centro obligarme a llevar uniforme o a cambiarme de ropa?",
+    "contenido": "El centro puede aprobar normas sobre indumentaria en su reglamento de organización y funcionamiento, siempre que sean razonables y no discriminatorias. La autonomía de los centros alcanza a las normas de organización y funcionamiento, que pueden incluir reglas sobre el vestido o el uso de determinadas prendas durante la jornada. Esas reglas deben aprobarse por los órganos competentes, ser proporcionadas y no vulnerar el derecho a la propia imagen ni discriminar por motivos protegidos. La exigenc",
+    "url": "/es/preguntas/#faq-alum-105",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-106",
+    "tipo": "faq",
+    "titulo": "¿Qué significa que la evaluación sea continua?",
+    "contenido": "Que la evaluación se realiza a lo largo de todo el curso y no depende solo de un examen final, aunque debe existir una calificación final objetiva. La evaluación continua implica recoger información sobre el aprendizaje durante el curso mediante distintos instrumentos: pruebas, trabajos, observación y actividades. No elimina la necesidad de una evaluación final ni permite calificar por impresiones subjetivas. El alumnado tiene derecho a conocer los criterios y los instrumentos con los que se le ",
+    "url": "/es/preguntas/#faq-alum-106",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-107",
+    "tipo": "faq",
+    "titulo": "¿Puedo cambiar de modalidad o de asignaturas en Bachillerato?",
+    "contenido": "Puede solicitarse, pero no es un derecho automático: depende de la organización del centro, de las plazas y de los requisitos de la modalidad. El cambio de modalidad o de materias en Bachillerato debe solicitarse a la dirección del centro y se resuelve conforme a la ordenación académica y a la disponibilidad de grupos. No puede suponer una modificación arbitraria del itinerario del alumno, pero tampoco existe un derecho incondicional a cualquier combinación de materias. El centro debe informar p",
+    "url": "/es/preguntas/#faq-alum-107",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-101",
+    "tipo": "faq",
+    "titulo": "¿Cómo pido el expediente académico de mi hijo?",
+    "contenido": "Sí. Los representantes legales del alumnado menor de edad pueden acceder a sus datos académicos y solicitar copia. El expediente académico contiene datos personales del alumno y su tratamiento se rige por la normativa de protección de datos. Los representantes legales de un menor pueden ejercer el derecho de acceso y obtener copia de la información que consta en el centro. La solicitud debe dirigirse a la dirección o al delegado de protección de datos del centro. El derecho de acceso no ampara l",
+    "url": "/es/preguntas/#faq-fam-101",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-151",
+    "tipo": "faq",
+    "titulo": "¿Qué pasa si mi hijo recibe un balonazo y se le rompen las gafas?",
+    "contenido": "No hay una regla automática: depende de si hubo falta de vigilancia. El centro debe hacer un parte de accidente y la familia puede reclamar los daños por la vía que corresponda. Que el golpe se produzca en el patio no convierte al centro en responsable solo por el hecho de ocurrir. Para exigir responsabilidad hace falta que se haya incumplido el deber de vigilancia o que las instalaciones o la actividad no contaran con las medidas de seguridad exigibles. En la práctica, conviene pedir por escrit",
+    "url": "/es/preguntas/#faq-fam-151",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "accidentes-escolares",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-152",
+    "tipo": "faq",
+    "titulo": "Mi hijo se ha caído en el patio y ha acabado en urgencias, ¿qué tiene que hacer el centro?",
+    "contenido": "Atenderle, avisar a la familia cuanto antes y dejar constancia escrita del accidente en un parte que la familia puede pedir. Ante un accidente escolar, el centro debe prestar la primera atención y comunicarlo a la familia lo antes posible. También debe documentar lo ocurrido en el parte de accidente —fecha, hora, lugar y cómo se produjo—, porque ese documento es la base de cualquier reclamación posterior ante el seguro escolar o la Administración. La familia puede solicitar copia por escrito y c",
+    "url": "/es/preguntas/#faq-fam-152",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "accidentes-escolares"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-153",
+    "tipo": "faq",
+    "titulo": "El centro no me da el parte de accidente de mi hijo, ¿puede negarse?",
+    "contenido": "El parte es el documento que acredita lo ocurrido y la familia puede solicitarlo por escrito. Si no lo facilitan, deja constancia de la petición. El parte de accidente recoge cuándo, dónde y cómo se produjo el daño, y resulta imprescindible para reclamar al seguro escolar o, en su caso, a la Administración. Los centros lo elaboran cuando el alumnado sufre un accidente durante la jornada o en una actividad organizada. Si no se facilita, conviene presentar la solicitud por registro o por correo el",
+    "url": "/es/preguntas/#faq-fam-153",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "accidentes-escolares",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-154",
+    "tipo": "faq",
+    "titulo": "¿Quién responde si el accidente ocurre en una excursión o en una actividad extraescolar?",
+    "contenido": "El deber de vigilancia del centro se mantiene durante toda la actividad organizada, también fuera del recinto escolar. Las actividades complementarias y extraescolares organizadas por el centro forman parte de la actividad escolar. El deber de vigilancia del profesorado y del centro no desaparece por salir del recinto: se extiende a la excursión, la visita o la actividad deportiva. Para valorar una posible responsabilidad hay que comprobar si se adoptaron las medidas de seguridad exigibles para ",
+    "url": "/es/preguntas/#faq-fam-154",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "accidentes-escolares",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-001",
+    "tipo": "faq",
+    "titulo": "Me han quitado el móvil en clase y no me lo devuelven, ¿pueden hacerlo?",
+    "contenido": "El centro puede prohibir el uso del móvil y, si las normas lo prevén, el profesorado puede requerir que se guarde. La requisa temporal está regulada por las normas de convivencia del centro. Los centros educativos pueden regular el uso de dispositivos móviles en su Reglamento de Régimen Interior (RRI). Si el uso del móvil está prohibido durante las clases y el alumno lo usa, el profesorado puede pedir que lo guarde. Algunos centros prevén la posibilidad de retenerlo temporalmente hasta el final ",
+    "url": "/es/preguntas/#faq-alum-001",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "convivencia"
+    ],
+    "fecha": "2025-01-18",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-002",
+    "tipo": "faq",
+    "titulo": "¿Tengo derecho a saber cómo me van a puntuar?",
+    "contenido": "Sí. El profesorado debe informar al alumnado de los criterios de evaluación al inicio del curso o de la unidad. Es un derecho reconocido expresamente. El derecho a conocer los criterios de evaluación es uno de los derechos básicos del alumnado reconocidos en el Decreto 39/2008 y en la normativa básica estatal. Los criterios deben comunicarse al inicio del curso o de la evaluación, antes de que el proceso de calificación haya comenzado. Si el profesorado no los ha comunicado, el alumno o su famil",
+    "url": "/es/preguntas/#faq-alum-002",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2025-01-18",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-003",
+    "tipo": "faq",
+    "titulo": "Me han echado del aula, ¿tienen que explicarme por qué?",
+    "contenido": "La expulsión del aula es una corrección disciplinaria que debe estar prevista en las normas de convivencia del centro y requiere que se comunique a la familia. La expulsión temporal del aula es una medida correctora que debe estar prevista en el Reglamento de Régimen Interior del centro. No puede aplicarse de forma arbitraria ni sin que el alumno conozca el motivo. El alumno tiene derecho a conocer la causa de la corrección, a ser escuchado antes de que se adopte la medida y a que sus representa",
+    "url": "/es/preguntas/#faq-alum-003",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2025-01-18",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-111",
+    "tipo": "faq",
+    "titulo": "¿Qué normas puede poner mi centro y quién las aprueba?",
+    "contenido": "El centro puede aprobar normas de organización y funcionamiento, incluido un plan de convivencia, siempre que respeten la ley y los derechos fundamentales. La autonomía de los centros permite regular la organización de la vida escolar: horarios, uso de espacios, dispositivos, puntualidad, respeto y resolución de conflictos. Esas normas deben aprobarse por los órganos competentes, ser públicas y coherentes con la normativa autonómica de convivencia. No pueden imponer sanciones no previstas, vulne",
+    "url": "/es/preguntas/#faq-alum-111",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "participacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-112",
+    "tipo": "faq",
+    "titulo": "Me han abierto un expediente disciplinario, ¿qué derechos tengo?",
+    "contenido": "Tienes derecho a conocer los hechos que se te imputan, a ser escuchado y a que la decisión sea motivada y recurrible. Un procedimiento disciplinario no puede resolverse sin dar audiencia al alumno y, si es menor, a sus representantes legales. Debes recibir información clara de los hechos, de las normas que se consideran incumplidas y de las posibles medidas. Tienes derecho a aportar pruebas y alegaciones, y la resolución debe estar motivada. Contra la decisión cabe recurso ante la dirección del ",
+    "url": "/es/preguntas/#faq-alum-112",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-113",
+    "tipo": "faq",
+    "titulo": "¿Pueden abrir mi mochila o mi taquilla en el centro?",
+    "contenido": "No existe un derecho general a registrar objetos personales. La taquilla puede estar sujeta a reglas del centro, pero cualquier registro debe tener base normativa y respetar la dignidad y la intimidad. El centro no puede registrar libremente mochilas, móviles o efectos personales del alumnado. La taquilla, cuando es facilitada por el centro, puede estar sujeta a normas de uso y a un régimen de acceso previsto en el reglamento. Un registro sin base, sin testigos o con finalidad intimidatoria pued",
+    "url": "/es/preguntas/#faq-alum-113",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-114",
+    "tipo": "faq",
+    "titulo": "¿Puedo grabar a un compañero o a un profesor y subirlo a redes?",
+    "contenido": "No de forma libre. Grabar y, sobre todo, difundir la imagen o la voz de otra persona exige consentimiento o una base legal, y puede vulnerar su intimidad. La imagen y la voz son datos personales. Grabar a alguien sin su consentimiento puede ser lícito en supuestos muy concretos, pero difundir el contenido en redes o grupos plantea riesgos claros de vulneración de derechos. En el centro, las normas de convivencia pueden prohibir el uso de dispositivos y la grabación de clases. Si has sufrido una ",
+    "url": "/es/preguntas/#faq-alum-114",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-111",
+    "tipo": "faq",
+    "titulo": "Han sancionado a mi hijo por algo que pasó fuera del horario escolar, ¿pueden?",
+    "contenido": "Con carácter general, la potestad disciplinaria se refiere a conductas producidas en el ámbito escolar. Solo en supuestos conectados con la vida del centro puede intervenir. Las normas de convivencia se aplican dentro del ámbito escolar y en actividades complementarias o extraescolares organizadas por el centro. Los hechos ocurridos fuera de ese ámbito no pueden sancionarse con las mismas medidas disciplinarias, salvo que repercutan de forma directa y grave en la convivencia del centro o en la r",
+    "url": "/es/preguntas/#faq-fam-111",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-112",
+    "tipo": "faq",
+    "titulo": "¿Cómo recurro una sanción que le han puesto a mi hijo?",
+    "contenido": "Solicita por escrito la resolución y preséntala alegando los hechos y la norma aplicable. Después puedes acudir a la Inspección de Educación. El primer paso es pedir copia de la resolución y comprobar que identifica los hechos, la norma aplicada, la medida y los recursos disponibles. La reclamación debe presentarse por escrito y con acuse de recibo o registro, dentro del plazo que indique la propia resolución. Si la decisión la adoptó el centro, la Administración educativa puede revisarla a trav",
+    "url": "/es/preguntas/#faq-fam-112",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "reclamaciones",
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-111",
+    "tipo": "faq",
+    "titulo": "Un alumno no me deja dar clase, ¿qué puedo hacer?",
+    "contenido": "Puede aplicar las medidas previstas en las normas de convivencia del centro, con criterios de proporcionalidad y sin vulnerar derechos. El profesorado puede requerir el cumplimiento de las normas, retirar temporalmente un objeto que impide el desarrollo de la clase si el reglamento lo prevé, cambiar de ubicación al alumno o comunicar la conducta a la tutoría y a la dirección. Las medidas deben ser inmediatas, proporcionadas y documentadas cuando sean relevantes. No caben castigos colectivos, hum",
+    "url": "/es/preguntas/#faq-prof-111",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "proteccion-juridica"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-112",
+    "tipo": "faq",
+    "titulo": "¿Estoy obligado a comunicar una situación de violencia en el centro?",
+    "contenido": "Sí. La normativa de protección de la infancia impone deberes de comunicación y actuación ante indicios de violencia sobre menores. El personal de los centros educativos debe comunicar a la dirección los indicios de violencia, acoso o maltrato que detecte, y activar el protocolo correspondiente. La obligación no exige tener certeza absoluta: basta con indicios razonables. La comunicación debe hacerse por escrito y con la debida confidencialidad, sin difundir datos del menor más allá de lo necesar",
+    "url": "/es/preguntas/#faq-prof-112",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "proteccion-juridica"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-115",
+    "tipo": "faq",
+    "titulo": "¿Puedo usar el móvil en el recreo?",
+    "contenido": "Depende de las normas de convivencia del centro: pueden prohibirlo también fuera del aula. El centro regula el uso de dispositivos móviles en sus normas de convivencia y en su reglamento de régimen interior. Esa regulación puede extenderse al recreo, al comedor y a las actividades complementarias, no solo al aula. Si las normas prohíben el móvil en todo el recinto, usarlo en el recreo puede tener consecuencias disciplinarias previstas en esas mismas normas. Antes de usarlo conviene consultar el ",
+    "url": "/es/preguntas/#faq-alum-115",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-116",
+    "tipo": "faq",
+    "titulo": "Me han dejado sin recreo como castigo, ¿es legal?",
+    "contenido": "Solo si la medida está prevista en las normas del centro y es proporcionada al hecho. Las sanciones deben estar recogidas en las normas de convivencia del centro y respetar el principio de proporcionalidad. La privación del recreo es una medida que algunos centros contemplan expresamente para faltas leves, pero no puede aplicarse de forma arbitraria ni como castigo colectivo. Tampoco puede suponer la privación de derechos fundamentales ni afectar a la atención sanitaria o a las necesidades espec",
+    "url": "/es/preguntas/#faq-alum-116",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-113",
+    "tipo": "faq",
+    "titulo": "¿Pueden dejar a mi hijo sin ir a la excursión de fin de curso como sanción?",
+    "contenido": "Solo si la medida está prevista, motivada y es proporcionada, y sin dejar al alumno sin atención educativa. Las actividades complementarias forman parte de la programación del centro y su participación puede regularse en las normas de convivencia. Excluir a un alumno de una actividad por una sanción exige que la medida esté prevista en esas normas, que se motive por escrito y que sea proporcionada al hecho. No puede utilizarse para dejar al alumno sin atención educativa durante la jornada ni com",
+    "url": "/es/preguntas/#faq-fam-113",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-121",
+    "tipo": "faq",
+    "titulo": "¿Puede el colegio publicar fotos de mi hijo en la web o en redes?",
+    "contenido": "No de forma libre. La imagen es un dato personal y su publicación requiere consentimiento o una base legal específica. La publicación de fotografías identificables del alumnado en la web del centro o en redes sociales es un tratamiento de datos personales. Con carácter general requiere el consentimiento informado de los representantes legales del menor, que debe ser específico para esa finalidad y puede retirarse. El consentimiento no puede imponerse como condición para matricularse ni para part",
+    "url": "/es/preguntas/#faq-fam-121",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-122",
+    "tipo": "faq",
+    "titulo": "¿Puede el profesor escribirme por WhatsApp en vez de por los canales del centro?",
+    "contenido": "No es una vía recomendable para datos personales. El centro debe usar canales corporativos que garanticen seguridad y trazabilidad. WhatsApp no es un canal corporativo del centro y no ofrece las garantías que exige el tratamiento de datos personales de menores. Las comunicaciones ordinarias deberían realizarse por los medios oficiales del centro (correo corporativo, plataforma educativa o teléfono del centro). Si se usa un grupo de mensajería, debe evitarse incluir datos académicos, de salud o d",
+    "url": "/es/preguntas/#faq-fam-122",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-121",
+    "tipo": "faq",
+    "titulo": "¿Puede un profesor leer mis notas en voz alta delante de la clase?",
+    "contenido": "Las calificaciones son datos personales. Su difusión innecesaria ante terceros puede vulnerar la confidencialidad y la intimidad. El profesorado necesita manejar las calificaciones para evaluar y para informar al alumno y a su familia, pero no debe exponerlas de forma innecesaria ante el resto del grupo. Publicar listados con nombres y notas, o comentar resultados individuales en público, puede constituir un tratamiento desproporcionado. Es distinto el caso de una revisión individual o de una co",
+    "url": "/es/preguntas/#faq-alum-121",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-123",
+    "tipo": "faq",
+    "titulo": "¿Qué datos de salud puede pedirme el centro sobre mi hijo?",
+    "contenido": "Solo los necesarios para atender al alumnado y garantizar su seguridad, con especial protección por tratarse de datos sensibles. Los datos de salud son categoría especial y requieren una base jurídica reforzada y medidas de seguridad adecuadas. El centro puede recoger información sobre alergias, medicación, necesidades de apoyo o situaciones de urgencia si es imprescindible para la atención del alumno. Esa información debe limitarse a las personas que la necesitan y no debe difundirse al resto d",
+    "url": "/es/preguntas/#faq-fam-123",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "atencion-diversidad"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-122",
+    "tipo": "faq",
+    "titulo": "Al acabar los estudios, ¿puedo pedir que borren mis datos del centro?",
+    "contenido": "Puedes solicitar la supresión, pero no siempre procede: existen obligaciones legales de conservación documental. El derecho de supresión no es absoluto. El centro debe conservar determinada documentación académica y administrativa durante los plazos previstos por la normativa, y esos datos no pueden borrarse antes. Sí puede solicitarse la limitación del tratamiento, la rectificación de datos inexactos o la supresión de datos que ya no sean necesarios para la finalidad con la que se recogieron. L",
+    "url": "/es/preguntas/#faq-alum-122",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-121",
+    "tipo": "faq",
+    "titulo": "¿Pueden poner cámaras de vigilancia en las aulas?",
+    "contenido": "Con carácter general no es una medida proporcionada en el aula. Puede admitirse en accesos o zonas de riesgo, con requisitos estrictos. La videovigilancia implica un tratamiento de datos personales y debe superar un juicio de proporcionalidad. En las aulas, donde se desarrolla la actividad educativa y se recogen imágenes de menores, la instalación permanente no suele ser admisible. En accesos, pasillos o zonas con riesgo de incidentes puede valorarse, con información previa, base jurídica, limit",
+    "url": "/es/preguntas/#faq-prof-121",
+    "colectivos": [
+      "profesorado",
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-124",
+    "tipo": "faq",
+    "titulo": "He dicho que no quiero que mi hijo salga en las fotos del centro, ¿tienen que respetarlo?",
+    "contenido": "Sí. La imagen es un dato personal y el consentimiento se puede negar o retirar en cualquier momento. La imagen del alumnado es un dato personal y su tratamiento por el centro necesita una base jurídica y, en muchos casos, el consentimiento de los representantes legales. Ese consentimiento puede negarse desde el principio o retirarse después, sin que ello afecte al resto de la relación educativa. Retirarlo no impide que el centro use la imagen cuando exista otra base legal, como una obligación le",
+    "url": "/es/preguntas/#faq-fam-124",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-125",
+    "tipo": "faq",
+    "titulo": "¿Puede el centro obligarme a dar mi teléfono o mi correo?",
+    "contenido": "Puede pedir los datos de contacto necesarios para comunicarse con la familia, pero no otros que no sean necesarios. El centro necesita datos de contacto de las familias para comunicarse, y para esa finalidad puede solicitarlos. Lo que no puede es exigir datos que no sean necesarios ni utilizarlos para fines distintos, como publicidad o comunicaciones ajenas al centro. El principio de minimización obliga a pedir solo lo imprescindible e informar de para qué se usan y durante cuánto tiempo. Si te ",
+    "url": "/es/preguntas/#faq-fam-125",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-004",
+    "tipo": "faq",
+    "titulo": "He suspendido y no estoy de acuerdo con la nota, ¿puedo reclamarla?",
+    "contenido": "Sí. Puedes pedir la revisión de la calificación siguiendo el procedimiento del centro y la normativa autonómica; no es un favor ni una queja informal. La calificación debe responder a criterios de evaluación públicos y objetivos. Lo habitual es pedir primero por escrito al profesor o al departamento que explique la nota y revise las pruebas; si se mantiene, se presenta reclamación ante la dirección del centro y, después, ante la Inspección de Educación. Los plazos y el órgano competente cambian ",
+    "url": "/es/preguntas/#faq-alum-004",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-005",
+    "tipo": "faq",
+    "titulo": "He contado que un compañero me acosa y el centro no hace nada, ¿qué puedo hacer?",
+    "contenido": "El centro tiene que activar el protocolo de acoso y dejar constancia de las actuaciones. Si no lo hace, pídelo por escrito y acude a Inspección y a la Conselleria. El acoso no es un conflicto privado que se resuelva con una mediación entre iguales. Cuando se comunica una situación de violencia o acoso, el centro debe recoger la información, adoptar medidas de protección inmediatas para quien lo sufre y activar el protocolo previsto en la normativa de convivencia; también debe informar a las fami",
+    "url": "/es/preguntas/#faq-alum-005",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-006",
+    "tipo": "faq",
+    "titulo": "¿Puede el centro usar la foto de mi hijo en la memoria de curso o en el vídeo de graduación?",
+    "contenido": "Para difundirla fuera del ámbito escolar necesita una base jurídica y, cuando corresponda, consentimiento informado; una autorización general del curso no cubre cualquier uso. Una cosa es la foto para el expediente o el aula virtual y otra distribuir imágenes en una memoria, un vídeo de graduación o redes sociales. La imagen es un dato personal: el centro debe informar para qué la usa, dónde se va a difundir y durante cuánto tiempo, y recabar el consentimiento cuando esa sea la base jurídica apl",
+    "url": "/es/preguntas/#faq-alum-006",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-007",
+    "tipo": "faq",
+    "titulo": "¿Tengo derecho a saber con qué criterios me van a calificar?",
+    "contenido": "Sí. Los criterios de evaluación y calificación deben ser públicos, concretos y conocerse antes de la evaluación, no después. La nota no puede depender de un criterio improvisado al corregir. El centro debe informar al inicio del curso de los criterios de evaluación y calificación de cada materia, y el profesorado debe aplicarlos de forma coherente durante todo el proceso. Si descubres criterios nuevos al recibir la nota, o no se te explicó cómo se calculaba, pide por escrito los criterios y la d",
+    "url": "/es/preguntas/#faq-alum-007",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-141",
+    "tipo": "faq",
+    "titulo": "¿Cómo pido plaza en un colegio público o concertado?",
+    "contenido": "A través del procedimiento de admisión que convoca cada curso la Conselleria, presentando la solicitud en los plazos y por los medios indicados. La admisión del alumnado en centros sostenidos con fondos públicos se rige por un procedimiento anual. La solicitud se presenta en el centro solicitado o por la vía electrónica habilitada, dentro del plazo publicado. Es posible solicitar varios centros por orden de preferencia. Las fechas, la documentación y el baremo se publican en la convocatoria del ",
+    "url": "/es/preguntas/#faq-fam-141",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-142",
+    "tipo": "faq",
+    "titulo": "Hay más solicitudes que plazas, ¿con qué criterios las reparten?",
+    "contenido": "Se aplican criterios objetivos como la existencia de hermanos en el centro, la proximidad del domicilio o la renta, con el desarrollo que fije la convocatoria. La normativa básica prohíbe la discriminación y exige criterios objetivos y transparentes. Entre los criterios habituales están la presencia de hermanos matriculados, la proximidad del domicilio o del lugar de trabajo, y determinadas situaciones familiares o de renta. Cada convocatoria concreta la puntuación y la documentación acreditativ",
+    "url": "/es/preguntas/#faq-fam-142",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-143",
+    "tipo": "faq",
+    "titulo": "Nos mudamos y queremos cambiar a nuestro hijo de centro a mitad de curso, ¿se puede?",
+    "contenido": "Sí, si existe plaza en el centro de destino y se cumplen los requisitos. No es un derecho automático a cualquier centro. El cambio de centro a lo largo del curso se tramita como una solicitud de admisión fuera del plazo ordinario. Se atiende según la disponibilidad de plazas y las causas alegadas (traslado de domicilio, cambio de trabajo, motivos de salud, entre otras). El centro de origen debe facilitar el traslado de la documentación académica. Si la solicitud se deniega, conviene pedir la res",
+    "url": "/es/preguntas/#faq-fam-143",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-144",
+    "tipo": "faq",
+    "titulo": "¿Qué papeles me van a pedir para matricular a mi hijo?",
+    "contenido": "Habitualmente, identificación del alumno y de sus representantes, libro de familia o documentación equivalente y expediente o certificado académico. La documentación exacta se indica en la convocatoria de matrícula de cada curso. Con carácter general se solicita la identificación de los representantes legales, la del alumno, el libro de familia o la documentación que acredite la relación, y el expediente o certificado de estudios previos cuando procede. El centro no debería exigir documentos no ",
+    "url": "/es/preguntas/#faq-fam-144",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-145",
+    "tipo": "faq",
+    "titulo": "¿Es obligatorio pagar la cuota del centro o del AMPA?",
+    "contenido": "La enseñanza básica es gratuita. En los centros sostenidos con fondos públicos no pueden exigirse cuotas obligatorias por la actividad docente. La gratuidad de la enseñanza básica impide condicionar la matriculación o la asistencia a clase al pago de una cuota. Los centros pueden recibir aportaciones voluntarias para actividades complementarias o servicios, pero deben ser efectivamente voluntarias y no pueden sustituir la financiación pública de las enseñanzas. Las cuotas de comedor, transporte ",
+    "url": "/es/preguntas/#faq-fam-145",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-146",
+    "tipo": "faq",
+    "titulo": "¿Es obligatorio el periodo de adaptación en Infantil?",
+    "contenido": "No es una obligación legal uniforme, pero los centros suelen organizarlo por su autonomía pedagógica para facilitar la incorporación. La normativa de Educación Infantil no impone un modelo único de periodo de adaptación. Los centros pueden organizar una incorporación gradual durante los primeros días, con criterios pedagógicos y de organización. Esa organización debe respetar la igualdad del alumnado y no puede convertirse en una discriminación encubierta ni en un requisito de pago. Las familias",
+    "url": "/es/preguntas/#faq-fam-146",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-familias-001",
+    "tipo": "faq",
+    "titulo": "¿Tengo que recibir las notas de mi hijo aunque no las pida?",
+    "contenido": "Sí. Los representantes legales tienen derecho a recibir información sobre el rendimiento académico de sus hijos menores de edad. Los representantes legales del alumnado menor de edad tienen derecho a ser informados sobre la evolución educativa y el rendimiento académico de sus hijos. El centro debe facilitar esta información de forma regular, habitualmente a través de las reuniones de tutoría y los boletines de notas. También tienen derecho a acceder a los exámenes y trabajos corregidos. Este de",
+    "url": "/es/preguntas/#faq-familias-001",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2025-01-20",
+    "lang": "es"
+  },
+  {
+    "id": "faq-familias-002",
+    "tipo": "faq",
+    "titulo": "¿Pueden cambiar el horario de mi hijo sin avisarnos?",
+    "contenido": "El horario general del centro se fija al inicio del curso y no puede modificarse de forma arbitraria. Los cambios puntuales deben comunicarse con antelación suficiente. El horario escolar forma parte de la programación general del centro y está sujeto a la aprobación del Consejo Escolar. Los cambios significativos en el horario deben comunicarse a las familias con la antelación suficiente para que puedan organizar la conciliación familiar. Los cambios puntuales por causas sobrevenidas (ausencia ",
+    "url": "/es/preguntas/#faq-familias-002",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "participacion"
+    ],
+    "fecha": "2025-01-20",
+    "lang": "es"
+  },
+  {
+    "id": "faq-familias-003",
+    "tipo": "faq",
+    "titulo": "Creo que mi hijo sufre acoso, ¿por dónde empiezo?",
+    "contenido": "Comunícalo al centro por escrito y solicita que activen el protocolo de acoso. Si el centro no actúa, dirígete a la Inspección de Educación. Si tienes indicios de que tu hijo está sufriendo acoso escolar, el primer paso es comunicarlo por escrito al tutor o tutora y a la dirección del centro. Guarda copia del escrito o del correo. El centro está obligado a aplicar el protocolo de actuación ante acoso escolar, que incluye una investigación documentada y la adopción de medidas protectoras. Si el c",
+    "url": "/es/preguntas/#faq-familias-003",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "convivencia"
+    ],
+    "fecha": "2025-01-20",
+    "lang": "es"
+  },
+  {
+    "id": "faq-familias-004",
+    "tipo": "faq",
+    "titulo": "¿Está obligado el centro a tener un plan de atención a la diversidad?",
+    "contenido": "Sí. Los centros deben disponer de un plan de atención a la diversidad que contemple medidas para el alumnado con necesidades específicas de apoyo educativo. La normativa educativa obliga a los centros a garantizar una educación inclusiva para todo el alumnado, incluyendo al alumnado con necesidades específicas de apoyo educativo (NEAE). Esto incluye al alumnado con discapacidad, con trastornos del desarrollo, con altas capacidades intelectuales y al alumnado en situación de desventaja socioeduca",
+    "url": "/es/preguntas/#faq-familias-004",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ],
+    "fecha": "2025-01-20",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-131",
+    "tipo": "faq",
+    "titulo": "¿Qué niveles de FP hay y cuál me toca según mis estudios?",
+    "contenido": "El sistema integra grados básico, medio y superior, además de cursos de especialización y formación profesional para el empleo. La Ley Orgánica 3/2022 reorganiza la Formación Profesional en un sistema integrado. Incluye el Grado Básico, el Grado Medio y el Grado Superior, así como cursos de especialización y acciones formativas para personas trabajadoras. Cada nivel tiene requisitos de acceso y una titulación propia. La oferta concreta de cada centro y las plazas disponibles se publican cada cur",
+    "url": "/es/preguntas/#faq-alum-131",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-132",
+    "tipo": "faq",
+    "titulo": "¿Puedo hacer un Grado Superior de FP sin Bachillerato?",
+    "contenido": "Sí, si se cumple alguno de los requisitos alternativos previstos, como determinados títulos de FP o la prueba de acceso. El acceso al Grado Superior no exige necesariamente el título de Bachiller. También puede accederse con determinados títulos de Técnico de Grado Medio, mediante la prueba de acceso correspondiente o acreditando experiencia laboral en los supuestos previstos. Cada vía tiene requisitos y plazos propios. La información concreta debe consultarse en la convocatoria anual de admisió",
+    "url": "/es/preguntas/#faq-alum-132",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-133",
+    "tipo": "faq",
+    "titulo": "¿Qué es la formación en empresa de la FP y es obligatoria?",
+    "contenido": "Es la parte formativa que se desarrolla en un entorno laboral. Su duración y organización dependen del ciclo y del modelo de FP. La formación en empresa forma parte del currículo de la Formación Profesional y busca que el alumnado aplique lo aprendido en un contexto real de trabajo. Puede adoptar modalidades distintas, incluida la FP dual. La duración y los requisitos se fijan en la normativa del ciclo y en el convenio con la empresa colaboradora. Durante esta fase, el alumnado mantiene su condi",
+    "url": "/es/preguntas/#faq-alum-133",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "formacion-profesional"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-134",
+    "tipo": "faq",
+    "titulo": "Ya he cursado módulos de FP, ¿me los pueden convalidar?",
+    "contenido": "Puede solicitarse la convalidación o exención de módulos conforme a la normativa, pero no es automática. La convalidación exige que los estudios previos o la experiencia profesional acreditada se correspondan con los resultados de aprendizaje del módulo. La solicitud se presenta en el centro donde se va a cursar el ciclo, aportando la documentación acreditativa. La decisión corresponde al centro o a la Administración según el caso y debe ser motivada. Es recomendable solicitarla antes de la matr",
+    "url": "/es/preguntas/#faq-alum-134",
+    "colectivos": [
+      "alumnado"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-135",
+    "tipo": "faq",
+    "titulo": "¿Cómo reclamo una nota en Formación Profesional?",
+    "contenido": "Solicita por escrito la revisión ante el profesorado o la dirección del centro y, si se mantiene, recurre por los cauces administrativos. La reclamación debe presentarse por escrito, identificando el módulo, la calificación y los motivos, y solicitando el acceso a las pruebas y a los criterios aplicados. El centro debe responder de forma motivada en el plazo que fije su normativa. Si la respuesta no es satisfactoria, puede acudirse a la Inspección de Educación y, en su caso, interponer recurso a",
+    "url": "/es/preguntas/#faq-alum-135",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "reclamaciones",
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-131",
+    "tipo": "faq",
+    "titulo": "¿Qué significa que mi hijo tenga necesidades específicas de apoyo?",
+    "contenido": "Es el alumnado que requiere una respuesta educativa diferente por discapacidad, trastornos del desarrollo, altas capacidades, dificultades de aprendizaje o situación socioeducativa desfavorable. La categoría de necesidades específicas de apoyo educativo (NEAE) agrupa situaciones muy distintas. No es una etiqueta única ni un diagnóstico médico: describe la necesidad de medidas educativas adicionales para que el alumno pueda aprender en condiciones de igualdad. La respuesta debe basarse en una eva",
+    "url": "/es/preguntas/#faq-fam-131",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-132",
+    "tipo": "faq",
+    "titulo": "¿Quién decide el apoyo que recibe mi hijo?",
+    "contenido": "La decisión corresponde al equipo docente con el asesoramiento de orientación, y debe quedar documentada y ser revisable. Las medidas de respuesta educativa se adoptan de forma colegiada por el equipo docente, con el asesoramiento de los servicios de orientación educativa. La familia debe ser informada y escuchada, y puede aportar informes externos. Las medidas deben revisarse periódicamente y ajustarse si no producen resultados. Si la familia considera que no se han aplicado las medidas previst",
+    "url": "/es/preguntas/#faq-fam-132",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "participacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-133",
+    "tipo": "faq",
+    "titulo": "¿Puede un centro negarme la plaza por la discapacidad de mi hijo?",
+    "contenido": "No. La discapacidad no puede ser motivo para denegar una plaza ni para excluir al alumnado de una enseñanza. Los centros sostenidos con fondos públicos deben escolarizar al alumnado con discapacidad en condiciones de igualdad y adoptar los apoyos necesarios. Una denegación de matrícula basada en la discapacidad constituye discriminación y puede impugnarse. La escolarización en un centro de educación especial solo procede cuando, tras la evaluación correspondiente, se considera la respuesta más a",
+    "url": "/es/preguntas/#faq-fam-133",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-134",
+    "tipo": "faq",
+    "titulo": "¿Qué es el dictamen de escolarización y para qué sirve?",
+    "contenido": "Es el documento técnico que orienta la modalidad de escolarización y las medidas de apoyo del alumnado con necesidades educativas especiales. El dictamen de escolarización se elabora por los servicios de orientación y recoge la evaluación del alumno, sus necesidades y la propuesta de escolarización. No es una decisión definitiva e inmodificable: debe revisarse cuando cambian las circunstancias y puede dar lugar a una revisión de la modalidad. La familia tiene derecho a conocer el dictamen y a pa",
+    "url": "/es/preguntas/#faq-fam-134",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-135",
+    "tipo": "faq",
+    "titulo": "¿Qué diferencia hay entre una adaptación curricular significativa y una que no lo es?",
+    "contenido": "La adaptación no significativa ajusta metodología o materiales sin alterar los objetivos esenciales; la significativa modifica objetivos y criterios de evaluación. Las adaptaciones de acceso y las no significativas buscan que el alumno pueda seguir el currículo ordinario con apoyos, cambios de metodología, materiales adaptados o más tiempo. Las adaptaciones significativas implican modificar los objetivos y criterios de evaluación del currículo y requieren una evaluación psicopedagógica y un segu",
+    "url": "/es/preguntas/#faq-fam-135",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "atencion-diversidad"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-136",
+    "tipo": "faq",
+    "titulo": "No se están aplicando los apoyos que le corresponden a mi hijo, ¿qué hago?",
+    "contenido": "Solicita por escrito su cumplimiento a la dirección y, si no se corrige, presenta una reclamación ante la Inspección de Educación. El primer paso es reunir la documentación (dictamen, informe psicopedagógico, medidas acordadas) y solicitar por escrito a la dirección que se apliquen las medidas. Guarda copia con fecha y acuse de recibo. Si no hay respuesta o es insuficiente, puede presentarse una reclamación ante la Inspección de Educación territorial, que debe supervisar la respuesta educativa. ",
+    "url": "/es/preguntas/#faq-fam-136",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "reclamaciones"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-001",
+    "tipo": "faq",
+    "titulo": "¿Tengo consideración de autoridad pública como docente?",
+    "contenido": "Sí. La LOE reconoce expresamente al profesorado la condición de autoridad pública en el ejercicio de sus funciones docentes. El artículo 104 de la LOE establece que el profesorado tiene la consideración de autoridad pública en el ejercicio de las funciones docentes, de conformidad con lo que establezcan las Administraciones educativas. Esto tiene relevancia jurídica práctica: las agresiones al profesorado en el ejercicio de sus funciones pueden constituir delito de atentado a la autoridad (artíc",
+    "url": "/es/preguntas/#faq-prof-001",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-juridica",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2025-01-25",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-002",
+    "tipo": "faq",
+    "titulo": "Me ha agredido o amenazado un alumno o su familia, ¿qué hago?",
+    "contenido": "Comunícalo a la dirección del centro por escrito, presenta denuncia ante las fuerzas de seguridad y solicita asistencia jurídica a la Conselleria. Ante una agresión o amenaza grave, los pasos recomendados son: (1) Comunicarlo inmediatamente a la dirección del centro por escrito (correo electrónico con fecha y hora). (2) Si hay lesiones, acudir al médico y solicitar el parte de lesiones. (3) Presentar denuncia ante la Policía Nacional, la Guardia Civil o la Policía Local, sin esperar a que lo hag",
+    "url": "/es/preguntas/#faq-prof-002",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-juridica"
+    ],
+    "fecha": "2025-01-25",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-003",
+    "tipo": "faq",
+    "titulo": "¿Me pueden obligar a cubrir las clases de un compañero todo el curso?",
+    "contenido": "Las sustituciones están reguladas. El profesorado no puede ser obligado a asumir cargas docentes que excedan lo establecido en su jornada laboral. Las condiciones de trabajo del profesorado, incluyendo la jornada laboral y las horas lectivas, están reguladas por el convenio colectivo aplicable o por las normas de función pública según el tipo de contratación. Las horas de guardia y sustitución forman parte de la jornada, pero tienen límites. Si consideras que las sustituciones que se te asignan ",
+    "url": "/es/preguntas/#faq-prof-003",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "derechos-y-deberes"
+    ],
+    "fecha": "2025-01-25",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-163",
+    "tipo": "faq",
+    "titulo": "¿El transporte escolar es gratuito?",
+    "contenido": "La gratuidad de la enseñanza básica no convierte por sí sola el transporte en gratuito: es un servicio complementario y su gratuidad depende de la ruta y de la normativa autonómica. Que la enseñanza básica sea gratuita no significa que todos los servicios que rodean la jornada escolar lo sean. El transporte escolar se organiza como servicio complementario para facilitar el acceso al centro, sobre todo en zonas con dispersión de población, y la administración fija en qué casos se presta y quién l",
+    "url": "/es/preguntas/#faq-fam-163",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-164",
+    "tipo": "faq",
+    "titulo": "Mi hija va en silla de ruedas y el autobús escolar no es accesible, ¿qué podemos hacer?",
+    "contenido": "La ruta debe ser accesible o tener una alternativa equivalente. Que no haya vehículo adaptado no es una respuesta suficiente: pide por escrito el ajuste y reclama. La escolarización en igualdad de condiciones incluye poder llegar al centro en las mismas condiciones que el resto del alumnado. Si la ruta asignada no es accesible, solicita por escrito un vehículo adaptado o una alternativa equivalente —otra ruta, transporte concertado o el coste del desplazamiento— y acompaña la petición con el inf",
+    "url": "/es/preguntas/#faq-fam-164",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-165",
+    "tipo": "faq",
+    "titulo": "¿Pueden dejar a mi hijo sin autobús escolar como castigo?",
+    "contenido": "El uso del transporte puede tener consecuencias disciplinarias, pero la decisión debe estar motivada, ser proporcional y comunicarse por escrito; si le retiran el transporte, deben prever cómo sigue asistiendo. El transporte escolar forma parte del tiempo en que el alumnado está bajo la responsabilidad del centro, aunque el servicio lo preste una empresa. Las conductas graves pueden tener consecuencias según las normas de convivencia, pero no cabe una expulsión informal —decidida en la puerta y ",
+    "url": "/es/preguntas/#faq-fam-165",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-166",
+    "tipo": "faq",
+    "titulo": "¿Estoy obligado a apuntar a mi hijo a las actividades extraescolares del centro?",
+    "contenido": "No. Las extraescolares son voluntarias y están fuera del horario lectivo; no pueden condicionar la evaluación ni obligarte a pagarlas. Conviene no confundir las actividades complementarias —organizadas por el centro, dentro del horario lectivo y ligadas al currículo, como una visita o una salida— con las extraescolares, que son voluntarias, se realizan fuera del horario y suelen tener coste. La normativa básica no impone apuntarse a estas últimas, y la gratuidad de la enseñanza básica no se exti",
+    "url": "/es/preguntas/#faq-fam-166",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-167",
+    "tipo": "faq",
+    "titulo": "El AMPA me dice que sin pagar la cuota mi hijo no puede ir a la extraescolar, ¿es legal?",
+    "contenido": "La cuota del AMPA es voluntaria. La actividad puede tener un precio, pero no se puede usar la afiliación como requisito para participar ni excluir por no pagar. El AMPA es una asociación de familias: afiliarse y pagar la cuota es voluntario y no puede convertirse en una condición para usar un servicio del centro. Distinto es que una actividad extraescolar tenga un precio para cubrir monitor, material o transporte; en ese caso pide el desglose y pregunta por ayudas o plazas becadas. Si la activid",
+    "url": "/es/preguntas/#faq-fam-167",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-117",
+    "tipo": "faq",
+    "titulo": "Me han dicho que si no voy a la extraescolar de pago me bajan la nota, ¿puede hacerlo?",
+    "contenido": "Una extraescolar voluntaria no puede bajar tu nota por no asistir. Si la actividad es complementaria y se evalúa, el centro debe darte una alternativa. La calificación debe basarse en los criterios de evaluación de la materia, no en la asistencia a una actividad de tarde que se ofrece como voluntaria. Si el centro presenta la actividad como parte de la programación —una salida, una visita, un proyecto— puede evaluar lo que se trabaja allí, pero debe prever cómo lo hace quien no puede participar ",
+    "url": "/es/preguntas/#faq-alum-117",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-168",
+    "tipo": "faq",
+    "titulo": "¿Puede el centro obligarme a comprar el material de una marca concreta?",
+    "contenido": "El centro puede fijar una lista de materiales, pero no debería imponer una marca comercial ni condicionar la nota a comprarla. Los centros concretan en sus normas de organización y en su proyecto educativo qué materiales se usan y cómo se piden. Esa autonomía permite pedir, por ejemplo, un cuaderno de una medida o un tipo de material, pero la elección de una marca comercial concreta debería tener una justificación pedagógica y no puede convertirse en una barrera económica ni en un requisito encu",
+    "url": "/es/preguntas/#faq-fam-168",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-169",
+    "tipo": "faq",
+    "titulo": "No podemos pagar los libros y el material de este curso, ¿qué ayudas podemos pedir?",
+    "contenido": "Pide en el centro información sobre el banco de libros, la gratuidad o las ayudas de material y presenta la solicitud dentro de plazo; si te excluyen, exige la respuesta por escrito. Cada curso, la Conselleria y el Ministerio convocan ayudas y programas de libros y material, y muchos centros gestionan un banco de libros o un sistema de reutilización. Los requisitos, los plazos y la cuantía cambian en cada convocatoria, así que no des por bueno lo que diga un folleto antiguo: consulta la convocat",
+    "url": "/es/preguntas/#faq-fam-169",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-118",
+    "tipo": "faq",
+    "titulo": "El centro me pide una tablet obligatoria para clase, ¿tengo que comprarla?",
+    "contenido": "El centro puede usar medios digitales, pero no debería exigir un dispositivo concreto si eso te excluye: debe prever préstamo, uso en el aula o una alternativa equivalente. La digitalización del aula no puede depender de que cada familia compre un modelo concreto. Si el centro pide una tablet u ordenador, debe informar antes de la matrícula o al inicio del curso, explicar para qué se usa y prever alternativas para quien no pueda adquirirlo: préstamo, uso de equipos del centro o materiales equiva",
+    "url": "/es/preguntas/#faq-alum-118",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "proteccion-datos"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-155",
+    "tipo": "faq",
+    "titulo": "Mi hijo es celíaco y el comedor no le pone un menú sin gluten, ¿puedo exigirlo?",
+    "contenido": "El centro debe buscar una adaptación razonable del menú. Si no la hay, pide por escrito el motivo y reclama ante la dirección y, después, ante la Inspección. Las alergias y la celiaquía son condiciones de salud que no pueden convertirse en una barrera para usar el comedor en igualdad de condiciones. La vía ordinaria es solicitar por escrito una adaptación del menú, acompañada del informe médico, y comprobar qué recoge el pliego o las condiciones del servicio de comedor. Si el centro responde que",
+    "url": "/es/preguntas/#faq-fam-155",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-156",
+    "tipo": "faq",
+    "titulo": "¿Puede el colegio darle a mi hijo una medicina sin avisarme?",
+    "contenido": "No debería administrar medicación sin autorización familiar y sin un protocolo claro, salvo una urgencia vital. El personal del centro no es personal sanitario y no puede asumir tratamientos de forma improvisada. Lo habitual es que exista una autorización escrita de la familia, con la prescripción médica y las instrucciones de administración, y que el centro haya previsto quién y cómo la aplica. Los datos de salud son datos especialmente protegidos, así que solo deben compartirse con quien neces",
+    "url": "/es/preguntas/#faq-fam-156",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "accidentes-escolares"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-157",
+    "tipo": "faq",
+    "titulo": "No podemos pagar la excursión de fin de curso, ¿puede quedarse mi hijo sin ir?",
+    "contenido": "Una actividad complementaria no debería convertirse en una barrera económica. Pide por escrito una alternativa o una ayuda antes de aceptar que se quede fuera. Conviene distinguir entre actividades complementarias, que forman parte de la programación del centro y se realizan en horario lectivo, y actividades extraescolares, que son voluntarias y pueden tener coste. En las complementarias, el pago no debería condicionar la participación ni la evaluación del alumnado, y menos aún excluir a quien n",
+    "url": "/es/preguntas/#faq-fam-157",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-158",
+    "tipo": "faq",
+    "titulo": "He pedido tutoría tres veces y no me dan cita, ¿tengo derecho a hablar con el tutor?",
+    "contenido": "Sí. Las familias tienen derecho a recibir información sobre la evolución académica de sus hijos y a ser atendidas por el tutor o tutora. La tutoría no es un favor: forma parte del derecho de las familias a participar y a estar informadas sobre el proceso educativo. El centro debe fijar un horario de atención y responder a las solicitudes en un plazo razonable. Si no hay cita, conviene dejar constancia de la petición por escrito —correo electrónico o registro— y pedir una respuesta con fecha. Si ",
+    "url": "/es/preguntas/#faq-fam-158",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-159",
+    "tipo": "faq",
+    "titulo": "¿Puedo sacar a mi hijo del colegio para llevarlo al médico?",
+    "contenido": "Sí, avisando al centro y justificando la ausencia. No es una falta disciplinaria si se acredita la cita o el motivo sanitario. La familia puede recoger al alumno durante la jornada para una cita médica, pero debe comunicarlo al centro y firmar la salida si así se le pide. La ausencia debe quedar justificada con el justificante de la consulta o del tratamiento. Lo importante es que la salida esté autorizada por la persona responsable del alumno y que el centro deje constancia. Si la ausencia es p",
+    "url": "/es/preguntas/#faq-fam-159",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-108",
+    "tipo": "faq",
+    "titulo": "¿Hay un máximo legal de deberes al día?",
+    "contenido": "No existe un límite general fijado en la ley básica. El centro puede regularlo en sus normas de organización y conviene reclamar si es desproporcionado. La normativa educativa básica no establece un número de minutos ni de tareas para cada curso. Lo que sí puede hacer el centro es fijar criterios de deberes en su proyecto educativo o en sus normas de organización, y coordinarlos por niveles para que no se acumulen. Si la carga es excesiva o impide descansar, lo razonable es plantearlo primero al",
+    "url": "/es/preguntas/#faq-alum-108",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-109",
+    "tipo": "faq",
+    "titulo": "He faltado dos semanas por gripe, ¿pierdo el derecho a la evaluación continua?",
+    "contenido": "La enfermedad justificada no debería hacerte perder el curso por sí sola, pero el centro debe aplicar medidas para recuperar el ritmo y evaluar lo aprendido. La evaluación continua no significa que una ausencia justificada te elimine automáticamente. Cuando la ausencia es por enfermedad, la familia debe aportar el justificante y el centro debe adoptar las medidas ordinarias para que puedas seguir el curso: materiales, trabajos, pruebas de recuperación o adaptación de la evaluación. Lo que no cab",
+    "url": "/es/preguntas/#faq-alum-109",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-160",
+    "tipo": "faq",
+    "titulo": "Nos vamos de viaje en marzo y queremos llevarnos a los niños, ¿podemos?",
+    "contenido": "No es un derecho automático. En edad obligatoria las clases son obligatorias y el centro puede abrir un protocolo de absentismo si las faltas no se justifican. Las vacaciones familiares no son una causa de exención de la escolaridad obligatoria. Si se comunica el viaje, el centro valorará la situación, pero puede considerar las ausencias injustificadas y activar el protocolo de absentismo que tenga establecido. La familia asume además el riesgo académico de perder semanas de clase. Si el viaje e",
+    "url": "/es/preguntas/#faq-fam-160",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "convivencia"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-161",
+    "tipo": "faq",
+    "titulo": "Mi hija va en silla de ruedas y el aula de música está en un sótano sin ascensor, ¿qué podemos hacer?",
+    "contenido": "El centro debe garantizar la accesibilidad y hacer los ajustes razonables. Si no es posible, debe ofrecer una alternativa equivalente y dejar constancia. La escolarización en igualdad de condiciones incluye poder acceder a las instalaciones y a las actividades del currículo. Si un aula o un servicio no es accesible, la dirección debe adoptar ajustes razonables: cambiar el aula, reorganizar la actividad o buscar una alternativa equivalente. No basta con decir que el edificio es antiguo. Conviene ",
+    "url": "/es/preguntas/#faq-fam-161",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "escolarizacion"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-fam-162",
+    "tipo": "faq",
+    "titulo": "¿Pueden cambiar a mi hijo de clase a mitad de curso sin consultarme?",
+    "contenido": "La organización de los grupos corresponde al centro, pero un cambio que afecte a tu hijo debe estar motivado y comunicarse a la familia. La dirección y los equipos docentes organizan los grupos conforme a criterios pedagógicos y de convivencia, y no necesitan autorización previa de cada familia para cualquier ajuste organizativo. Ahora bien, un cambio de grupo no puede ser arbitrario ni usarse como sanción encubierta: debe tener una razón educativa y comunicarse a los representantes legales, exp",
+    "url": "/es/preguntas/#faq-fam-162",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "faq-alum-110",
+    "tipo": "faq",
+    "titulo": "Tengo 16 años y quiero dejar de estudiar, ¿puedo hacerlo?",
+    "contenido": "Sí, al terminar la edad de escolarización obligatoria puedes dejar los estudios, aunque antes conviene conocer las opciones para seguir formándote. La enseñanza básica es obligatoria y gratuita, y se cursa ordinariamente hasta los 16 años. A partir de ahí no existe la obligación de permanecer en el sistema educativo, pero sí alternativas: Bachillerato, Formación Profesional de grado medio, enseñanzas artísticas o deportivas, educación de personas adultas y programas de empleo y formación. Dejar ",
+    "url": "/es/preguntas/#faq-alum-110",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "formacion-profesional"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "CP-1995-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+    "contenido": "LO 10/1995 Texto consolidado. Tipifica, entre otras conductas, las lesiones, el trato degradante, el acoso y el atentado contra la autoridad. No se reproduce aquí la literalidad de los preceptos: debe consultarse el texto oficial.",
+    "url": "/es/legislacion/CP-1995/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-juridica",
+      "acoso-escolar",
+      "convivencia"
+    ],
+    "fecha": "1995-11-24",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-104-2018-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 104/2018, de 27 de julio, del Consell, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano",
+    "contenido": "Decreto 104/2018 Norma autonómica de referencia en inclusión educativa. Ha sido modificada, entre otras, por el Decreto 105/2022. Consultar el texto consolidado del DOGV antes de citar artículos concretos.",
+    "url": "/es/legislacion/DECRETO-104-2018-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "atencion-diversidad",
+      "derechos-y-deberes",
+      "organizacion-centros"
+    ],
+    "fecha": "2018-08-07",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-107-2022-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 107/2022, de 5 de agosto, del Consell, por el que se establece la ordenación y el currículo de la Educación Secundaria Obligatoria",
+    "contenido": "Decreto 107/2022 Desarrolla en la Comunitat Valenciana el currículo de la ESO establecido por el Real Decreto 217/2022. Ha tenido correcciones posteriores publicadas en el DOGV.",
+    "url": "/es/legislacion/DECRETO-107-2022-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion",
+      "organizacion-centros"
+    ],
+    "fecha": "2022-08-11",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-108-2022-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 108/2022, de 5 de agosto, del Consell, por el que se establecen la ordenación y el currículo de Bachillerato",
+    "contenido": "Decreto 108/2022 Desarrolla en la Comunitat Valenciana el currículo del Bachillerato establecido por el Real Decreto 243/2022. Ha tenido correcciones posteriores publicadas en el DOGV.",
+    "url": "/es/legislacion/DECRETO-108-2022-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion",
+      "organizacion-centros"
+    ],
+    "fecha": "2022-08-12",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-193-2025-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat Valenciana",
+    "contenido": "Decreto 193/2025 Norma vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Derogó el Decreto 195/2022 y, con él, el anterior Decreto 39/2008. La numeración de artículos citada en contenidos anteriores debe revisarse contra este texto.",
+    "url": "/es/legislacion/DECRETO-193-2025-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes",
+      "acoso-escolar",
+      "participacion"
+    ],
+    "fecha": "2025-12-17",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-234-1997-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 234/1997, de 2 de septiembre, del Gobierno Valenciano, por el que se aprueba el Reglamento Orgánico y Funcional de los institutos de Educación Secundaria",
+    "contenido": "Decreto 234/1997 Regula la organización y funcionamiento de los IES de la Comunitat Valenciana, incluyendo los órganos de gobierno y participación. Estado pendiente de verificación: puede haber sido parcialmente modificado.",
+    "url": "/es/legislacion/DECRETO-234-1997-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "organizacion-centros",
+      "participacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "1997-09-08",
+    "lang": "es"
+  },
+  {
+    "id": "DECRETO-39-2008-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Decreto 39/2008, de 4 de abril, del Consell, sobre la convivencia en los centros docentes no universitarios sostenidos con fondos públicos y sobre los derechos y deberes del alumnado, padres, madres, tutores o tutoras, profesorado y personal de administración y servicios",
+    "contenido": "Decreto 39/2008 Norma derogada. Fue sustituida por el Decreto 195/2022 y, desde el 7 de enero de 2026, por el Decreto 193/2025, de convivencia. Se conserva en el catálogo como antecedente; no debe citarse como normativa vigente ni reutilizar su numeración de artículos sin comprobarla.",
+    "url": "/es/legislacion/DECRETO-39-2008-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes",
+      "acoso-escolar"
+    ],
+    "fecha": "2008-04-09",
+    "lang": "es"
+  },
+  {
+    "id": "LEY-15-2022-es",
+    "tipo": "legislacion",
+    "titulo": "Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación",
+    "contenido": "Ley 15/2022 Establece el derecho a la igualdad de trato y no discriminación, también en el ámbito educativo, y regula la inversión de la carga de la prueba y los mecanismos de reparación. No sustituye a la normativa educativa específica.",
+    "url": "/es/legislacion/LEY-15-2022/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "atencion-diversidad"
+    ],
+    "fecha": "2022-07-13",
+    "lang": "es"
+  },
+  {
+    "id": "LO-1-2004-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
+    "contenido": "LO 1/2004 Su Título I incluye medidas de sensibilización, prevención y detección en el sistema educativo (artículos 4 a 9). Relevante para los planes de convivencia y los protocolos de actuación ante situaciones de violencia en el entorno escolar.",
+    "url": "/es/legislacion/LO-1-2004/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "protocolos",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2004-12-29",
+    "lang": "es"
+  },
+  {
+    "id": "LO-3-2022-FP-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional",
+    "contenido": "LO 3/2022 Nueva ordenación integral de la FP. Establece el sistema de Formación Profesional, los ciclos formativos, la evaluación y los derechos del alumnado de FP.",
+    "url": "/es/legislacion/LO-3-2022-FP/",
+    "colectivos": [
+      "alumnado",
+      "profesorado"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "evaluacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2022-04-01",
+    "lang": "es"
+  },
+  {
+    "id": "LOE-2006-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+    "contenido": "LOE 2/2006 Texto consolidado con las modificaciones introducidas por la LOMLOE (Ley Orgánica 3/2020, de 29 de diciembre). Se recomienda consultar el texto consolidado en el BOE.",
+    "url": "/es/legislacion/LOE-2006/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "derechos-educativos",
+      "organizacion-centros"
+    ],
+    "fecha": "2006-05-04",
+    "lang": "es"
+  },
+  {
+    "id": "LOMLOE-2020-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+    "contenido": "LOMLOE 3/2020 Modifica la LOE 2/2006. Introduce cambios en evaluación, repetición de curso e inclusión educativa.",
+    "url": "/es/legislacion/LOMLOE-2020/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion",
+      "inclusion"
+    ],
+    "fecha": "2020-12-30",
+    "lang": "es"
+  },
+  {
+    "id": "LOPD-2018-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+    "contenido": "LOPDGDD 3/2018 Adapta el Reglamento General de Protección de Datos (RGPD) al ordenamiento español. El artículo 7 fija en 14 años la edad de consentimiento para el tratamiento de datos. Los artículos 83 a 97 regulan los derechos digitales, incluyendo el artículo 92 sobre protección de menores en internet.",
+    "url": "/es/legislacion/LOPD-2018/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-digitales"
+    ],
+    "fecha": "2018-12-06",
+    "lang": "es"
+  },
+  {
+    "id": "LOPIVI-2021-es",
+    "tipo": "legislacion",
+    "titulo": "Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia",
+    "contenido": "LO 8/2021 Establece obligaciones de protección frente a la violencia en el ámbito educativo, incluidos protocolos de actuación y deberes de comunicación para el personal de los centros. Su desarrollo concreto corresponde a la normativa autonómica.",
+    "url": "/es/legislacion/LOPIVI-2021/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "convivencia",
+      "proteccion-juridica"
+    ],
+    "fecha": "2021-06-05",
+    "lang": "es"
+  },
+  {
+    "id": "LPAC-2015-es",
+    "tipo": "legislacion",
+    "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+    "contenido": "Ley 39/2015 Regula el régimen general de las solicitudes, la obligación de resolver, el silencio administrativo y los recursos. Se aplica con carácter supletorio a los procedimientos educativos cuando su normativa específica no disponga otra cosa.",
+    "url": "/es/legislacion/LPAC-2015/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "reclamaciones",
+      "marco-general"
+    ],
+    "fecha": "2015-10-02",
+    "lang": "es"
+  },
+  {
+    "id": "ORDEN-62-2014-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Orden 62/2014, de 28 de julio, de la Conselleria de Educació, Cultura i Esport, por la que se actualiza la normativa que regula la elaboración de los planes de convivencia en los centros educativos de la Comunitat Valenciana y se establecen los protocolos de actuación e intervención ante supuestos de violencia escolar",
+    "contenido": "Orden 62/2014 Regula los planes de convivencia y los protocolos de actuación ante situaciones de violencia escolar, incluyendo acoso. Estado pendiente de verificación: puede haber sido modificada o complementada por normativa posterior.",
+    "url": "/es/legislacion/ORDEN-62-2014-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "acoso-escolar",
+      "protocolos"
+    ],
+    "fecha": "2014-08-01",
+    "lang": "es"
+  },
+  {
+    "id": "RD-1105-2014-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 1105/2014, de 26 de diciembre, por el que se establece el currículo básico de la Educación Secundaria Obligatoria y del Bachillerato",
+    "contenido": "RD 1105/2014 Norma derogada por el Real Decreto 217/2022, que establece la ordenación y las enseñanzas mínimas de la ESO. Regulaba el currículo básico de ESO y Bachillerato, incluidos criterios de evaluación y promoción. Se conserva como antecedente del currículo anterior; verificar el texto consolidado antes de cualquier cita.",
+    "url": "/es/legislacion/RD-1105-2014/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "evaluacion",
+      "marco-general"
+    ],
+    "fecha": "2015-01-03",
+    "lang": "es"
+  },
+  {
+    "id": "RD-157-2022-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria",
+    "contenido": "RD 157/2022 Ordenación básica de la Educación Primaria. La evaluación y promoción se rigen por la normativa autonómica de desarrollo.",
+    "url": "/es/legislacion/RD-157-2022/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion"
+    ],
+    "fecha": "2022-03-02",
+    "lang": "es"
+  },
+  {
+    "id": "RD-1631-2006-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 1631/2006, de 29 de diciembre, por el que se establecen las enseñanzas mínimas correspondientes a la Educación Secundaria Obligatoria",
+    "contenido": "RD 1631/2006 Derogado. Sustituido por el RD 1105/2014 (currículo básico ESO y Bachillerato), que a su vez ha sido modificado por normativa derivada de la LOMLOE. Se mantiene en la biblioteca como referencia histórica.",
+    "url": "/es/legislacion/RD-1631-2006/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "evaluacion",
+      "marco-general"
+    ],
+    "fecha": "2007-01-05",
+    "lang": "es"
+  },
+  {
+    "id": "RD-217-2022-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria",
+    "contenido": "RD 217/2022 Norma básica estatal de ordenación de la ESO tras la LOMLOE. La Comunitat Valenciana concreta el currículo mediante el Decreto 107/2022. En su disposición derogatoria dejó sin efecto el Real Decreto 984/2021.",
+    "url": "/es/legislacion/RD-217-2022/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion",
+      "organizacion-centros"
+    ],
+    "fecha": "2022-03-30",
+    "lang": "es"
+  },
+  {
+    "id": "RD-243-2022-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato",
+    "contenido": "RD 243/2022 Norma básica estatal del Bachillerato. Derogó expresamente el Real Decreto 984/2021 y la Orden ECD/65/2015. El currículo de la Comunitat Valenciana se concreta en el Decreto 108/2022.",
+    "url": "/es/legislacion/RD-243-2022/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "evaluacion",
+      "organizacion-centros"
+    ],
+    "fecha": "2022-04-06",
+    "lang": "es"
+  },
+  {
+    "id": "RD-659-2023-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional",
+    "contenido": "RD 659/2023 Desarrolla la Ley Orgánica 3/2022 en materia de ordenación de la Formación Profesional, incluida la formación en empresa y la evaluación. Su implantación es progresiva: deben consultarse las disposiciones transitorias y el calendario vigente.",
+    "url": "/es/legislacion/RD-659-2023/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "evaluacion",
+      "marco-general"
+    ],
+    "fecha": "2023-07-19",
+    "lang": "es"
+  },
+  {
+    "id": "RD-732-1995-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 732/1995, de 5 de mayo, por el que se establecen los derechos y deberes de los alumnos y las normas de convivencia en los centros",
+    "contenido": "RD 732/1995 Establece el catálogo de derechos y deberes del alumnado en centros no universitarios. Puede haber sido desplazado parcialmente por normativa autonómica posterior. En la Comunitat Valenciana, el Decreto 39/2008 desarrolla estos derechos en el ámbito autonómico. Verificar vigencia actual.",
+    "url": "/es/legislacion/RD-732-1995/",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "convivencia",
+      "evaluacion",
+      "reclamaciones"
+    ],
+    "fecha": "1995-06-02",
+    "lang": "es"
+  },
+  {
+    "id": "RD-95-2022-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 95/2022, de 1 de febrero, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Infantil",
+    "contenido": "RD 95/2022 Ordenación básica de la etapa de Educación Infantil. El currículo autonómico se desarrolla por la normativa de la Conselleria competente en educación.",
+    "url": "/es/legislacion/RD-95-2022/",
+    "colectivos": [
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "marco-general",
+      "escolarizacion"
+    ],
+    "fecha": "2022-02-02",
+    "lang": "es"
+  },
+  {
+    "id": "RD-986-1991-FP-es",
+    "tipo": "legislacion",
+    "titulo": "Real Decreto 986/1991, de 14 de junio, por el que se aprueba el calendario de aplicación de la nueva ordenación del sistema educativo",
+    "contenido": "RD 986/1991 Derogado. Se mantiene como referencia histórica en el catálogo. La ordenación actual de la FP se rige por la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional.",
+    "url": "/es/legislacion/RD-986-1991-FP/",
+    "colectivos": [
+      "alumnado",
+      "profesorado"
+    ],
+    "categorias": [
+      "formacion-profesional",
+      "marco-general"
+    ],
+    "fecha": "1991-06-25",
+    "lang": "es"
+  }
+]

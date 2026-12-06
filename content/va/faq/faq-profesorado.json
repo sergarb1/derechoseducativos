@@ -1,0 +1,60 @@
+[
+  {
+    "id": "faq-va-prof-001",
+    "pregunta": "Té el professorat reconeguda la condició d'autoritat pública?",
+    "respuestaBreve": "Sí. La LOE reconeix expressament al professorat la condició d'autoritat pública en l'exercici de les seues funcions docents.",
+    "explicacionAmpliada": "L'article 104 de la LOE establix que el professorat té la consideració d'autoritat pública en l'exercici de les funcions docents, de conformitat amb el que establiscen les Administracions educatives. Açò té rellevància jurídica pràctica: les agressions al professorat en l'exercici de les seues funcions poden constituir delicte d'atemptat a l'autoritat (article 550 del Codi Penal), amb penes més greus que una agressió ordinària. La condició d'autoritat pública també atorga presumpció de veracitat als informes i parts del professorat en determinades circumstàncies.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": ["Art. 104"],
+        "nota": "Reconeixement de l'autoritat del professorat."
+      }
+    ],
+    "articulosRelacionados": ["drets-professorat-proteccio-juridica"],
+    "fechaRevision": "2025-01-25",
+    "lang": "va",
+    "colectivos": ["profesorado"],
+    "categorias": ["proteccion-juridica", "derechos-y-deberes"]
+  },
+  {
+    "id": "faq-va-prof-002",
+    "pregunta": "Què he de fer si un alumne o una família m'agredix o m'amenaça?",
+    "respuestaBreve": "Comunica-ho a la direcció del centre per escrit, presenta denúncia davant les forces de seguretat i sol·licita assistència jurídica a la Conselleria.",
+    "explicacionAmpliada": "Davant una agressió o amenaça greu, els passos recomanats són: (1) Comunicar-ho immediatament a la direcció del centre per escrit (correu electrònic amb data i hora). (2) Si hi ha lesions, acudir al metge i sol·licitar el part de lesions. (3) Presentar denúncia davant la Policia Nacional, la Guàrdia Civil o la Policia Local, sense esperar que ho faça el centre. (4) Sol·licitar assistència jurídica a la Conselleria d'Educació: l'Administració està obligada a oferir-la quan el fet deriva de l'exercici professional. (5) Contactar amb el sindicat o associació professional per a orientació i acompanyament. És fonamental documentar tot per escrit.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 17", "Art. 18", "Art. 19"],
+        "nota": "Drets i protecció del professorat a la CV."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": ["Art. 104"]
+      }
+    ],
+    "articulosRelacionados": ["drets-professorat-proteccio-juridica"],
+    "fechaRevision": "2025-01-25",
+    "lang": "va",
+    "colectivos": ["profesorado"],
+    "categorias": ["proteccion-juridica"]
+  },
+  {
+    "id": "faq-va-prof-003",
+    "pregunta": "Pot el centre obligar-me a substituir un company de manera sistemàtica?",
+    "respuestaBreve": "Les substitucions estan regulades. El professorat no pot ser obligat a assumir càrregues docents que excedisquen el que establix la seua jornada laboral.",
+    "explicacionAmpliada": "Les condicions de treball del professorat, incloent-hi la jornada laboral i les hores lectives, estan regulades pel conveni col·lectiu aplicable o per les normes de funció pública segons el tipus de contractació. Les hores de guàrdia i substitució formen part de la jornada, però tenen límits. Si consideres que les substitucions que se t'assignen excedixen el que establix la norma o suposen una distribució injusta, pots comunicar-ho per escrit a la direcció del centre i, si no es resol, consultar amb el teu sindicat o presentar una reclamació davant la Inspecció de Treball o d'Educació segons el cas.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 17"],
+        "nota": "Drets del professorat a la CV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-25",
+    "lang": "va",
+    "colectivos": ["profesorado"],
+    "categorias": ["derechos-y-deberes"]
+  }
+]

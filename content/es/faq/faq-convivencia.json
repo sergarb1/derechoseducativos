@@ -1,0 +1,322 @@
+[
+  {
+    "id": "faq-alum-111",
+    "pregunta": "¿Qué normas puede poner mi centro y quién las aprueba?",
+    "respuestaBreve": "El centro puede aprobar normas de organización y funcionamiento, incluido un plan de convivencia, siempre que respeten la ley y los derechos fundamentales.",
+    "explicacionAmpliada": "La autonomía de los centros permite regular la organización de la vida escolar: horarios, uso de espacios, dispositivos, puntualidad, respeto y resolución de conflictos. Esas normas deben aprobarse por los órganos competentes, ser públicas y coherentes con la normativa autonómica de convivencia. No pueden imponer sanciones no previstas, vulnerar la intimidad o la dignidad de las personas ni discriminar. El alumnado y las familias pueden consultar las normas y participar en su revisión a través de sus representantes.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 124"
+        ],
+        "nota": "Normas de organización y funcionamiento y plan de convivencia."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "participacion"
+    ]
+  },
+  {
+    "id": "faq-alum-112",
+    "pregunta": "Me han abierto un expediente disciplinario, ¿qué derechos tengo?",
+    "respuestaBreve": "Tienes derecho a conocer los hechos que se te imputan, a ser escuchado y a que la decisión sea motivada y recurrible.",
+    "explicacionAmpliada": "Un procedimiento disciplinario no puede resolverse sin dar audiencia al alumno y, si es menor, a sus representantes legales. Debes recibir información clara de los hechos, de las normas que se consideran incumplidas y de las posibles medidas. Tienes derecho a aportar pruebas y alegaciones, y la resolución debe estar motivada. Contra la decisión cabe recurso ante la dirección del centro y, posteriormente, ante la Administración educativa, conforme al procedimiento aplicable.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Procedimiento ante conductas contrarias a la convivencia."
+      },
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Garantías generales del procedimiento administrativo y régimen de recursos."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ]
+  },
+  {
+    "id": "faq-alum-113",
+    "pregunta": "¿Pueden abrir mi mochila o mi taquilla en el centro?",
+    "respuestaBreve": "No existe un derecho general a registrar objetos personales. La taquilla puede estar sujeta a reglas del centro, pero cualquier registro debe tener base normativa y respetar la dignidad y la intimidad.",
+    "explicacionAmpliada": "El centro no puede registrar libremente mochilas, móviles o efectos personales del alumnado. La taquilla, cuando es facilitada por el centro, puede estar sujeta a normas de uso y a un régimen de acceso previsto en el reglamento. Un registro sin base, sin testigos o con finalidad intimidatoria puede vulnerar derechos fundamentales. Ante indicios de un objeto peligroso o ilícito, el centro debe actuar con proporcionalidad y, si procede, con intervención de las fuerzas de seguridad o de la familia.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Límites de las medidas de gestión de la convivencia."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Derecho a la intimidad y a la dignidad del alumnado."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-114",
+    "pregunta": "¿Puedo grabar a un compañero o a un profesor y subirlo a redes?",
+    "respuestaBreve": "No de forma libre. Grabar y, sobre todo, difundir la imagen o la voz de otra persona exige consentimiento o una base legal, y puede vulnerar su intimidad.",
+    "explicacionAmpliada": "La imagen y la voz son datos personales. Grabar a alguien sin su consentimiento puede ser lícito en supuestos muy concretos, pero difundir el contenido en redes o grupos plantea riesgos claros de vulneración de derechos. En el centro, las normas de convivencia pueden prohibir el uso de dispositivos y la grabación de clases. Si has sufrido una grabación o difusión no consentida, conviene comunicarlo al centro y, si la difusión es grave, valorar una reclamación ante la Agencia Española de Protección de Datos y el asesoramiento jurídico.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Tratamiento de datos personales, imagen y derechos digitales."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Normas de convivencia sobre uso de dispositivos."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-fam-111",
+    "pregunta": "Han sancionado a mi hijo por algo que pasó fuera del horario escolar, ¿pueden?",
+    "respuestaBreve": "Con carácter general, la potestad disciplinaria se refiere a conductas producidas en el ámbito escolar. Solo en supuestos conectados con la vida del centro puede intervenir.",
+    "explicacionAmpliada": "Las normas de convivencia se aplican dentro del ámbito escolar y en actividades complementarias o extraescolares organizadas por el centro. Los hechos ocurridos fuera de ese ámbito no pueden sancionarse con las mismas medidas disciplinarias, salvo que repercutan de forma directa y grave en la convivencia del centro o en la relación educativa. En esos casos, la decisión debe motivarse y respetar la proporcionalidad. Si existen indicios de delito, la vía adecuada no es la sanción escolar sino la comunicación a las autoridades.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Ámbito de aplicación de la normativa de convivencia."
+      },
+      {
+        "documentoId": "LOPIVI-2021",
+        "nota": "Protección frente a la violencia y deberes de comunicación."
+      }
+    ],
+    "articulosRelacionados": [
+      "acoso-escolar-obligaciones-centro"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-fam-112",
+    "pregunta": "¿Cómo recurro una sanción que le han puesto a mi hijo?",
+    "respuestaBreve": "Solicita por escrito la resolución y preséntala alegando los hechos y la norma aplicable. Después puedes acudir a la Inspección de Educación.",
+    "explicacionAmpliada": "El primer paso es pedir copia de la resolución y comprobar que identifica los hechos, la norma aplicada, la medida y los recursos disponibles. La reclamación debe presentarse por escrito y con acuse de recibo o registro, dentro del plazo que indique la propia resolución. Si la decisión la adoptó el centro, la Administración educativa puede revisarla a través de los cauces de supervisión e inspección. En casos de especial gravedad o indefensión, puede solicitarse el amparo del Síndic de Greuges, que no sustituye a los recursos administrativos.",
+    "referencias": [
+      {
+        "documentoId": "LPAC-2015",
+        "nota": "Recursos y garantías del interesado."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Medidas y procedimiento en materia de convivencia."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "reclamaciones",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-prof-111",
+    "pregunta": "Un alumno no me deja dar clase, ¿qué puedo hacer?",
+    "respuestaBreve": "Puede aplicar las medidas previstas en las normas de convivencia del centro, con criterios de proporcionalidad y sin vulnerar derechos.",
+    "explicacionAmpliada": "El profesorado puede requerir el cumplimiento de las normas, retirar temporalmente un objeto que impide el desarrollo de la clase si el reglamento lo prevé, cambiar de ubicación al alumno o comunicar la conducta a la tutoría y a la dirección. Las medidas deben ser inmediatas, proporcionadas y documentadas cuando sean relevantes. No caben castigos colectivos, humillaciones ni privaciones de derechos no previstas. Las conductas graves se tramitan por el procedimiento que establece la normativa de convivencia.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Medidas de gestión de la convivencia y del aula."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 104"
+        ],
+        "nota": "Autoridad pública del profesorado en el ejercicio de sus funciones."
+      }
+    ],
+    "articulosRelacionados": [
+      "derechos-profesorado-proteccion-juridica"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "convivencia",
+      "proteccion-juridica"
+    ]
+  },
+  {
+    "id": "faq-prof-112",
+    "pregunta": "¿Estoy obligado a comunicar una situación de violencia en el centro?",
+    "respuestaBreve": "Sí. La normativa de protección de la infancia impone deberes de comunicación y actuación ante indicios de violencia sobre menores.",
+    "explicacionAmpliada": "El personal de los centros educativos debe comunicar a la dirección los indicios de violencia, acoso o maltrato que detecte, y activar el protocolo correspondiente. La obligación no exige tener certeza absoluta: basta con indicios razonables. La comunicación debe hacerse por escrito y con la debida confidencialidad, sin difundir datos del menor más allá de lo necesario. Si existe riesgo inmediato para la integridad física, debe contactarse con los servicios de emergencia y con las autoridades.",
+    "referencias": [
+      {
+        "documentoId": "LOPIVI-2021",
+        "nota": "Deberes de comunicación y protocolos frente a la violencia."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Actuaciones del centro ante situaciones que afectan a la convivencia."
+      }
+    ],
+    "articulosRelacionados": [
+      "acoso-escolar-obligaciones-centro",
+      "derechos-profesorado-proteccion-juridica"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "acoso-escolar",
+      "proteccion-juridica"
+    ]
+  },
+  {
+    "id": "faq-alum-115",
+    "pregunta": "¿Puedo usar el móvil en el recreo?",
+    "respuestaBreve": "Depende de las normas de convivencia del centro: pueden prohibirlo también fuera del aula.",
+    "explicacionAmpliada": "El centro regula el uso de dispositivos móviles en sus normas de convivencia y en su reglamento de régimen interior. Esa regulación puede extenderse al recreo, al comedor y a las actividades complementarias, no solo al aula. Si las normas prohíben el móvil en todo el recinto, usarlo en el recreo puede tener consecuencias disciplinarias previstas en esas mismas normas. Antes de usarlo conviene consultar el documento del centro, que debe estar a disposición del alumnado y de las familias.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La seguridad y la protección del alumnado forman parte de los principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-116",
+    "pregunta": "Me han dejado sin recreo como castigo, ¿es legal?",
+    "respuestaBreve": "Solo si la medida está prevista en las normas del centro y es proporcionada al hecho.",
+    "explicacionAmpliada": "Las sanciones deben estar recogidas en las normas de convivencia del centro y respetar el principio de proporcionalidad. La privación del recreo es una medida que algunos centros contemplan expresamente para faltas leves, pero no puede aplicarse de forma arbitraria ni como castigo colectivo. Tampoco puede suponer la privación de derechos fundamentales ni afectar a la atención sanitaria o a las necesidades específicas del alumno. Si crees que la medida no está prevista o es desproporcionada, puedes pedir por escrito la motivación y reclamar ante la dirección del centro o la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La seguridad y la protección del alumnado forman parte de los principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ]
+  },
+  {
+    "id": "faq-fam-113",
+    "pregunta": "¿Pueden dejar a mi hijo sin ir a la excursión de fin de curso como sanción?",
+    "respuestaBreve": "Solo si la medida está prevista, motivada y es proporcionada, y sin dejar al alumno sin atención educativa.",
+    "explicacionAmpliada": "Las actividades complementarias forman parte de la programación del centro y su participación puede regularse en las normas de convivencia. Excluir a un alumno de una actividad por una sanción exige que la medida esté prevista en esas normas, que se motive por escrito y que sea proporcionada al hecho. No puede utilizarse para dejar al alumno sin atención educativa durante la jornada ni como castigo colectivo. Si la decisión no está motivada, la familia puede solicitar la explicación por escrito y, si procede, reclamar ante la dirección o la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia en la Comunitat Valenciana desde el 7 de enero de 2026. Comprobar la numeración de artículos en el DOGV."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 1"
+        ],
+        "nota": "La seguridad y la protección del alumnado forman parte de los principios del sistema educativo."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "convivencia",
+      "reclamaciones"
+    ]
+  }
+]

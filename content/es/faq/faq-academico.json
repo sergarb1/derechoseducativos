@@ -1,0 +1,242 @@
+[
+  {
+    "id": "faq-alum-101",
+    "pregunta": "He suspendido varias asignaturas en la ESO, ¿paso de curso igual?",
+    "respuestaBreve": "Con carácter general se promociona con un máximo de dos materias no superadas. Excepcionalmente puede autorizarse con tres si el equipo docente considera que no impide seguir con aprovechamiento.",
+    "explicacionAmpliada": "La promoción en la ESO no exige superar todas las materias. La norma básica permite promocionar cuando el número de materias o ámbitos no superados sea como máximo dos. De forma excepcional, el equipo docente puede autorizar la promoción con tres materias pendientes si entiende que esa situación no impide al alumno o alumna seguir con aprovechamiento las enseñanzas del curso siguiente. La decisión debe adoptarse de forma colegiada y quedar documentada. Si no se cumple ninguno de esos supuestos, se repite curso.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 28.2"
+        ],
+        "nota": "Redacción dada por la LOMLOE. Regula la promoción en la ESO."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Ordenación y enseñanzas mínimas de la ESO; concreta el marco de evaluación y promoción."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-102",
+    "pregunta": "¿Cuántas veces me pueden hacer repetir curso en la ESO?",
+    "respuestaBreve": "Como máximo se puede repetir dos veces a lo largo de toda la etapa, y normalmente una sola vez el mismo curso.",
+    "explicacionAmpliada": "La permanencia en la ESO no es ilimitada. La normativa básica establece que el alumnado puede repetir un máximo de dos veces en toda la etapa. Además, un mismo curso no puede repetirse más de una vez. Estas reglas se aplican con independencia de las adaptaciones que tenga el alumno. Si el centro propone una repetición, debe justificarla y adoptar las medidas de refuerzo que correspondan. La decisión puede revisarse a través de los cauces de reclamación del centro.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 28.3"
+        ],
+        "nota": "Límites a la repetición en la Educación Secundaria Obligatoria."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Norma básica de ordenación de la etapa."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ]
+  },
+  {
+    "id": "faq-alum-103",
+    "pregunta": "¿Qué necesito para sacarme el título de Bachillerato?",
+    "respuestaBreve": "Es necesario superar todas las materias de los dos cursos que integran la etapa. No basta con aprobar una parte.",
+    "explicacionAmpliada": "El título de Bachiller requiere la evaluación positiva en todas las materias de los dos cursos. No existe una regla general que permita titular con materias pendientes. Algunas materias pueden convalidarse o eximirse en supuestos concretos previstos por la normativa, pero la regla general es la superación completa. Para el acceso a la universidad debe tenerse en cuenta además la fase específica y los requisitos de cada titulación, que se rigen por normativa propia.",
+    "referencias": [
+      {
+        "documentoId": "RD-243-2022",
+        "nota": "Ordenación y enseñanzas mínimas del Bachillerato."
+      },
+      {
+        "documentoId": "DECRETO-108-2022-CV",
+        "nota": "Currículo y ordenación del Bachillerato en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ]
+  },
+  {
+    "id": "faq-alum-104",
+    "pregunta": "¿Puedo ver mis exámenes corregidos y pedir que me los expliquen?",
+    "respuestaBreve": "Sí, en el marco del derecho a la evaluación objetiva y del procedimiento de revisión. El centro puede fijar condiciones razonables de acceso.",
+    "explicacionAmpliada": "El alumnado y sus representantes legales pueden solicitar el acceso a las pruebas corregidas para comprobar la aplicación de los criterios de evaluación. El centro puede establecer condiciones organizativas razonables (presencia de profesorado, consulta en el centro, copia sin difusión). No se reconoce un derecho a llevarse el original ni a difundirlo. Si se ha iniciado una reclamación, la revisión del examen forma parte del expediente y debe documentarse.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "Evaluación y derecho a la objetividad en el rendimiento escolar."
+      },
+      {
+        "documentoId": "DECRETO-107-2022-CV",
+        "nota": "Ordenación y currículo de la ESO en la Comunitat Valenciana."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ]
+  },
+  {
+    "id": "faq-alum-105",
+    "pregunta": "¿Puede el centro obligarme a llevar uniforme o a cambiarme de ropa?",
+    "respuestaBreve": "El centro puede aprobar normas sobre indumentaria en su reglamento de organización y funcionamiento, siempre que sean razonables y no discriminatorias.",
+    "explicacionAmpliada": "La autonomía de los centros alcanza a las normas de organización y funcionamiento, que pueden incluir reglas sobre el vestido o el uso de determinadas prendas durante la jornada. Esas reglas deben aprobarse por los órganos competentes, ser proporcionadas y no vulnerar el derecho a la propia imagen ni discriminar por motivos protegidos. La exigencia de uniforme no puede convertirse en una barrera económica para la escolarización. Si una norma concreta resulta desproporcionada, puede reclamarse por los cauces ordinarios.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 124"
+        ],
+        "nota": "Normas de organización y funcionamiento de los centros."
+      },
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Marco autonómico de convivencia y autonomía pedagógica de los centros."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-106",
+    "pregunta": "¿Qué significa que la evaluación sea continua?",
+    "respuestaBreve": "Que la evaluación se realiza a lo largo de todo el curso y no depende solo de un examen final, aunque debe existir una calificación final objetiva.",
+    "explicacionAmpliada": "La evaluación continua implica recoger información sobre el aprendizaje durante el curso mediante distintos instrumentos: pruebas, trabajos, observación y actividades. No elimina la necesidad de una evaluación final ni permite calificar por impresiones subjetivas. El alumnado tiene derecho a conocer los criterios y los instrumentos con los que se le evalúa. Si la evaluación continua se utiliza para no calificar pruebas objetivas o para introducir criterios no publicados, puede impugnarse.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 20"
+        ],
+        "nota": "Carácter continuo y formativo de la evaluación."
+      },
+      {
+        "documentoId": "RD-217-2022",
+        "nota": "Desarrollo de la evaluación en la ESO."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion"
+    ]
+  },
+  {
+    "id": "faq-alum-107",
+    "pregunta": "¿Puedo cambiar de modalidad o de asignaturas en Bachillerato?",
+    "respuestaBreve": "Puede solicitarse, pero no es un derecho automático: depende de la organización del centro, de las plazas y de los requisitos de la modalidad.",
+    "explicacionAmpliada": "El cambio de modalidad o de materias en Bachillerato debe solicitarse a la dirección del centro y se resuelve conforme a la ordenación académica y a la disponibilidad de grupos. No puede suponer una modificación arbitraria del itinerario del alumno, pero tampoco existe un derecho incondicional a cualquier combinación de materias. El centro debe informar por escrito de la decisión y de las consecuencias académicas. Si el cambio se deniega sin motivación, puede reclamarse ante la dirección y, en su caso, ante la Inspección de Educación.",
+    "referencias": [
+      {
+        "documentoId": "RD-243-2022",
+        "nota": "Ordenación del Bachillerato y organización de las materias."
+      },
+      {
+        "documentoId": "DECRETO-108-2022-CV",
+        "nota": "Concreción autonómica del currículo y de las modalidades."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "reclamaciones"
+    ]
+  },
+  {
+    "id": "faq-fam-101",
+    "pregunta": "¿Cómo pido el expediente académico de mi hijo?",
+    "respuestaBreve": "Sí. Los representantes legales del alumnado menor de edad pueden acceder a sus datos académicos y solicitar copia.",
+    "explicacionAmpliada": "El expediente académico contiene datos personales del alumno y su tratamiento se rige por la normativa de protección de datos. Los representantes legales de un menor pueden ejercer el derecho de acceso y obtener copia de la información que consta en el centro. La solicitud debe dirigirse a la dirección o al delegado de protección de datos del centro. El derecho de acceso no ampara la supresión de anotaciones legítimas ni la modificación de calificaciones firmes fuera del procedimiento de revisión.",
+    "referencias": [
+      {
+        "documentoId": "LOPD-2018",
+        "nota": "Derechos de acceso, rectificación y supresión sobre datos personales."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "Derecho de las familias a la información sobre la evolución académica."
+      }
+    ],
+    "articulosRelacionados": [
+      "proteccion-datos-centros-educativos",
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias"
+    ],
+    "categorias": [
+      "proteccion-datos",
+      "derechos-y-deberes"
+    ]
+  }
+]

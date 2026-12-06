@@ -1,0 +1,80 @@
+[
+  {
+    "id": "faq-alum-001",
+    "pregunta": "Me han quitado el móvil en clase y no me lo devuelven, ¿pueden hacerlo?",
+    "respuestaBreve": "El centro puede prohibir el uso del móvil y, si las normas lo prevén, el profesorado puede requerir que se guarde. La requisa temporal está regulada por las normas de convivencia del centro.",
+    "explicacionAmpliada": "Los centros educativos pueden regular el uso de dispositivos móviles en su Reglamento de Régimen Interior (RRI). Si el uso del móvil está prohibido durante las clases y el alumno lo usa, el profesorado puede pedir que lo guarde. Algunos centros prevén la posibilidad de retenerlo temporalmente hasta el final de la clase o del día, siempre que así lo establezcan las normas aprobadas. Sin embargo, el móvil es propiedad del alumno y no puede confiscarse de forma indefinida ni destruirse. Si el centro retiene el móvil más tiempo del previsto en sus normas, los representantes legales pueden reclamar su devolución.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-18",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "derechos-y-deberes",
+      "convivencia"
+    ]
+  },
+  {
+    "id": "faq-alum-002",
+    "pregunta": "¿Tengo derecho a saber cómo me van a puntuar?",
+    "respuestaBreve": "Sí. El profesorado debe informar al alumnado de los criterios de evaluación al inicio del curso o de la unidad. Es un derecho reconocido expresamente.",
+    "explicacionAmpliada": "El derecho a conocer los criterios de evaluación es uno de los derechos básicos del alumnado reconocidos en el Decreto 39/2008 y en la normativa básica estatal. Los criterios deben comunicarse al inicio del curso o de la evaluación, antes de que el proceso de calificación haya comenzado. Si el profesorado no los ha comunicado, el alumno o su familia pueden solicitarlos por escrito. Este derecho es especialmente relevante si se va a presentar una reclamación de calificaciones, ya que la reclamación se fundamenta en si la evaluación ha respetado esos criterios.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      },
+      {
+        "documentoId": "RD-732-1995",
+        "articulos": [
+          "Art. 7"
+        ],
+        "nota": "Derecho a la objetividad en la evaluación."
+      }
+    ],
+    "articulosRelacionados": [
+      "reclamacion-calificaciones-eso-bachillerato"
+    ],
+    "fechaRevision": "2025-01-18",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "evaluacion",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-alum-003",
+    "pregunta": "Me han echado del aula, ¿tienen que explicarme por qué?",
+    "respuestaBreve": "La expulsión del aula es una corrección disciplinaria que debe estar prevista en las normas de convivencia del centro y requiere que se comunique a la familia.",
+    "explicacionAmpliada": "La expulsión temporal del aula es una medida correctora que debe estar prevista en el Reglamento de Régimen Interior del centro. No puede aplicarse de forma arbitraria ni sin que el alumno conozca el motivo. El alumno tiene derecho a conocer la causa de la corrección, a ser escuchado antes de que se adopte la medida y a que sus representantes legales sean informados. Las correcciones graves o muy graves (expulsión del centro durante varios días) requieren un procedimiento con garantías adicionales, incluyendo audiencia al alumno y a sus representantes legales.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-18",
+    "lang": "es",
+    "colectivos": [
+      "alumnado",
+      "familias"
+    ],
+    "categorias": [
+      "convivencia",
+      "derechos-y-deberes"
+    ]
+  }
+]

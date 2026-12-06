@@ -1,0 +1,52 @@
+[
+  {
+    "id": "faq-va-demo-001",
+    "pregunta": "Puc reclamar una qualificació amb la qual no estic d'acord?",
+    "respuestaBreve": "Sí. La normativa reconeix el dret a sol·licitar la revisió d'una qualificació. El procediment varia segons l'etapa educativa.",
+    "explicacionAmpliada": "L'alumnat i les seues famílies tenen dret a sol·licitar la revisió de les qualificacions obtingudes en les avaluacions. El procés sol iniciar-se davant el professor o professora responsable i, si no es resol satisfactòriament, pot elevar-se a la direcció del centre i posteriorment a la Inspecció d'Educació. Els terminis i el procediment concret depenen de l'etapa educativa (ESO, Batxillerat, FP) i de la normativa autonòmica aplicable. Aquest article és una demostració i no detalla els terminis reals vigents.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 7"],
+        "nota": "Dret a l'avaluació objectiva. Estat del document: pendent de verificació."
+      }
+    ],
+    "articulosRelacionados": ["demo-002"],
+    "fechaRevision": "2025-01-15",
+    "lang": "va",
+    "colectivos": ["alumnado", "familias"],
+    "categorias": ["evaluacion", "reclamaciones"],
+    "esContenidoDemostracion": true
+  },
+  {
+    "id": "faq-va-demo-002",
+    "pregunta": "Què ha de fer el centre si el meu fill pateix assetjament escolar?",
+    "respuestaBreve": "El centre té l'obligació d'activar el protocol d'actuació davant l'assetjament escolar i comunicar-ho a la Inspecció. No pot limitar-se a mediar entre les parts.",
+    "explicacionAmpliada": "Quan es detecta o es denuncia una situació d'assetjament escolar, el centre està obligat a seguir el protocol establit per la Conselleria d'Educació. Aquest protocol inclou la recollida d'informació, l'adopció de mesures cautelars, la comunicació a la Inspecció d'Educació i la notificació a les famílies implicades. Les famílies tenen dret a ser informades de les actuacions i de les mesures adoptades. Aquest article és una demostració.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "nota": "Marc general de convivència. Estat: pendent de verificació."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-15",
+    "lang": "va",
+    "colectivos": ["familias", "alumnado"],
+    "categorias": ["acoso-escolar", "convivencia"],
+    "esContenidoDemostracion": true
+  },
+  {
+    "id": "faq-va-demo-003",
+    "pregunta": "Pot el centre publicar fotografies de l'alumnat sense autorització?",
+    "respuestaBreve": "No. Els centres necessiten autorització expressa del titular dels drets (el propi alumne major de 14 anys o els seus representants legals) per a publicar imatges.",
+    "explicacionAmpliada": "La imatge personal és una dada de caràcter personal protegida per la normativa de protecció de dades. Els centres educatius, com a responsables del tractament, han de recaptar autorització específica abans de publicar fotografies de l'alumnat al web del centre, xarxes socials, butlletins o qualsevol altre suport. L'autorització ha de ser informada, lliure i específica. Aquest article és una demostració.",
+    "referencias": [],
+    "articulosRelacionados": ["demo-003"],
+    "fechaRevision": "2025-01-15",
+    "lang": "va",
+    "colectivos": ["alumnado", "familias"],
+    "categorias": ["proteccion-datos"],
+    "esContenidoDemostracion": true
+  }
+]

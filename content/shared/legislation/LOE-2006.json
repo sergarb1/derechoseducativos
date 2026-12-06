@@ -1,0 +1,18 @@
+{
+  "id": "LOE-2006",
+  "titulo": "Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+  "numero": "LOE 2/2006",
+  "fecha": "2006-05-03",
+  "organismo": "BOE",
+  "tipo": "ley-organica",
+  "ambito": "estatal",
+  "tematicas": ["marco-general", "derechos-educativos", "organizacion-centros"],
+  "colectivos": ["alumnado", "familias", "profesorado"],
+  "fechaPublicacion": "2006-05-04",
+  "fechaVigencia": "2006-05-05",
+  "estado": "modificada",
+  "urlOficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+  "textoConsolidadoUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+  "fechaUltimaComprobacion": "2025-01-01",
+  "observacionesEditoriales": "Texto consolidado con las modificaciones introducidas por la LOMLOE (Ley Orgánica 3/2020, de 29 de diciembre). Se recomienda consultar el texto consolidado en el BOE."
+}

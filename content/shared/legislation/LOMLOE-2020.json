@@ -1,0 +1,17 @@
+{
+  "id": "LOMLOE-2020",
+  "titulo": "Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+  "numero": "LOMLOE 3/2020",
+  "fecha": "2020-12-29",
+  "organismo": "BOE",
+  "tipo": "ley-organica",
+  "ambito": "estatal",
+  "tematicas": ["marco-general", "evaluacion", "inclusion"],
+  "colectivos": ["alumnado", "familias", "profesorado"],
+  "fechaPublicacion": "2020-12-30",
+  "fechaVigencia": "2020-12-31",
+  "estado": "vigente-verificada",
+  "urlOficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-17264",
+  "fechaUltimaComprobacion": "2025-01-01",
+  "observacionesEditoriales": "Modifica la LOE 2/2006. Introduce cambios en evaluación, repetición de curso e inclusión educativa."
+}

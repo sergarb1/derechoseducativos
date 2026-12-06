@@ -1,0 +1,18 @@
+{
+  "id": "LOPD-2018",
+  "titulo": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+  "numero": "LOPDGDD 3/2018",
+  "fecha": "2018-12-05",
+  "organismo": "BOE",
+  "tipo": "ley-organica",
+  "ambito": "estatal",
+  "tematicas": ["proteccion-datos", "derechos-digitales"],
+  "colectivos": ["alumnado", "familias", "profesorado"],
+  "fechaPublicacion": "2018-12-06",
+  "fechaVigencia": "2018-12-07",
+  "estado": "vigente-verificada",
+  "urlOficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+  "textoConsolidadoUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+  "fechaUltimaComprobacion": "2025-01-01",
+  "observacionesEditoriales": "Adapta el Reglamento General de Protección de Datos (RGPD) al ordenamiento español. El artículo 7 fija en 14 años la edad de consentimiento para el tratamiento de datos. Los artículos 83 a 97 regulan los derechos digitales, incluyendo el artículo 92 sobre protección de menores en internet."
+}

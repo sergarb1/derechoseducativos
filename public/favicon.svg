@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Fondo redondeado petróleo -->
+  <rect width="32" height="32" rx="8" fill="#245970"/>
+  <!-- Libro abierto estilizado -->
+  <path d="M6 22V11c0-.6.4-1 1-1h7c1.1 0 2 .9 2 2v10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M26 22V11c0-.6-.4-1-1-1h-7c-1.1 0-2 .9-2 2v10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="16" y1="12" x2="16" y2="22" stroke="#7edce2" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="6" y1="22" x2="26" y2="22" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

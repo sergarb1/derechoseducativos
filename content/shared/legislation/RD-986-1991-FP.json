@@ -1,0 +1,17 @@
+{
+  "id": "RD-986-1991-FP",
+  "titulo": "Real Decreto 986/1991, de 14 de junio, por el que se aprueba el calendario de aplicación de la nueva ordenación del sistema educativo",
+  "numero": "RD 986/1991",
+  "fecha": "1991-06-14",
+  "organismo": "BOE",
+  "tipo": "real-decreto",
+  "ambito": "estatal",
+  "tematicas": ["formacion-profesional", "marco-general"],
+  "colectivos": ["alumnado", "profesorado"],
+  "fechaPublicacion": "1991-06-25",
+  "fechaVigencia": "1991-06-26",
+  "estado": "derogada",
+  "urlOficial": "https://www.boe.es/buscar/doc.php?id=BOE-A-1991-15921",
+  "fechaUltimaComprobacion": "2025-01-01",
+  "observacionesEditoriales": "Derogado. Se mantiene como referencia histórica en el catálogo. La ordenación actual de la FP se rige por la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional."
+}

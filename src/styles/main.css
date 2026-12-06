@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-ivory-100 text-gray-800 font-sans antialiased;
+  }
+
+  .dark body {
+    @apply bg-gray-950 text-gray-100;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-petrol-500;
+  }
+}
+
+/* Background con gradiente editorial (igual que mejoratudocencia, en paleta petróleo) */
+.gradient-bg {
+  background: linear-gradient(135deg, #eef4f7 0%, #ffffff 30%, #f8fafc 70%, #eef4f7 100%);
+  background-attachment: fixed;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7aafc5 0%, #245970 100%);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #4d8fa9, #1b4356); }
+
+@layer components {
+  /* Cajas editoriales diferenciadas */
+  .box-legal {
+    @apply border-l-4 border-petrol-500 bg-petrol-50 px-4 py-3 rounded-r-md;
+  }
+
+  .box-interpretation {
+    @apply border-l-4 border-teal-500 bg-teal-50 px-4 py-3 rounded-r-md;
+  }
+
+  .box-recommendation {
+    @apply border-l-4 border-amber-400 bg-amber-50 px-4 py-3 rounded-r-md;
+  }
+
+  .box-pending {
+    @apply border-l-4 border-gray-400 bg-gray-50 px-4 py-3 rounded-r-md;
+  }
+
+  .box-alert {
+    @apply border-l-4 border-alert-500 bg-alert-50 px-4 py-3 rounded-r-md;
+  }
+
+  /* Tarjeta base */
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden transition-shadow hover:shadow-md;
+  }
+
+  .dark .card {
+    @apply bg-gray-900 border-gray-800;
+  }
+
+  /* Botones */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-petrol-600 text-white px-4 py-2 rounded-lg font-medium text-sm
+           hover:bg-petrol-700 focus-visible:ring-2 focus-visible:ring-petrol-500 focus-visible:ring-offset-2
+           transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 bg-white text-petrol-700 border border-petrol-200 px-4 py-2 rounded-lg
+           font-medium text-sm hover:bg-petrol-50 focus-visible:ring-2 focus-visible:ring-petrol-500
+           focus-visible:ring-offset-2 transition-colors;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 text-petrol-600 px-3 py-1.5 rounded-lg font-medium text-sm
+           hover:bg-petrol-50 focus-visible:ring-2 focus-visible:ring-petrol-500 transition-colors;
+  }
+
+  /* Badge de estado legislativo */
+  .badge-vigente {
+    @apply inline-flex items-center gap-1 bg-green-100 text-green-800 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-modificada {
+    @apply inline-flex items-center gap-1 bg-amber-100 text-amber-800 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-derogada {
+    @apply inline-flex items-center gap-1 bg-red-100 text-red-800 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-pendiente {
+    @apply inline-flex items-center gap-1 bg-gray-100 text-gray-700 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  /* Skip link accesibilidad */
+  .skip-link {
+    @apply absolute -top-10 left-4 z-50 bg-petrol-600 text-white px-4 py-2 rounded-b-lg text-sm font-medium
+           focus:top-0 transition-all;
+  }
+}
+
+/* Iconos Icons8 (Line Awesome): alineación con el texto */
+.la-icon {
+  display: inline-block;
+  vertical-align: -0.125em;
+}

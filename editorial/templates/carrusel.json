@@ -1,0 +1,44 @@
+{
+  "id": "",
+  "slug": "",
+  "titulo": "",
+  "descripcion": "",
+  "tipo": "derecho-explicado",
+  "formato": "1080x1080",
+  "lang": "es",
+  "colectivos": [],
+  "categorias": [],
+  "fuentesRelacionadas": [
+    {
+      "documentoId": "",
+      "articulos": [],
+      "nota": ""
+    }
+  ],
+  "articulosRelacionados": [],
+  "fechaPublicacion": "YYYY-MM-DD",
+  "esContenidoDemostracion": false,
+  "tarjetas": [
+    {
+      "orden": 1,
+      "titulo": "Título de la primera tarjeta",
+      "cuerpo": "Texto breve y claro. Máximo 2-3 líneas.",
+      "nota": "Fuente: [Disposición]",
+      "colorFondo": "#1b4356"
+    },
+    {
+      "orden": 2,
+      "titulo": "Título de la segunda tarjeta",
+      "cuerpo": "Continuación o punto siguiente.",
+      "nota": "",
+      "colorFondo": "#245970"
+    },
+    {
+      "orden": 3,
+      "titulo": "Qué puedes hacer",
+      "cuerpo": "Acción concreta y verificable.",
+      "nota": "",
+      "colorFondo": "#0694a2"
+    }
+  ]
+}

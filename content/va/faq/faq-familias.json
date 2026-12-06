@@ -1,0 +1,79 @@
+[
+  {
+    "id": "faq-va-fam-001",
+    "pregunta": "Té el centre l'obligació d'informar-me de les qualificacions del meu fill?",
+    "respuestaBreve": "Sí. Els representants legals tenen dret a rebre informació sobre el rendiment acadèmic dels seus fills menors d'edat.",
+    "explicacionAmpliada": "Els representants legals de l'alumnat menor d'edat tenen dret a ser informats sobre l'evolució educativa i el rendiment acadèmic dels seus fills. El centre ha de facilitar esta informació de manera regular, habitualment a través de les reunions de tutoria i els butlletins de notes. També tenen dret a accedir als exàmens i treballs corregits. Este dret només té limitacions quan l'alumne haja aconseguit la majoria d'edat, en este cas és el propi alumne qui decidix quina informació compartix amb la seua família.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 11"],
+        "nota": "Drets dels pares, mares i tutors en relació amb la informació acadèmica."
+      }
+    ],
+    "articulosRelacionados": ["reclamacio-qualificacions-eso-batxillerat"],
+    "fechaRevision": "2025-01-20",
+    "lang": "va",
+    "colectivos": ["familias"],
+    "categorias": ["evaluacion", "derechos-y-deberes"]
+  },
+  {
+    "id": "faq-va-fam-002",
+    "pregunta": "Pot el centre canviar l'horari escolar sense avisar les famílies?",
+    "respuestaBreve": "L'horari general del centre es fixa a l'inici del curs i no pot modificar-se de manera arbitrària. Els canvis puntuals han de comunicar-se amb antelació suficient.",
+    "explicacionAmpliada": "L'horari escolar forma part de la programació general del centre i està subjecte a l'aprovació del Consell Escolar. Els canvis significatius en l'horari han de comunicar-se a les famílies amb l'antelació suficient perquè puguen organitzar la conciliació familiar. Els canvis puntuals per causes sobrevingudes (absència d'un professor, activitat extraordinària) han de comunicar-se com més prompte millor. Les famílies tenen dret a ser informades de qualsevol canvi que afecte la jornada escolar dels seus fills.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-234-1997-CV",
+        "nota": "Organització i funcionament dels IES. Estat: pendent de verificació."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-20",
+    "lang": "va",
+    "colectivos": ["familias"],
+    "categorias": ["derechos-y-deberes", "participacion"]
+  },
+  {
+    "id": "faq-va-fam-003",
+    "pregunta": "Què he de fer si crec que el meu fill està patint assetjament escolar?",
+    "respuestaBreve": "Comunica-ho al centre per escrit i sol·licita que activen el protocol d'assetjament. Si el centre no actua, adreça't a la Inspecció d'Educació.",
+    "explicacionAmpliada": "Si tens indicis que el teu fill està patint assetjament escolar, el primer pas és comunicar-ho per escrit al tutor o tutora i a la direcció del centre. Guarda còpia de l'escrit o del correu. El centre està obligat a aplicar el protocol d'actuació davant assetjament escolar, que inclou una investigació documentada i l'adopció de mesures protectores. Si el centre no activa el protocol o no t'informa de les actuacions, pots adreçar-te a la Inspecció d'Educació territorial. En situacions amb possible rellevància penal (amenaces greus, agressions físiques, extorsió), pots presentar denúncia davant les forces de seguretat.",
+    "referencias": [
+      {
+        "documentoId": "ORDEN-62-2014-CV",
+        "nota": "Protocol d'actuació davant assetjament escolar a la CV."
+      },
+      {
+        "documentoId": "DECRETO-39-2008-CV",
+        "articulos": ["Art. 9", "Art. 10"]
+      }
+    ],
+    "articulosRelacionados": ["assetjament-escolar-obligacions-centre"],
+    "fechaRevision": "2025-01-20",
+    "lang": "va",
+    "colectivos": ["familias", "alumnado"],
+    "categorias": ["acoso-escolar", "convivencia"]
+  },
+  {
+    "id": "faq-va-fam-004",
+    "pregunta": "Té el centre l'obligació de tindre un pla d'atenció a la diversitat?",
+    "respuestaBreve": "Sí. Els centres han de disposar d'un pla d'atenció a la diversitat que contemple mesures per a l'alumnat amb necessitats específiques de suport educatiu.",
+    "explicacionAmpliada": "La normativa educativa obliga els centres a garantir una educació inclusiva per a tot l'alumnat, incloent-hi l'alumnat amb necessitats específiques de suport educatiu (NEAE). Açò inclou l'alumnat amb discapacitat, amb trastorns del desenvolupament, amb altes capacitats intel·lectuals i l'alumnat en situació de desavantatge socioeducatiu. Les famílies tenen dret a ser informades de les mesures adoptades per al seu fill i a participar en la seua planificació. Si consideren que les mesures són insuficients, poden sol·licitar-ho per escrit a la direcció i, si no es resol, a la Inspecció.",
+    "referencias": [
+      {
+        "documentoId": "LOMLOE-2020",
+        "nota": "Reforça el model d'educació inclusiva."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": ["Art. 71", "Art. 72", "Art. 73"]
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-20",
+    "lang": "va",
+    "colectivos": ["familias"],
+    "categorias": ["atencion-diversidad"]
+  }
+]

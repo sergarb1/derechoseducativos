@@ -1,0 +1,79 @@
+[
+  {
+    "id": "faq-prof-001",
+    "pregunta": "¿Tengo consideración de autoridad pública como docente?",
+    "respuestaBreve": "Sí. La LOE reconoce expresamente al profesorado la condición de autoridad pública en el ejercicio de sus funciones docentes.",
+    "explicacionAmpliada": "El artículo 104 de la LOE establece que el profesorado tiene la consideración de autoridad pública en el ejercicio de las funciones docentes, de conformidad con lo que establezcan las Administraciones educativas. Esto tiene relevancia jurídica práctica: las agresiones al profesorado en el ejercicio de sus funciones pueden constituir delito de atentado a la autoridad (artículo 550 del Código Penal), con penas más graves que una agresión ordinaria. La condición de autoridad pública también otorga presunción de veracidad a los informes y partes del profesorado en determinadas circunstancias.",
+    "referencias": [
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 104"
+        ],
+        "nota": "Reconocimiento de la autoridad del profesorado."
+      }
+    ],
+    "articulosRelacionados": [
+      "derechos-profesorado-proteccion-juridica"
+    ],
+    "fechaRevision": "2025-01-25",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-juridica",
+      "derechos-y-deberes"
+    ]
+  },
+  {
+    "id": "faq-prof-002",
+    "pregunta": "Me ha agredido o amenazado un alumno o su familia, ¿qué hago?",
+    "respuestaBreve": "Comunícalo a la dirección del centro por escrito, presenta denuncia ante las fuerzas de seguridad y solicita asistencia jurídica a la Conselleria.",
+    "explicacionAmpliada": "Ante una agresión o amenaza grave, los pasos recomendados son: (1) Comunicarlo inmediatamente a la dirección del centro por escrito (correo electrónico con fecha y hora). (2) Si hay lesiones, acudir al médico y solicitar el parte de lesiones. (3) Presentar denuncia ante la Policía Nacional, la Guardia Civil o la Policía Local, sin esperar a que lo haga el centro. (4) Solicitar asistencia jurídica a la Conselleria de Educació: la Administración está obligada a ofrecerla cuando el hecho deriva del ejercicio profesional. (5) Contactar con el sindicato o asociación profesional para orientación y acompañamiento. Es fundamental documentar todo por escrito.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "articulos": [
+          "Art. 104"
+        ]
+      }
+    ],
+    "articulosRelacionados": [
+      "derechos-profesorado-proteccion-juridica"
+    ],
+    "fechaRevision": "2025-01-25",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "proteccion-juridica"
+    ]
+  },
+  {
+    "id": "faq-prof-003",
+    "pregunta": "¿Me pueden obligar a cubrir las clases de un compañero todo el curso?",
+    "respuestaBreve": "Las sustituciones están reguladas. El profesorado no puede ser obligado a asumir cargas docentes que excedan lo establecido en su jornada laboral.",
+    "explicacionAmpliada": "Las condiciones de trabajo del profesorado, incluyendo la jornada laboral y las horas lectivas, están reguladas por el convenio colectivo aplicable o por las normas de función pública según el tipo de contratación. Las horas de guardia y sustitución forman parte de la jornada, pero tienen límites. Si consideras que las sustituciones que se te asignan exceden lo establecido o suponen una distribución injusta, puedes comunicarlo por escrito a la dirección del centro y, si no se resuelve, consultar con tu sindicato o presentar una reclamación ante la Inspección de Trabajo o de Educación según el caso.",
+    "referencias": [
+      {
+        "documentoId": "DECRETO-193-2025-CV",
+        "nota": "Norma vigente de convivencia, que sustituye al Decreto 39/2008. Verificar la numeración concreta de los artículos en el texto del DOGV."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2025-01-25",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "derechos-y-deberes"
+    ]
+  }
+]
