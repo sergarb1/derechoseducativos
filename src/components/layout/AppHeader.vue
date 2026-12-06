@@ -79,7 +79,7 @@ function isActive(link: NavLink) {
           <div class="leading-tight">
             <div class="text-[10px] sm:text-xs font-black text-petrol-900 tracking-tight uppercase font-outfit">Derechos educativos</div>
             <div class="text-[8px] sm:text-[10px] text-petrol-500 font-semibold tracking-wide">Comunidad Valenciana</div>
-            <div class="text-[7px] sm:text-[8px] text-gray-400 font-medium tracking-wide">
+            <div class="text-[8px] sm:text-[9px] text-gray-400 font-medium tracking-wide">
               Actualizado <time :datetime="buildDate">{{ fechaActualizacion }}</time>
             </div>
           </div>

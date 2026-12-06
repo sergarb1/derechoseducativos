@@ -65,6 +65,15 @@ Las tarjetas de la portada muestran 27 documentos y 87 preguntas; si cambian los
 - **Marca**: `src/components/layout/BrandMark.vue` es el logo vectorial (libro sobre degradado con acento ámbar), usado en cabecera y pie; `public/favicon.svg` es su versión para la pestaña. El favicon se enlaza con `%BASE_URL%` para que funcione bajo `/derechoseducativos/`.
 - **Navegación por colectivo**: el menú de Alumnado, Familias y Profesorado lleva a `/es/preguntas/?colectivo=<colectivo>`. `FaqPage.vue` lee `colectivo` y `tema` de la URL, los aplica al cargar y los reescribe al cambiar los filtros; el enlace es compartible. Las páginas `/es/<colectivo>/` siguen accesibles por URL, pero ya no se enlazan.
 
+## Identidad visual y mejoras recientes (diciembre 2026)
+
+- **Logo**: `src/components/layout/BrandMark.vue` (libro sobre degradado con acento ámbar) usado en cabecera y pie; `public/favicon.svg` replica la marca y se enlaza con `%BASE_URL%` para funcionar bajo `/derechoseducativos/`.
+- **Fecha de actualización**: la cabecera y el pie muestran `Actualizado DD/MM/AAAA` generado en build (`__BUILD_DATE__` en `vite.config.ts`, declarado en `src/env.d.ts`).
+- **Compartir**: cada FAQ abierta tiene botones de WhatsApp, Telegram, Facebook, Instagram (menú nativo del móvil) y copiar enlace; la URL directa `?faq=<id>` abre la pregunta y baja hasta ella descontando la cabecera fija.
+- **Portada**: botones claros por colectivo (Alumnado, Familias, Profesorado) antes del resto de acciones, con diseño responsive (botones a ancho completo en móvil).
+- **Navegación**: abrir o cerrar una pregunta ya no desplaza la página al inicio; los filtros de la URL se mantienen sincronizados.
+- **Móvil**: cabecera, menú móvil, portada y FAQ revisados para pantallas de 390 px.
+
 ## Valenciano: en construcción
 
 Decisión tomada el 6 de diciembre de 2026: se aparca el valencià sin borrar nada.

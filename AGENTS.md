@@ -100,9 +100,16 @@ La preferencia se guarda en `localStorage` con clave `ode-lang`.
 | `amber-400`    | Advertencias editoriales         |
 | `alert-500`    | Alertas importantes              |
 
+## Identidad visual reciente
+
+- Logo vectorial `src/components/layout/BrandMark.vue` (libro + acento ámbar) en cabecera y pie; `public/favicon.svg` replica la marca y se enlaza con `%BASE_URL%`.
+- Fecha de actualización en cabecera y pie generada en build (`__BUILD_DATE__`).
+- Botones de compartir en cada FAQ (WhatsApp, Telegram, Facebook, Instagram/Web Share y copiar enlace) con enlace directo `?faq=<id>`.
+- Portada con botones claros por colectivo y diseño responsive para móvil.
+
 ## Fases de desarrollo
 
-- **Fase 1** ✅ Identidad, estructura, navegación, portada (completada)
+- **Fase 1** ✅ Identidad, estructura, navegación, portada, logo vectorial, fecha de actualización y botones de compartir (completada)
 - **Fase 2** ✅ Arquitectura bilingüe y carga de contenidos desde archivos (valencià en construcció: contenido conservado, rutas desactivadas)
 - **Fase 3** ✅ Espacios de alumnado, familias y profesorado con contenido real en castellano (valencià pendiente de revisión)
 - **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (27 documentos)

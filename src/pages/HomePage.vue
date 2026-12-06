@@ -154,28 +154,28 @@ const principles = computed(() => props.lang === 'es'
 
           <!-- CTAs principales: dudas por colectivo -->
           <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start pt-2">
-            <RouterLink :to="routes.students" class="inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-teal-200/50 transition-all">
+            <RouterLink :to="routes.students" class="inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-teal-200/50 transition-all w-full sm:w-auto">
               <GraduationCap class="w-5 h-5" aria-hidden="true" />
               {{ props.lang === 'es' ? 'Dudas de alumnado' : 'Dubtes de l\'alumnat' }}
             </RouterLink>
-            <RouterLink :to="routes.families" class="inline-flex items-center justify-center gap-2 bg-petrol-700 hover:bg-petrol-800 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-petrol-200/50 transition-all">
+            <RouterLink :to="routes.families" class="inline-flex items-center justify-center gap-2 bg-petrol-700 hover:bg-petrol-800 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-petrol-200/50 transition-all w-full sm:w-auto">
               <Users class="w-5 h-5" aria-hidden="true" />
               {{ props.lang === 'es' ? 'Dudas de familias' : 'Dubtes de les famílies' }}
             </RouterLink>
-            <RouterLink :to="routes.teachers" class="inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-amber-200/50 transition-all">
+            <RouterLink :to="routes.teachers" class="inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-amber-200/50 transition-all w-full sm:w-auto">
               <BookOpen class="w-5 h-5" aria-hidden="true" />
               {{ props.lang === 'es' ? 'Dudas de profesorado' : 'Dubtes del professorat' }}
             </RouterLink>
           </div>
           <!-- CTAs secundarios -->
           <div class="flex flex-wrap gap-3 justify-center lg:justify-start pt-1">
-            <RouterLink :to="routes.legislation" class="btn-primary shadow-md shadow-petrol-200/50">
+            <RouterLink :to="routes.legislation" class="btn-primary shadow-md shadow-petrol-200/50 w-full sm:w-auto justify-center">
               <Scale class="w-4 h-4" aria-hidden="true" />
               {{ t.nav.legislation }}
             </RouterLink>
             <RouterLink
               :to="routes.search"
-              class="inline-flex items-center gap-2 bg-white text-petrol-700 border border-petrol-200 px-4 py-2 rounded-lg font-medium text-sm hover:bg-petrol-50 hover:border-petrol-300 transition-all shadow-sm"
+              class="inline-flex items-center gap-2 bg-white text-petrol-700 border border-petrol-200 px-4 py-2 rounded-lg font-medium text-sm hover:bg-petrol-50 hover:border-petrol-300 transition-all shadow-sm w-full sm:w-auto justify-center"
             >
               <Search class="w-4 h-4" aria-hidden="true" />
               {{ t.nav.search }}
