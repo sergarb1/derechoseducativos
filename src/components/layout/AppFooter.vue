@@ -5,6 +5,12 @@ import BrandMark from './BrandMark.vue'
 
 const { t } = useLang()
 const year = new Date().getFullYear()
+const buildDate = __BUILD_DATE__
+const fechaActualizacion = new Date(buildDate).toLocaleDateString('es-ES', {
+  day: '2-digit',
+  month: '2-digit',
+  year: 'numeric',
+})
 
 const links = {
   methodology: '/es/sobre-el-observatorio/',
@@ -128,7 +134,10 @@ const sources = [
       <!-- Cierre -->
       <div class="border-t border-petrol-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
         <span class="text-[10px] text-petrol-500">{{ t.footer.rights }} {{ year }}</span>
-        <span class="text-[10px] text-petrol-500">Comunitat Valenciana · Castellano</span>
+        <span class="text-[10px] text-petrol-500">
+          Comunitat Valenciana · Castellano ·
+          Actualizado <time :datetime="buildDate">{{ fechaActualizacion }}</time>
+        </span>
       </div>
     </div>
   </footer>

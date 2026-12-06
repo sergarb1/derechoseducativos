@@ -17,6 +17,7 @@ import {
   lasLightbulb, lasListUl, lasLock, lasMagic, lasNewspaper, lasPrint,
   lasQuestionCircle, lasSchool, lasSearch, lasShareAlt, lasShieldAlt,
   lasSyncAlt, lasTimes, lasTimesCircle, lasToilet, lasUsers, lasVoteYea,
+  lasLink, lasCopy, labWhatsapp, labTelegram, labInstagram, labFacebookF,
 } from 'line-awesome'
 
 function icono(iconData: IconData) {
@@ -86,3 +87,9 @@ export const Key = icono(lasKey)
 export const Landmark = icono(lasLandmark)
 export const List = icono(lasListUl)
 export const Toilet = icono(lasToilet)
+export const WhatsApp = icono(labWhatsapp)
+export const Telegram = icono(labTelegram)
+export const Instagram = icono(labInstagram)
+export const Facebook = icono(labFacebookF)
+export const Link = icono(lasLink)
+export const Copy = icono(lasCopy)

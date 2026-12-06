@@ -133,5 +133,33 @@
       "participacion",
       "derechos-y-deberes"
     ]
+  },
+  {
+    "id": "faq-familias-006",
+    "pregunta": "¿Pueden negar el comedor a mi hijo por no haber pagado?",
+    "respuestaBreve": "El impago genera una deuda que se reclama por la vía ordinaria; el comedor no debería retirarse como medida de presión y, en los supuestos garantizados, no puede dejarse al alumno sin servicio.",
+    "explicacionAmpliada": "La Orden 53/2012 obliga a las familias usuarias a abonar el coste del servicio (art. 11.5), pero también reconoce al alumnado usuario el derecho a recibir una dieta equilibrada y saludable (art. 11.1) y garantiza la prestación del comedor al alumnado con jornada partida que esté escolarizado fuera de su municipio por falta de oferta, en educación especial o en un centro de acción educativa singular (art. 2.4). La norma no prevé la suspensión del servicio por impago: la deuda se reclama por el cauce de cobro que corresponda. Dejar a un menor sin comer o apartarlo del comedor por un impago puede ser desproporcionado y contrario al principio de no discriminación que el proyecto educativo debe respetar (art. 8.2.5). Si hay dificultades económicas, existen ayudas de comedor: conviene solicitarlas y hablar con dirección antes de que el impago se acumule. Si el centro anuncia la retirada del servicio, pide la decisión por escrito y su base normativa, y reclama ante la dirección, la inspección educativa o el Síndic de Greuges.",
+    "referencias": [
+      {
+        "documentoId": "ORDEN-53-2012-CV",
+        "articulos": [
+          "Art. 2.4",
+          "Art. 11.1",
+          "Art. 11.5"
+        ],
+        "nota": "Garantía del servicio en determinados supuestos, derecho a una dieta equilibrada y obligación de pago; la orden no contempla la suspensión por impago."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
   }
 ]

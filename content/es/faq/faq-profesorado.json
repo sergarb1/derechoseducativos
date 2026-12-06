@@ -75,5 +75,31 @@
     "categorias": [
       "derechos-y-deberes"
     ]
+  },
+  {
+    "id": "faq-prof-004",
+    "pregunta": "¿Podemos comer o almorzar gratis en el comedor del centro?",
+    "respuestaBreve": "No existe un derecho general del profesorado a comer gratis. El personal puede usar el comedor si hay plazas y el centro lo admite, pero debe abonar el servicio salvo que el contrato disponga otra cosa.",
+    "explicacionAmpliada": "La Orden 53/2012 regula el comedor escolar de los centros públicos valencianos y sitúa al personal docente y no docente en el último lugar de prioridad para obtener plaza cuando hay más solicitudes que plazas (art. 7.5.g). Es decir, puede acceder al servicio, pero no con preferencia sobre el alumnado. Además, entre las obligaciones de los usuarios está la de abonar la cuantía que corresponda por el coste del servicio (art. 11.5), sin que la norma prevea manutención gratuita para el profesorado. Que la empresa de comedor sirva menú al personal, y en qué condiciones, depende del contrato y del proyecto educativo del comedor, no de un derecho del docente. Si el profesorado realiza funciones en el comedor, sus condiciones se fijan en las instrucciones de la Conselleria y en la normativa de personal, no por acuerdo con la empresa. En la práctica, muchos centros admiten al personal si sobran plazas y cobran el precio del menú; conviene consultar el proyecto educativo del comedor y el acuerdo del Consejo Escolar.",
+    "referencias": [
+      {
+        "documentoId": "ORDEN-53-2012-CV",
+        "articulos": [
+          "Art. 7.5.g",
+          "Art. 11.5"
+        ],
+        "nota": "El personal del centro es el último en la prioridad de admisión y todos los usuarios están obligados a abonar el coste del servicio. La norma no prevé comida gratuita para el profesorado."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ]
   }
 ]

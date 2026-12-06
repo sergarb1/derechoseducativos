@@ -1,12 +1,15 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink, BookOpen, List } from '@/utils/icons'
+import {
+  HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink,
+  BookOpen, List, WhatsApp, Telegram, Instagram, Facebook, Share2, Link,
+} from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useFaq, useCategorias, useLegislacion } from '@/composables/useContent'
 import { useSeo } from '@/composables/useSeo'
 import { temaDe, ICONO_COLECTIVO } from '@/utils/faqIcons'
-import type { Lang, Colectivo } from '@/types'
+import type { Lang, Colectivo, PreguntaFrecuente } from '@/types'
 
 const props = defineProps<{ lang: Lang }>()
 const { t } = useLang()
@@ -40,6 +43,8 @@ function aplicarQuery() {
     : null
   const tema = route.query.tema
   filtroCategoria.value = typeof tema === 'string' ? tema : null
+  const faq = route.query.faq
+  if (typeof faq === 'string') abierta.value = faq
 }
 
 watch(() => route.query, aplicarQuery)
@@ -48,6 +53,7 @@ function sincronizarQuery() {
   const query: Record<string, string> = {}
   if (filtroColectivo.value) query.colectivo = filtroColectivo.value
   if (filtroCategoria.value) query.tema = filtroCategoria.value
+  if (abierta.value) query.faq = abierta.value
   router.replace({ query })
 }
 
@@ -80,6 +86,49 @@ function nombreCategoria(id?: string) {
 
 function toggle(id: string) {
   abierta.value = abierta.value === id ? null : id
+  sincronizarQuery()
+}
+
+// ── Compartir una pregunta ────────────────────────────────────────────────
+const compartido = ref(false)
+
+function urlPregunta(id: string) {
+  return `${window.location.origin}${import.meta.env.BASE_URL}#/es/preguntas/?faq=${id}`
+}
+
+function textoPregunta(pregunta: string) {
+  return `${pregunta} — Derechos educativos - Comunidad Valenciana`
+}
+
+function enlacesCompartir(item: PreguntaFrecuente) {
+  const url = encodeURIComponent(urlPregunta(item.id))
+  const texto = encodeURIComponent(textoPregunta(item.pregunta))
+  return {
+    whatsapp: `https://wa.me/?text=${texto}%20${url}`,
+    telegram: `https://t.me/share/url?url=${url}&text=${texto}`,
+    facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
+  }
+}
+
+// Instagram no admite compartir una URL por enlace: se usa el menú nativo del
+// móvil (Web Share), donde aparece Instagram; si no existe, se copia el enlace.
+async function compartirNativo(item: PreguntaFrecuente) {
+  const url = urlPregunta(item.id)
+  if (typeof navigator !== 'undefined' && navigator.share) {
+    try {
+      await navigator.share({ title: item.pregunta, text: textoPregunta(item.pregunta), url })
+      return
+    } catch {
+      return
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url)
+    compartido.value = true
+    window.setTimeout(() => { compartido.value = false }, 2500)
+  } catch {
+    // Sin permiso de portapapeles: no se muestra confirmación.
+  }
 }
 
 function resetFiltros() {
@@ -336,8 +385,63 @@ const hasFilters = computed(() =>
                 </span>
               </div>
 
+              <!-- Compartir -->
+              <div class="mt-4 pt-4 border-t border-gray-100 pl-6">
+                <p class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-2 flex items-center gap-1.5">
+                  <Share2 class="w-3 h-3 text-petrol-400" aria-hidden="true" />
+                  Compartir esta pregunta
+                </p>
+                <div class="flex flex-wrap items-center gap-2">
+                  <a
+                    :href="enlacesCompartir(item).whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-10 h-10 rounded-xl bg-[#25D366] text-white flex items-center justify-center shadow-sm hover:brightness-110 transition"
+                    :aria-label="`Compartir en WhatsApp: ${item.pregunta}`"
+                  >
+                    <WhatsApp class="w-4 h-4" aria-hidden="true" />
+                  </a>
+                  <a
+                    :href="enlacesCompartir(item).telegram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-10 h-10 rounded-xl bg-[#2AABEE] text-white flex items-center justify-center shadow-sm hover:brightness-110 transition"
+                    :aria-label="`Compartir en Telegram: ${item.pregunta}`"
+                  >
+                    <Telegram class="w-4 h-4" aria-hidden="true" />
+                  </a>
+                  <a
+                    :href="enlacesCompartir(item).facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-10 h-10 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shadow-sm hover:brightness-110 transition"
+                    :aria-label="`Compartir en Facebook: ${item.pregunta}`"
+                  >
+                    <Facebook class="w-4 h-4" aria-hidden="true" />
+                  </a>
+                  <button
+                    type="button"
+                    @click="compartirNativo(item)"
+                    class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white flex items-center justify-center shadow-sm hover:brightness-110 transition"
+                    :aria-label="`Compartir en Instagram: ${item.pregunta}`"
+                    title="Instagram (abre el menú del móvil)"
+                  >
+                    <Instagram class="w-4 h-4" aria-hidden="true" />
+                  </button>
+                  <button
+                    type="button"
+                    @click="compartirNativo(item)"
+                    class="inline-flex items-center gap-1.5 text-[11px] font-bold text-petrol-600 hover:text-teal-700 px-2 py-2 rounded-lg hover:bg-petrol-50 transition"
+                    :aria-label="`Copiar el enlace de la pregunta: ${item.pregunta}`"
+                  >
+                    <Link class="w-3.5 h-3.5" aria-hidden="true" />
+                    {{ compartido ? '¡Enlace copiado!' : 'Enlace' }}
+                  </button>
+                </div>
+              </div>
+
               <!-- Fecha revisión -->
-              <p class="text-[10px] text-gray-400 pl-6">
+              <p class="text-[10px] text-gray-400 pl-6 mt-4">
                 {{ t.faq.reviewedOn }}
                 <time :datetime="item.fechaRevision">{{ new Date(item.fechaRevision).toLocaleDateString(props.lang === 'es' ? 'es-ES' : 'ca-ES', { day: 'numeric', month: 'long', year: 'numeric' }) }}</time>
               </p>

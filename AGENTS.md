@@ -105,11 +105,11 @@ La preferencia se guarda en `localStorage` con clave `ode-lang`.
 - **Fase 1** ✅ Identidad, estructura, navegación, portada (completada)
 - **Fase 2** ✅ Arquitectura bilingüe y carga de contenidos desde archivos (valencià en construcció: contenido conservado, rutas desactivadas)
 - **Fase 3** ✅ Espacios de alumnado, familias y profesorado con contenido real en castellano (valencià pendiente de revisión)
-- **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (26 documentos)
-- **Fase 5** ✅ Preguntas frecuentes desde JSON (85 en castellano, todas con referencia normativa). Artículos retirados de la web y archivados.
+- **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (27 documentos)
+- **Fase 5** ✅ Preguntas frecuentes desde JSON (87 en castellano, todas con referencia normativa). Artículos retirados de la web y archivados.
 - **Fase 6** Boletín mensual con plantilla visual (sin contenido real)
 - **Fase 7** ❌ Publicaciones visuales retiradas; su contenido se integró en preguntas frecuentes
-- **Fase 8** ✅ Buscador local con índice generado por script (111 entradas: FAQ y legislación)
+- **Fase 8** ✅ Buscador local con índice generado por script (114 entradas: FAQ y legislación)
 - **Fase 9** 🔄 En curso: accesibilidad WCAG 2.2 AA y SEO. Despliegue en GitHub Pages verificado.
 
 ## Reglas para agentes

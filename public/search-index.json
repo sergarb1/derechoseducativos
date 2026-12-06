@@ -841,6 +841,23 @@
     "lang": "es"
   },
   {
+    "id": "faq-familias-006",
+    "tipo": "faq",
+    "titulo": "¿Pueden negar el comedor a mi hijo por no haber pagado?",
+    "contenido": "El impago genera una deuda que se reclama por la vía ordinaria; el comedor no debería retirarse como medida de presión y, en los supuestos garantizados, no puede dejarse al alumno sin servicio. La Orden 53/2012 obliga a las familias usuarias a abonar el coste del servicio (art. 11.5), pero también reconoce al alumnado usuario el derecho a recibir una dieta equilibrada y saludable (art. 11.1) y garantiza la prestación del comedor al alumnado con jornada partida que esté escolarizado fuera de su m",
+    "url": "/es/preguntas/#faq-familias-006",
+    "colectivos": [
+      "familias",
+      "alumnado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
     "id": "faq-alum-131",
     "tipo": "faq",
     "titulo": "¿Qué niveles de FP hay y cuál me toca según mis estudios?",
@@ -1064,6 +1081,22 @@
       "derechos-y-deberes"
     ],
     "fecha": "2025-01-25",
+    "lang": "es"
+  },
+  {
+    "id": "faq-prof-004",
+    "tipo": "faq",
+    "titulo": "¿Podemos comer o almorzar gratis en el comedor del centro?",
+    "contenido": "No existe un derecho general del profesorado a comer gratis. El personal puede usar el comedor si hay plazas y el centro lo admite, pero debe abonar el servicio salvo que el contrato disponga otra cosa. La Orden 53/2012 regula el comedor escolar de los centros públicos valencianos y sitúa al personal docente y no docente en el último lugar de prioridad para obtener plaza cuando hay más solicitudes que plazas (art. 7.5.g). Es decir, puede acceder al servicio, pero no con preferencia sobre el alum",
+    "url": "/es/preguntas/#faq-prof-004",
+    "colectivos": [
+      "profesorado"
+    ],
+    "categorias": [
+      "escolarizacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
     "lang": "es"
   },
   {
@@ -1695,6 +1728,25 @@
       "atencion-diversidad"
     ],
     "fecha": "2023-05-30",
+    "lang": "es"
+  },
+  {
+    "id": "ORDEN-53-2012-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Orden 53/2012, de 8 de agosto, de la Conselleria de Educación, Formación y Empleo, por la que se regula el servicio de comedor escolar en los centros docentes no universitarios de titularidad de la Generalitat dependientes de la Conselleria con competencia en materia de educación",
+    "contenido": "Orden 53/2012 Regula el servicio complementario de comedor escolar. Modificada por la Orden 43/2016, de 3 de agosto. La norma no prevé manutención gratuita para el profesorado (el personal es el último usuario en prioridad, art. 7.5.g, y debe abonar el servicio, art. 11.5) ni la suspensión del servicio por impago; garantiza la prestación en los supuestos del art. 2.4.",
+    "url": "/es/legislacion/ORDEN-53-2012-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "organizacion-centros",
+      "escolarizacion",
+      "participacion"
+    ],
+    "fecha": "2012-08-13",
     "lang": "es"
   },
   {
