@@ -823,6 +823,24 @@
     "lang": "es"
   },
   {
+    "id": "faq-familias-005",
+    "tipo": "faq",
+    "titulo": "¿Pueden obligar al tutor o al profesor a reunirse con un grupo de padres?",
+    "contenido": "No pueden imponerle una reunión cuando ellos quieran: el cauce y el momento los fija el centro. La ley obliga a convocar reuniones periódicas del grupo y las individuales que sean necesarias. El artículo 15 de la Orden 10/2023 obliga a los centros a establecer mecanismos de participación de las familias y a convocar reuniones periódicas con el conjunto de madres, padres o representantes legales del grupo, así como las reuniones individuales que sean necesarias para tratar asuntos que afecten a u",
+    "url": "/es/preguntas/#faq-familias-005",
+    "colectivos": [
+      "familias",
+      "profesorado",
+      "alumnado"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ],
+    "fecha": "2026-12-06",
+    "lang": "es"
+  },
+  {
     "id": "faq-alum-131",
     "tipo": "faq",
     "titulo": "¿Qué niveles de FP hay y cuál me toca según mis estudios?",
@@ -1658,6 +1676,25 @@
       "marco-general"
     ],
     "fecha": "2015-10-02",
+    "lang": "es"
+  },
+  {
+    "id": "ORDEN-10-2023-CV-es",
+    "tipo": "legislacion",
+    "titulo": "Orden 10/2023, de 22 de mayo, de la Conselleria de Educación, Cultura y Deporte, por la que se regulan y se concretan determinados aspectos de la organización y el funcionamiento de la orientación educativa y profesional en el sistema educativo valenciano",
+    "contenido": "Orden 10/2023 Regula la orientación educativa y profesional y la acción tutorial en la Comunitat Valenciana. Su artículo 15 obliga a los centros a convocar reuniones periódicas con el conjunto de las familias del grupo y las reuniones individuales que sean necesarias. Publicada en el DOGV núm. 9606 de 30 de mayo de 2023.",
+    "url": "/es/legislacion/ORDEN-10-2023-CV/",
+    "colectivos": [
+      "alumnado",
+      "familias",
+      "profesorado"
+    ],
+    "categorias": [
+      "participacion",
+      "organizacion-centros",
+      "atencion-diversidad"
+    ],
+    "fecha": "2023-05-30",
     "lang": "es"
   },
   {

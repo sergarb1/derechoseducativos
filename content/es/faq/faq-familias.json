@@ -102,5 +102,36 @@
     "categorias": [
       "atencion-diversidad"
     ]
+  },
+  {
+    "id": "faq-familias-005",
+    "pregunta": "¿Pueden obligar al tutor o al profesor a reunirse con un grupo de padres?",
+    "respuestaBreve": "No pueden imponerle una reunión cuando ellos quieran: el cauce y el momento los fija el centro. La ley obliga a convocar reuniones periódicas del grupo y las individuales que sean necesarias.",
+    "explicacionAmpliada": "El artículo 15 de la Orden 10/2023 obliga a los centros a establecer mecanismos de participación de las familias y a convocar reuniones periódicas con el conjunto de madres, padres o representantes legales del grupo, así como las reuniones individuales que sean necesarias para tratar asuntos que afecten a un alumno o alumna en concreto. Esa es la vía legal, no una reunión improvisada a demanda de un grupo. En la práctica, las instrucciones de inicio de curso y los planes de acción tutorial concretan esa periodicidad en al menos una reunión informativa por trimestre con el grupo (tres por curso), garantizada por la dirección, y en encuentros individuales cuando la familia los solicita. Sobre el número de reuniones individuales no hay una cifra fija: son «las que sean necesarias», y el centro puede ordenarlas en su horario de atención a familias. Un grupo de padres no puede obligar a un docente a reunirse fuera de ese cauce, interrumpir una clase o exigir atención inmediata; si la dirección convoca la reunión, en cambio, la asistencia forma parte de la función docente. Para pedirla, conviene presentar un escrito al tutor o tutora con copia a jefatura de estudios o dirección, por el registro o el correo oficial del centro, indicando el asunto, quiénes asistirán y fechas propuestas; el centro debe dar respuesta y cauce. Si no lo hace, se puede acudir a la inspección educativa, al Consejo Escolar o al Síndic de Greuges. La reunión no debe servir para tratar datos de otros menores delante de familias ajenas: los asuntos individuales se abordan en tutoría o con dirección.",
+    "referencias": [
+      {
+        "documentoId": "ORDEN-10-2023-CV",
+        "articulos": [
+          "Art. 15"
+        ],
+        "nota": "Los centros convocarán reuniones periódicas con el conjunto de las familias del grupo y las reuniones individuales que sean necesarias para asuntos que afecten a un alumno o alumna en concreto."
+      },
+      {
+        "documentoId": "LOE-2006",
+        "nota": "La tutoría forma parte de la función docente y las familias tienen derecho a participar e informarse sobre el proceso educativo de sus hijos."
+      }
+    ],
+    "articulosRelacionados": [],
+    "fechaRevision": "2026-12-06",
+    "lang": "es",
+    "colectivos": [
+      "familias",
+      "profesorado",
+      "alumnado"
+    ],
+    "categorias": [
+      "participacion",
+      "derechos-y-deberes"
+    ]
   }
 ]

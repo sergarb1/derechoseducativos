@@ -99,8 +99,8 @@ const audienceCards = computed(() => [
 ])
 
 const stats = computed(() => [
-  { icon: FileText,  value: '25', label: 'Documentos catalogados' },
-  { icon: HelpCircle,value: '84', label: 'Preguntas frecuentes' },
+  { icon: FileText,  value: '26', label: 'Documentos catalogados' },
+  { icon: HelpCircle,value: '85', label: 'Preguntas frecuentes' },
   { icon: Shield,    value: '100%', label: 'Fuentes verificadas' },
 ])
 

@@ -33,7 +33,7 @@ La ruta base de Vite es `/derechoseducativos/` (repositorio `derechoseducativos`
 - **Fase 1** ✅ Identidad, estructura, navegación y portada.
 - **Fase 2** ✅ Carga de contenidos desde archivos. Valencià en construcció (ver abajo).
 - **Fase 3** ✅ Espacios de alumnado, familias y profesorado con contenido en castellano.
-- **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (25 documentos).
+- **Fase 4** ✅ Biblioteca legislativa con filtros y fichas con enlace oficial (26 documentos).
 - **Fase 5** ✅ FAQ cargan desde JSON. Los artículos se retiraron de la web pública y su contenido queda archivado sin publicar.
 - **Fase 6** Boletín mensual aún sin contenido real.
 - **Fase 7** Publicaciones visuales retiradas: su contenido se integró en preguntas frecuentes.
@@ -44,18 +44,18 @@ La ruta base de Vite es `/derechoseducativos/` (repositorio `derechoseducativos`
 
 | Tipo | Cantidad | Notas |
 |------|----------|-------|
-| Fichas legislativas | 25 | `content/shared/legislation/` |
-| Preguntas frecuentes | 84 | 84 reales, sin contenido de demostración |
+| Fichas legislativas | 26 | `content/shared/legislation/` |
+| Preguntas frecuentes | 85 | 85 reales, sin contenido de demostración |
 | Artículos publicados | 0 | 6 archivados en `content/es/articles/`, sin ruta pública |
-| Entradas del índice de búsqueda | 109 | Solo castellano: FAQ y legislación |
+| Entradas del índice de búsqueda | 111 | Solo castellano: FAQ y legislación |
 
-Reparto de FAQ: `faq-alumnado.json` (3), `faq-familias.json` (4), `faq-profesorado.json` (3), `faq-academico.json` (8), `faq-convivencia.json` (11), `faq-datos.json` (10), `faq-inclusion.json` (6), `faq-fp.json` (5), `faq-escolarizacion.json` (6), `faq-accidentes.json` (4), `faq-situaciones.json` (11), `faq-servicios-material.json` (9), `faq-derechos-alumnado.json` (4).
+Reparto de FAQ: `faq-alumnado.json` (3), `faq-familias.json` (5), `faq-profesorado.json` (3), `faq-academico.json` (8), `faq-convivencia.json` (11), `faq-datos.json` (10), `faq-inclusion.json` (6), `faq-fp.json` (5), `faq-escolarizacion.json` (6), `faq-accidentes.json` (4), `faq-situaciones.json` (11), `faq-servicios-material.json` (9), `faq-derechos-alumnado.json` (4).
 
 Todas las preguntas reales llevan al menos una referencia normativa con documento, artículo cuando consta y nota editorial; la FAQ las muestra como «Base normativa» con enlace al texto oficial y a la ficha del documento. Si se añade una pregunta sin referencia, la validación lanza una advertencia.
 
 Las preguntas están redactadas como dudas reales («Me han quitado el móvil en clase, ¿pueden hacerlo?»), no como epígrafes jurídicos. Cada FAQ se pinta con el icono y color de su primera temática mediante `src/utils/faqIcons.ts`; si se añade una categoría nueva, hay que añadir su icono en ese mapa.
 
-Las tarjetas de la portada muestran 25 documentos y 84 preguntas; si cambian los conteos hay que actualizar `src/pages/HomePage.vue`.
+Las tarjetas de la portada muestran 26 documentos y 85 preguntas; si cambian los conteos hay que actualizar `src/pages/HomePage.vue`.
 
 ## Secciones retiradas e iconos
 
@@ -94,7 +94,7 @@ npm run check-links    # comprueba que las URL responden (no modifica archivos)
 npm run build          # vue-tsc + vite build
 ```
 
-Estado en la última pasada: 0 errores y 0 advertencias en la validación, índice de 109 entradas sin artículos ni `/va/`, build correcto. `check-links` no se repitió porque no se añadieron URLs nuevas. Todo está publicado en `main` (`8fa294a`) y desplegado por el workflow `47657469466`.
+Estado en la última pasada: 0 errores y 0 advertencias en la validación, índice de 111 entradas sin artículos ni `/va/`, build correcto. `check-links` no se repitió porque no se añadieron URLs nuevas. Todo está publicado en `main` y desplegado automáticamente por GitHub Actions.
 
 ## Pendientes conocidos
 
