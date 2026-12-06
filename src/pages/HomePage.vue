@@ -152,8 +152,23 @@ const principles = computed(() => props.lang === 'es'
             </span>
           </div>
 
-          <!-- CTAs -->
-          <div class="flex flex-wrap gap-3 justify-center lg:justify-start pt-2">
+          <!-- CTAs principales: dudas por colectivo -->
+          <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start pt-2">
+            <RouterLink :to="routes.students" class="inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-teal-200/50 transition-all">
+              <GraduationCap class="w-5 h-5" aria-hidden="true" />
+              {{ props.lang === 'es' ? 'Dudas de alumnado' : 'Dubtes de l\'alumnat' }}
+            </RouterLink>
+            <RouterLink :to="routes.families" class="inline-flex items-center justify-center gap-2 bg-petrol-700 hover:bg-petrol-800 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-petrol-200/50 transition-all">
+              <Users class="w-5 h-5" aria-hidden="true" />
+              {{ props.lang === 'es' ? 'Dudas de familias' : 'Dubtes de les famílies' }}
+            </RouterLink>
+            <RouterLink :to="routes.teachers" class="inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white px-5 py-3 rounded-xl font-bold text-sm shadow-md shadow-amber-200/50 transition-all">
+              <BookOpen class="w-5 h-5" aria-hidden="true" />
+              {{ props.lang === 'es' ? 'Dudas de profesorado' : 'Dubtes del professorat' }}
+            </RouterLink>
+          </div>
+          <!-- CTAs secundarios -->
+          <div class="flex flex-wrap gap-3 justify-center lg:justify-start pt-1">
             <RouterLink :to="routes.legislation" class="btn-primary shadow-md shadow-petrol-200/50">
               <Scale class="w-4 h-4" aria-hidden="true" />
               {{ t.nav.legislation }}
@@ -249,7 +264,7 @@ const principles = computed(() => props.lang === 'es'
                   {{ item }}
                 </li>
               </ul>
-              <span class="inline-flex items-center gap-1 text-xs font-bold transition-all group-hover:gap-2" :class="card.textColor">
+              <span class="inline-flex items-center justify-center gap-1.5 w-full mt-1 text-xs font-bold px-3 py-2 rounded-lg bg-gray-50 group-hover:bg-petrol-50 transition-all" :class="card.textColor">
                 {{ t.home.seeAll }}
                 <ArrowRight class="w-3.5 h-3.5" aria-hidden="true" />
               </span>
