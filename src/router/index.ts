@@ -5,8 +5,11 @@ import type { Lang } from '@/types'
 // necesitar redirecciones de servidor.
 const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
-  scrollBehavior(to, _from, savedPosition) {
+  scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
+    // Abrir una pregunta o cambiar un filtro solo modifica el query de la
+    // misma ruta: no movemos la página o el acordeón se abre fuera de vista.
+    if (to.path === from.path) return false
     if (to.hash) return { el: to.hash, behavior: 'smooth' }
     return { top: 0, behavior: 'smooth' }
   },
