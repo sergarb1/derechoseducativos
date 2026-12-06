@@ -29,7 +29,7 @@ Web pública estática que recopila, explica y difunde derechos, obligaciones, p
 
 ```
 src/
-  components/layout/     AppHeader.vue, AppFooter.vue
+  components/layout/     AppHeader.vue, AppFooter.vue, BrandMark.vue (logo vectorial)
   components/cards/      FaqCard.vue, LegislacionCard.vue
   pages/                 HomePage.vue, ColectivoPage.vue, FaqPage.vue,
                          LegislacionPage.vue, LegislacionDetailPage.vue,
@@ -75,6 +75,8 @@ editorial/
 | Valencià  | `/va/`    | Aviso de «en construcció»                       |
 
 Las rutas antiguas de artículos (`/es/articulos/*`) y publicaciones visuales (`/es/publicaciones/*`) redirigen a `/es/preguntas/`. Los artículos ya no se publican: el contenido Markdown queda archivado.
+
+Las entradas **Alumnado**, **Familias** y **Profesorado** del menú no abren la página de colectivo: llevan a preguntas frecuentes ya filtradas (`/es/preguntas/?colectivo=alumnado`, `?colectivo=familias`, `?colectivo=profesorado`). `FaqPage.vue` lee `colectivo` y `tema` de la URL y los mantiene sincronizados al filtrar, para que el enlace se pueda compartir. Las páginas `/es/alumnado/`, `/es/familias/` y `/es/profesorado/` siguen existiendo, pero ya no se enlazan desde la navegación.
 
 ## Idioma: composable `useLang()`
 

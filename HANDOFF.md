@@ -62,6 +62,8 @@ Las tarjetas de la portada muestran 26 documentos y 85 preguntas; si cambian los
 - **Artículos**: fuera del menú, la portada, las páginas de colectivo y el buscador. Las páginas `ArticuloPage.vue` y `ArticuloCard.vue` se eliminaron; `/es/articulos/*` redirige a `/es/preguntas/`. El contenido Markdown permanece archivado en `content/es/articles/` y `content/va/articles/`, y no se indexa.
 - **Publicaciones visuales**: fuera del menú y las rutas; `/es/publicaciones/*` redirige a `/es/preguntas/`. Sus dos piezas de contenido se cubren en FAQ (evaluación objetiva y fotos del alumnado).
 - **Iconos**: Lucide sustituido por **Line Awesome de Icons8** (`line-awesome`, MIT). `src/utils/icons.ts` centraliza los 43 iconos con los nombres anteriores y `LaIcon`; la clase `.la-icon` está en `src/styles/main.css`.
+- **Marca**: `src/components/layout/BrandMark.vue` es el logo vectorial (libro sobre degradado con acento ámbar), usado en cabecera y pie; `public/favicon.svg` es su versión para la pestaña. El favicon se enlaza con `%BASE_URL%` para que funcione bajo `/derechoseducativos/`.
+- **Navegación por colectivo**: el menú de Alumnado, Familias y Profesorado lleva a `/es/preguntas/?colectivo=<colectivo>`. `FaqPage.vue` lee `colectivo` y `tema` de la URL, los aplica al cargar y los reescribe al cambiar los filtros; el enlace es compartible. Las páginas `/es/<colectivo>/` siguen accesibles por URL, pero ya no se enlazan.
 
 ## Valenciano: en construcción
 
@@ -114,4 +116,6 @@ Estado en la última pasada: 0 errores y 0 advertencias en la validación, índi
 - `src/utils/icons.ts` — capa de 43 iconos de Line Awesome con los nombres anteriores de Lucide.
 - El render de Markdown de artículos (`:::legal`, `:::interpretation`, `:::recommendation`, `:::pending`) ya no forma parte de la web: `src/pages/ArticuloPage.vue` se eliminó con la sección de artículos.
 - `src/types/index.ts` — tipos del dominio; si se toca, actualizar todos los consumidores.
+- `src/components/layout/BrandMark.vue` — logo vectorial reutilizable (cabecera y pie); `public/favicon.svg` replica la marca.
+- `src/pages/FaqPage.vue` — filtros sincronizados con la URL (`?colectivo=`, `?tema=`) y bloque «Base normativa» con enlace oficial y a la ficha.
 - `content/shared/legislation/` — fichas JSON compartidas por idioma.

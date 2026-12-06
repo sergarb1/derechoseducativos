@@ -1,26 +1,55 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
 import { useRoute } from 'vue-router'
-import { Menu, X, Search, BookOpen } from '@/utils/icons'
+import { Menu, X, Search } from '@/utils/icons'
 import { useLang } from '@/i18n'
+import BrandMark from './BrandMark.vue'
 
 const { t } = useLang()
 const route = useRoute()
 const menuOpen = ref(false)
 
-const navLinks = computed(() => [
-  { label: t.value.nav.students,    to: '/es/alumnado/',             icon: 'graduation-cap' },
-  { label: t.value.nav.families,    to: '/es/familias/',             icon: 'users' },
-  { label: t.value.nav.teachers,    to: '/es/profesorado/',          icon: 'book-open' },
-  { label: t.value.nav.legislation, to: '/es/legislacion/',          icon: 'scale' },
-  { label: t.value.nav.faq,         to: '/es/preguntas/',            icon: 'help-circle' },
+interface NavLink {
+  label: string
+  to: string | { path: string; query: Record<string, string> }
+  key: string
+  colectivo?: 'alumnado' | 'familias' | 'profesorado'
+}
+
+const navLinks = computed<NavLink[]>(() => [
+  {
+    label: t.value.nav.students,
+    to: { path: '/es/preguntas/', query: { colectivo: 'alumnado' } },
+    key: 'alumnado',
+    colectivo: 'alumnado',
+  },
+  {
+    label: t.value.nav.families,
+    to: { path: '/es/preguntas/', query: { colectivo: 'familias' } },
+    key: 'familias',
+    colectivo: 'familias',
+  },
+  {
+    label: t.value.nav.teachers,
+    to: { path: '/es/preguntas/', query: { colectivo: 'profesorado' } },
+    key: 'profesorado',
+    colectivo: 'profesorado',
+  },
+  { label: t.value.nav.legislation, to: '/es/legislacion/', key: 'legislacion' },
+  { label: t.value.nav.faq,         to: '/es/preguntas/',    key: 'faq' },
 ])
 
 const homeRoute = '/es/'
 const searchRoute = '/es/buscar/'
 
-function isActive(to: string) {
-  return route.path.startsWith(to)
+function isActive(link: NavLink) {
+  if (link.colectivo) {
+    return route.path.startsWith('/es/preguntas/') && route.query.colectivo === link.colectivo
+  }
+  if (link.key === 'faq') {
+    return route.path.startsWith('/es/preguntas/') && !route.query.colectivo
+  }
+  return typeof link.to === 'string' && route.path.startsWith(link.to)
 }
 </script>
 
@@ -39,13 +68,10 @@ function isActive(to: string) {
 
         <!-- Logotipo -->
         <RouterLink :to="homeRoute" class="flex items-center gap-2.5 group flex-shrink-0" aria-label="Inicio — Derechos educativos - Comunidad Valenciana">
-          <div class="relative rounded-xl overflow-hidden shadow-md shadow-petrol-100/60 group-hover:shadow-petrol-200 transition-all duration-500 bg-petrol-600 p-1.5">
-            <div class="absolute inset-0 bg-gradient-to-br from-teal-400/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
-            <BookOpen class="w-5 h-5 text-white relative z-20" aria-hidden="true" />
-          </div>
-          <div class="hidden sm:block leading-tight">
-            <div class="text-xs font-black text-petrol-900 tracking-tight uppercase font-outfit">Derechos educativos</div>
-            <div class="text-[10px] text-petrol-500 font-semibold tracking-wide">Comunidad Valenciana</div>
+          <BrandMark class="transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-2" />
+          <div class="leading-tight">
+            <div class="text-[10px] sm:text-xs font-black text-petrol-900 tracking-tight uppercase font-outfit">Derechos educativos</div>
+            <div class="text-[8px] sm:text-[10px] text-petrol-500 font-semibold tracking-wide">Comunidad Valenciana</div>
           </div>
         </RouterLink>
 
@@ -56,10 +82,10 @@ function isActive(to: string) {
         >
           <RouterLink
             v-for="link in navLinks"
-            :key="link.to"
+            :key="link.key"
             :to="link.to"
             class="text-[9px] uppercase tracking-widest font-bold transition-all duration-300 flex items-center gap-0.5 px-2 py-1.5 rounded-lg whitespace-nowrap"
-            :class="isActive(link.to)
+            :class="isActive(link)
               ? 'bg-gradient-to-r from-petrol-700 to-teal-600 text-white shadow-md shadow-petrol-200 scale-105'
               : 'text-gray-600 hover:text-petrol-700 hover:bg-white hover:shadow-md'"
           >
@@ -110,10 +136,10 @@ function isActive(to: string) {
         <nav class="max-w-7xl mx-auto px-4 py-4 grid grid-cols-2 gap-1.5" aria-label="Navegación móvil">
           <RouterLink
             v-for="link in navLinks"
-            :key="link.to"
+            :key="link.key"
             :to="link.to"
             class="flex items-center gap-2 px-3 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200"
-            :class="isActive(link.to)
+            :class="isActive(link)
               ? 'bg-gradient-to-r from-petrol-700 to-teal-600 text-white shadow-sm'
               : 'text-gray-700 hover:bg-petrol-50 hover:text-petrol-700'"
             @click="menuOpen = false"

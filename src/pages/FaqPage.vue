@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import { HelpCircle, ChevronDown, Search, X, Lightbulb, Sparkles, Scale, ExternalLink, BookOpen, List } from '@/utils/icons'
 import { useLang } from '@/i18n'
 import { useFaq, useCategorias, useLegislacion } from '@/composables/useContent'
@@ -13,16 +14,53 @@ const { filtrar } = useFaq(props.lang)
 const { categorias, getPorColectivo } = useCategorias()
 const { getById } = useLegislacion()
 
-onMounted(() => useSeo({
-  title: t.value.faq.title,
-  description: t.value.faq.description,
-  lang: props.lang,
-}))
+const route = useRoute()
+const router = useRouter()
+
+onMounted(() => {
+  useSeo({
+    title: t.value.faq.title,
+    description: t.value.faq.description,
+    lang: props.lang,
+  })
+  aplicarQuery()
+})
 
 const filtroColectivo  = ref<Colectivo | null>(null)
 const filtroCategoria  = ref<string | null>(null)
 const filtroTexto      = ref('')
 const abierta          = ref<string | null>(null)
+
+// El menú enlaza a /preguntas/?colectivo=alumnado, ?colectivo=familias, etc.
+// La URL manda: así el filtro se puede compartir y sobrevive a la recarga.
+function aplicarQuery() {
+  const col = route.query.colectivo
+  filtroColectivo.value = col === 'alumnado' || col === 'familias' || col === 'profesorado'
+    ? col
+    : null
+  const tema = route.query.tema
+  filtroCategoria.value = typeof tema === 'string' ? tema : null
+}
+
+watch(() => route.query, aplicarQuery)
+
+function sincronizarQuery() {
+  const query: Record<string, string> = {}
+  if (filtroColectivo.value) query.colectivo = filtroColectivo.value
+  if (filtroCategoria.value) query.tema = filtroCategoria.value
+  router.replace({ query })
+}
+
+function setColectivo(col: Colectivo) {
+  filtroColectivo.value = filtroColectivo.value === col ? null : col
+  filtroCategoria.value = null
+  sincronizarQuery()
+}
+
+function setCategoria(id: string) {
+  filtroCategoria.value = filtroCategoria.value === id ? null : id
+  sincronizarQuery()
+}
 
 const colectivos: Colectivo[] = ['alumnado', 'familias', 'profesorado']
 
@@ -49,6 +87,7 @@ function resetFiltros() {
   filtroCategoria.value = null
   filtroTexto.value = ''
   abierta.value = null
+  sincronizarQuery()
 }
 
 const hasFilters = computed(() =>
@@ -94,7 +133,7 @@ const hasFilters = computed(() =>
             <button
               v-for="col in colectivos"
               :key="col"
-              @click="filtroColectivo = filtroColectivo === col ? null : col; filtroCategoria = null"
+              @click="setColectivo(col)"
               class="inline-flex items-center gap-1.5 text-xs font-black px-3 py-1.5 rounded-full uppercase tracking-widest transition-all border"
               :class="filtroColectivo === col
                 ? 'bg-petrol-700 text-white border-petrol-700 shadow-md'
@@ -126,7 +165,7 @@ const hasFilters = computed(() =>
             <button
               v-for="cat in categoriasVisibles"
               :key="cat.id"
-              @click="filtroCategoria = filtroCategoria === cat.id ? null : cat.id"
+              @click="setCategoria(cat.id)"
               class="inline-flex items-center gap-1.5 text-[11px] font-bold pl-2 pr-2.5 py-1 rounded-full border transition-all"
               :class="filtroCategoria === cat.id
                 ? 'bg-teal-600 text-white border-teal-600'

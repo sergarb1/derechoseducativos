@@ -14,9 +14,9 @@ const { t } = useLang()
 const routes = computed(() => {
   const l = props.lang
   return {
-    students:    l === 'es' ? '/es/alumnado/'        : '/va/alumnat/',
-    families:    l === 'es' ? '/es/familias/'        : '/va/families/',
-    teachers:    l === 'es' ? '/es/profesorado/'     : '/va/professorat/',
+    students:    l === 'es' ? '/es/preguntas/?colectivo=alumnado'    : '/va/preguntes/?colectivo=alumnat',
+    families:    l === 'es' ? '/es/preguntas/?colectivo=familias'    : '/va/preguntes/?colectivo=families',
+    teachers:    l === 'es' ? '/es/preguntas/?colectivo=profesorado' : '/va/preguntes/?colectivo=professorat',
     legislation: l === 'es' ? '/es/legislacion/'     : '/va/legislacio/',
     faq:         l === 'es' ? '/es/preguntas/'       : '/va/preguntes/',
     newsletter:  l === 'es' ? '/es/resumen-mensual/' : '/va/resum-mensual/',

@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { BookOpen, ExternalLink, Scale, Shield } from '@/utils/icons'
+import { ExternalLink, Scale, Shield } from '@/utils/icons'
 import { useLang } from '@/i18n'
+import BrandMark from './BrandMark.vue'
 
 const { t } = useLang()
 const year = new Date().getFullYear()
@@ -35,12 +36,10 @@ const sources = [
         <!-- Identidad -->
         <div class="md:col-span-1">
           <div class="flex items-center gap-2.5 mb-4">
-            <div class="w-9 h-9 bg-petrol-500 rounded-xl flex items-center justify-center shadow-md">
-              <BookOpen class="w-4 h-4 text-white" aria-hidden="true" />
-            </div>
+            <BrandMark size="sm" />
             <div>
-              <div class="text-xs font-black tracking-tight uppercase text-white font-outfit">Observatorio</div>
-              <div class="text-[10px] text-petrol-400 font-semibold">Derechos Educativos CV</div>
+              <div class="text-xs font-black tracking-tight uppercase text-white font-outfit">Derechos educativos</div>
+              <div class="text-[10px] text-petrol-400 font-semibold">Comunidad Valenciana</div>
             </div>
           </div>
           <p class="text-xs text-petrol-300 leading-relaxed mb-3">

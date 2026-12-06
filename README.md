@@ -17,6 +17,10 @@ npm run dev
 # → http://localhost:5173/derechoseducativos/
 ```
 
+## Navegación
+
+Las entradas **Alumnado**, **Familias** y **Profesorado** abren directamente la lista de preguntas frecuentes filtrada por colectivo (`/es/preguntas/?colectivo=alumnado`). El filtro queda reflejado en la URL (`colectivo` y `tema`), de modo que se puede compartir o recargar sin perderlo. El logo es un componente vectorial (`src/components/layout/BrandMark.vue`) y el favicon está en `public/favicon.svg`.
+
 ## Scripts disponibles
 
 | Comando | Descripción |
